@@ -1,0 +1,90 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "381677d7-c0c4-4d5d-8fcd-1f8739b024f3")
+	(paper "A4")
+	(title_block
+		(title "RPU-D1 / 08_AD9364_Power")
+		(rev "002-A")
+		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
+	)
+	(lib_symbols)
+	(text "Task 002: verified Zynq endpoints only; incomplete circuits remain OPEN."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "1f964a04-4951-4fa5-96ef-a1635567a831")
+	)
+	(text "Filtered RF analog and digital power domains"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "39ac9918-e74c-46fc-b77f-24c92e537f2f")
+	)
+	(text "08_AD9364_Power"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "b3214905-d53b-43d0-abf7-93d5ac560aa5")
+	)
+	(text "See docs/architecture/INTERFACES.md and PIN-ALLOCATION.md before implementation."
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "bc745712-7892-480a-affa-ba18f07549b3")
+	)
+	(hierarchical_label "+1V3_RF_A"
+		(shape input)
+		(at 45.72 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "05c38256-ca30-42d8-83b5-6967fdbce84c")
+	)
+	(hierarchical_label "+1V3_RF_D"
+		(shape input)
+		(at 45.72 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "901bd9ab-0dd8-4ba3-ad3c-9e3a966cda45")
+	)
+	(hierarchical_label "+1V8_RF_IO"
+		(shape input)
+		(at 45.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6224823-c7e2-4214-bb9c-5c36f068987e")
+	)
+)

@@ -1,0 +1,29 @@
+[
+  {
+    "symbol": "USB3320C_EZK",
+    "pins": 33,
+    "source": "Microchip DS00001792F Table 2-1; EPAD is the unnumbered FLAG represented by pad 33",
+    "pin_identity": "PASS",
+    "pad_number_set": "PASS",
+    "pin1_position": "top-left edge / counterclockwise perimeter, PASS",
+    "manufacturing_signoff": "OPEN: manufacturer land-pattern comparison, paste/mask/vias and assembler approval are separate from pin identity"
+  },
+  {
+    "symbol": "FT2232HL",
+    "pins": 64,
+    "source": "FT_000061 v2.9 Section 3.1, 64-pin LQFP",
+    "pin_identity": "PASS",
+    "pad_number_set": "PASS",
+    "pin1_position": "top-left edge / counterclockwise perimeter, PASS",
+    "manufacturing_signoff": "OPEN: manufacturer land-pattern comparison, paste/mask/vias and assembler approval are separate from pin identity"
+  },
+  {
+    "symbol": "USB5744_2G",
+    "pins": 57,
+    "source": "Microchip DS00001855E Table 3-1; VSS exposed pad represented by 57",
+    "pin_identity": "PASS",
+    "pad_number_set": "PASS",
+    "pin1_position": "top-left edge / counterclockwise perimeter, PASS",
+    "manufacturing_signoff": "OPEN: manufacturer land-pattern comparison, paste/mask/vias and assembler approval are separate from pin identity"
+  }
+]

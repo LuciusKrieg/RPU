@@ -1,0 +1,1 @@
+PASS:14 child sheets, 60 matching ports, unique UUIDs;400 SoC balls;32 DQ/4 DQS lanes; reserved/config ties;3 PCB footprints/592pad net parity; local library paths. Electrical completeness NOT asserted.

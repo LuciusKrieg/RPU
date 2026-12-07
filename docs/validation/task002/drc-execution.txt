@@ -1,0 +1,5 @@
+COMMAND: kicad-cli pcb drc --format json --output docs/validation/task002/native-drc.json hardware/RPU-1.kicad_pcb
+EXIT: 0
+Found 0 violations
+Found 299 unconnected items
+Saved DRC Report to docs/validation/task002/native-drc.json

@@ -1,0 +1,94 @@
+{
+  "status": "INCOMPLETE_FINDINGS_RETAINED",
+  "kicad_version": "9.0.7",
+  "erc": {
+    "severity": {
+      "error": 210,
+      "warning": 63
+    },
+    "types": {
+      "pin_not_connected": 146,
+      "label_dangling": 49,
+      "global_label_dangling": 63,
+      "pin_not_driven": 4,
+      "power_pin_not_driven": 11
+    },
+    "total": 273,
+    "by_sheet": [
+      {
+        "sheet": "/",
+        "severity": {
+          "error": 83,
+          "warning": 63
+        },
+        "types": {
+          "pin_not_connected": 34,
+          "label_dangling": 49,
+          "global_label_dangling": 63
+        }
+      },
+      {
+        "sheet": "/02_Zynq_PS/",
+        "severity": {
+          "error": 29
+        },
+        "types": {
+          "pin_not_connected": 26,
+          "pin_not_driven": 3
+        }
+      },
+      {
+        "sheet": "/03_Zynq_PL/",
+        "severity": {
+          "error": 79
+        },
+        "types": {
+          "pin_not_connected": 79
+        }
+      },
+      {
+        "sheet": "/04_Zynq_Power/",
+        "severity": {
+          "error": 12
+        },
+        "types": {
+          "power_pin_not_driven": 11,
+          "pin_not_connected": 1
+        }
+      },
+      {
+        "sheet": "/14_Debug/",
+        "severity": {
+          "error": 7
+        },
+        "types": {
+          "pin_not_connected": 6,
+          "pin_not_driven": 1
+        }
+      }
+    ]
+  },
+  "baseline_task001": {
+    "severity": {
+      "error": 87
+    },
+    "types": {
+      "pin_not_connected": 31,
+      "label_dangling": 56
+    },
+    "total": 87
+  },
+  "drc": {
+    "geometric_violations": 0,
+    "unconnected_items": 299,
+    "schematic_parity_checked_by_drc": false,
+    "pad_net_parity": "PASS_BY_CUSTOM_EXPORTED_NETLIST_CHECK",
+    "limitations": "Only U1/U2/U3 placed; missing PCB components not closed by zero geometric violations"
+  },
+  "owner_deferred": [
+    "Vivado PS validation",
+    "FPGA synthesis",
+    "RF timing closure"
+  ],
+  "structure": "PASS:14 child sheets;60 parent/child ports;400 SoC positions;3 BGA footprint net parity"
+}

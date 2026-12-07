@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""Native pcbnew fallback: real audited BGA footprints and conceptual dongle outline, no routes."""
+from pathlib import Path
+import pcbnew as k,xml.etree.ElementTree as E
+P=Path(__file__).resolve().parents[1];fn=P/'hardware/RPU-1.kicad_pcb'
+b=k.LoadBoard(str(fn))
+assert len(list(b.GetFootprints()))==0,'Inspect existing footprint placement before rerunning'
+for d in list(b.GetDrawings()):b.Remove(d)
+# Existing eight-copper-layer count is preserved; dielectric geometry is not frozen.
+def line(x1,y1,x2,y2,layer):
+ s=k.PCB_SHAPE();s.SetShape(k.SHAPE_T_SEGMENT);s.SetStart(k.VECTOR2I(k.FromMM(x1),k.FromMM(y1)));s.SetEnd(k.VECTOR2I(k.FromMM(x2),k.FromMM(y2)));s.SetLayer(layer);s.SetWidth(k.FromMM(.1));b.Add(s)
+def rect(x,y,w,h,layer=k.Dwgs_User):
+ for a in [(x,y,x+w,y),(x+w,y,x+w,y+h),(x+w,y+h,x,y+h),(x,y+h,x,y)]:line(*a,layer)
+def text(t,x,y,size=.8):
+ s=k.PCB_TEXT(b);s.SetText(t);s.SetPosition(k.VECTOR2I(k.FromMM(x),k.FromMM(y)));s.SetTextSize(k.VECTOR2I(k.FromMM(size),k.FromMM(size)));s.SetTextThickness(k.FromMM(.12));s.SetLayer(k.Dwgs_User);b.Add(s)
+rect(100,100,80,35,k.Edge_Cuts)
+text('RPU-D1 / 80 x 35 mm feasibility / NOT FOR FABRICATION',140,96,1.1)
+r=E.parse(P/'docs/validation/task002/core-netlist.xml').getroot();nets={};padnets={}
+for n in r.findall('./nets/net'):
+ name=n.attrib['name'];ni=k.NETINFO_ITEM(b,name);b.Add(ni);nets[name]=ni
+ for z in n.findall('node'):padnets[(z.attrib['ref'],z.attrib['pin'])]=ni
+positions=[('U1','Xilinx_CLG400',140,117.5,90),('U2','Micron_FBGA-96_8x14mm_Layout9x16_P0.8mm',155.5,109.5,0),('U3','Micron_FBGA-96_8x14mm_Layout9x16_P0.8mm',155.5,125.5,0)]
+for ref,name,x,y,angle in positions:
+ fp=k.PCB_IO_KICAD_SEXPR().FootprintLoad(str(P/'hardware/libraries/footprints/RPU_BGA.pretty'),name);assert fp
+ fp.SetReference(ref);fp.SetValue('XC7Z020-1CLG400C' if ref=='U1' else 'MT41K256M16TW-107:P');fp.SetPosition(k.VECTOR2I(k.FromMM(x),k.FromMM(y)));fp.SetOrientationDegrees(angle);fp.SetFPID(k.LIB_ID('RPU_BGA',name))
+ # Preserve schematic association in native board, not just reference text.
+ c=next(c for c in r.findall('./components/comp') if c.attrib['ref']==ref)
+ path=c.find('sheetpath').attrib['tstamps'];stamp=c.find('tstamps').text.split()[0]
+ fp.SetPath(k.KIID_PATH('/'+path.strip('/')+'/'+stamp.strip('/')))
+ for pad in fp.Pads():
+  ni=padnets.get((ref,pad.GetNumber()))
+  if ni:pad.SetNet(ni)
+ # Optional 3D files are absent; do not depend on global model paths.
+ fp.Models().clear();b.Add(fp)
+for t,x,y,w,h in [('RX SMA / matching',101,102,10,10),('TX SMA / matching',101,123,10,10),('AD9364 / RF OPEN',113,111,12,13),('REF OPEN',114,103,10,5),('USB PHY / USB-C OPEN',168,111,11,13),('POWER / PD OPEN',164,101,15,8),('POWER / DEBUG OPEN',164,126,15,8)]:
+ rect(x,y,w,h);text(t,x+w/2,y+h/2,.55)
+text('8 layers; controlled stack pending. Only U1/U2/U3 footprints are real.',140,138,.8)
+text('No tracks / vias / zones. Unrouted nets expected. Connector and thermal fit unproven.',140,140,.8)
+k.SaveBoard(str(fn),b)
+print('Saved native 8-layer preliminary board: 80x35 outline, 3 audited BGA footprints, 592 pads, netlist-derived nets, no routes.')

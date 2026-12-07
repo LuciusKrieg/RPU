@@ -1,0 +1,13 @@
+function,candidate,quantity,status,source,limitation
+SoC,XC7Z020-1CLG400C,1,POPULATED_AUDITED_PIN_PACKAGE,UG865 v1.9; AMD 2012-09-18 package text,Power/reset/config incomplete
+RF,AD9364BBCZ,1,PROPOSED_NOT_POPULATED,AD9364 RevC,Full library and RF power/clock audit pending
+DDR3L,MT41K256M16TW-107:P,2,POPULATED_AUDITED_PIN_PACKAGE,Micron 4Gb_DDR3L RevR 09/18 Fig7 Fig13,Termination/local decoupling/power/controller incomplete
+QSPI,W25Q256JVEIQ,1,CANDIDATE_NOT_POPULATED,Winbond official product page,Exact EP/package/QE/reset/address audit required
+USB PHY,USB3320C-EZK,1,CANDIDATE_NOT_POPULATED,Microchip DS00001792F ordering guide p69,Full library/supply/reference audit pending
+Type-C CC,TUSB320LAI,0 or 1,CONDITIONAL,TI SLLSEQ8D,Current detection only; not PD
+USB PD sink,STUSB4500,0 or 1,CONDITIONAL,ST product documentation,Alternative power policy; not selected with TUSB320 by default
+RF reference,40 MHz low-noise MPN TBD,1,OPEN,UG570 RevA pp14-15,Exact component not selected
+PS reference,33.333333 MHz MPN TBD,1,OPEN,UG865 PS_CLK 30-60MHz,3.3V PS clock proposal
+Power regulators/supervisor,TBD,TBD,OPEN,POWER-TREE.md,Do not freeze until realistic power/current/sequence review
+Internal debug,J1 JTAG / J2 UART,2,WIRED_GENERIC_GEOMETRY,UG865 dedicated pins; project-defined header maps,Exact header MPN / JTAG pulls open
+Passives,source-backed generic R/C/FB,derived,POPULATED_PRELIMINARY,UG933; UG865; Micron; UG585,Exact MPN/bias/ESR/assembly audit open

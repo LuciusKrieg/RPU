@@ -1,0 +1,792 @@
+{
+  "positions_compared": 400,
+  "identical": 375,
+  "differences": [
+    {
+      "ball": "V5",
+      "xc7z020": "IO_L6N_T0_VREF_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "U7",
+      "xc7z020": "IO_L11P_T1_SRCC_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "V7",
+      "xc7z020": "IO_L11N_T1_SRCC_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "T9",
+      "xc7z020": "IO_L12P_T1_MRCC_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "U10",
+      "xc7z020": "IO_L12N_T1_MRCC_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "Y7",
+      "xc7z020": "IO_L13P_T2_MRCC_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "Y6",
+      "xc7z020": "IO_L13N_T2_MRCC_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "Y9",
+      "xc7z020": "IO_L14P_T2_SRCC_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "Y8",
+      "xc7z020": "IO_L14N_T2_SRCC_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "V8",
+      "xc7z020": "IO_L15P_T2_DQS_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "W8",
+      "xc7z020": "IO_L15N_T2_DQS_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "W10",
+      "xc7z020": "IO_L16P_T2_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "W9",
+      "xc7z020": "IO_L16N_T2_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "U9",
+      "xc7z020": "IO_L17P_T2_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "U8",
+      "xc7z020": "IO_L17N_T2_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "W11",
+      "xc7z020": "IO_L18P_T2_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "Y11",
+      "xc7z020": "IO_L18N_T2_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "T5",
+      "xc7z020": "IO_L19P_T3_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "U5",
+      "xc7z020": "IO_L19N_T3_VREF_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "Y12",
+      "xc7z020": "IO_L20P_T3_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "Y13",
+      "xc7z020": "IO_L20N_T3_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "V11",
+      "xc7z020": "IO_L21P_T3_DQS_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "V10",
+      "xc7z020": "IO_L21N_T3_DQS_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "V6",
+      "xc7z020": "IO_L22P_T3_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    },
+    {
+      "ball": "W6",
+      "xc7z020": "IO_L22N_T3_13",
+      "xc7z010": "NC",
+      "status": "NOT_IDENTICAL"
+    }
+  ],
+  "compared_fields": [
+    "name",
+    "bank",
+    "io",
+    "byte",
+    "aux",
+    "slr",
+    "nc"
+  ],
+  "full_field_differences": [
+    {
+      "ball": "V5",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L6N_T0_VREF_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "0",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "U7",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L11P_T1_SRCC_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "1",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "V7",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L11N_T1_SRCC_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "1",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "T9",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L12P_T1_MRCC_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "1",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "U10",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L12N_T1_MRCC_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "1",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "Y7",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L13P_T2_MRCC_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "Y6",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L13N_T2_MRCC_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "Y9",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L14P_T2_SRCC_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "Y8",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L14N_T2_SRCC_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "V8",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L15P_T2_DQS_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "W8",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L15N_T2_DQS_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "W10",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L16P_T2_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "W9",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L16N_T2_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "U9",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L17P_T2_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "U8",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L17N_T2_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "W11",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L18P_T2_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "Y11",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L18N_T2_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "2",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "T5",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L19P_T3_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "3",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "U5",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L19N_T3_VREF_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "3",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "Y12",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L20P_T3_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "3",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "Y13",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L20N_T3_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "3",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "V11",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L21P_T3_DQS_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "3",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "V10",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L21N_T3_DQS_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "3",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "V6",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L22P_T3_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "3",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    },
+    {
+      "ball": "W6",
+      "fields": {
+        "name": {
+          "xc7z020": "IO_L22N_T3_13",
+          "xc7z010": "NC"
+        },
+        "bank": {
+          "xc7z020": "13",
+          "xc7z010": "NOPAD/UNCONNECTED"
+        },
+        "io": {
+          "xc7z020": "HR",
+          "xc7z010": "NA"
+        },
+        "byte": {
+          "xc7z020": "3",
+          "xc7z010": "NA"
+        },
+        "nc": {
+          "xc7z020": "7Z010",
+          "xc7z010": "NA"
+        }
+      }
+    }
+  ]
+}

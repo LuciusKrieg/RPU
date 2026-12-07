@@ -1,0 +1,2274 @@
+[
+  {
+    "reference": "U1",
+    "unit": 1,
+    "ball": "A5",
+    "pin": "PS_MIO6_500",
+    "net": "QSPI_SCK",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 1,
+    "ball": "A6",
+    "pin": "PS_MIO5_500",
+    "net": "QSPI_DQ[3]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 1,
+    "ball": "A7",
+    "pin": "PS_MIO1_500",
+    "net": "QSPI_CS_B",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 1,
+    "ball": "B7",
+    "pin": "PS_MIO4_500",
+    "net": "QSPI_DQ[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 1,
+    "ball": "B8",
+    "pin": "PS_MIO2_500",
+    "net": "QSPI_DQ[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 1,
+    "ball": "C7",
+    "pin": "PS_POR_B_500",
+    "net": "PS_POR_B",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 1,
+    "ball": "D6",
+    "pin": "PS_MIO3_500",
+    "net": "QSPI_DQ[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 1,
+    "ball": "E7",
+    "pin": "PS_CLK_500",
+    "net": "PS_CLK",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "A9",
+    "pin": "PS_MIO43_501",
+    "net": "SD0_D[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "A10",
+    "pin": "PS_MIO37_501",
+    "net": "USB_ULPI_D[5]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "A11",
+    "pin": "PS_MIO36_501",
+    "net": "USB_ULPI_CLK",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "A12",
+    "pin": "PS_MIO34_501",
+    "net": "USB_ULPI_D[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "A14",
+    "pin": "PS_MIO32_501",
+    "net": "USB_ULPI_D[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "B10",
+    "pin": "PS_SRST_B_501",
+    "net": "PS_SRST_B",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "B12",
+    "pin": "PS_MIO48_501",
+    "net": "UART_TX",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "B15",
+    "pin": "PS_MIO45_501",
+    "net": "SD0_D[3]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "C12",
+    "pin": "PS_MIO49_501",
+    "net": "UART_RX",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "C13",
+    "pin": "PS_MIO29_501",
+    "net": "USB_ULPI_DIR",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "C15",
+    "pin": "PS_MIO30_501",
+    "net": "USB_ULPI_STP",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "C16",
+    "pin": "PS_MIO28_501",
+    "net": "USB_ULPI_D[4]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "C17",
+    "pin": "PS_MIO41_501",
+    "net": "SD0_CMD",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "C18",
+    "pin": "PS_MIO39_501",
+    "net": "USB_ULPI_D[7]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "D14",
+    "pin": "PS_MIO40_501",
+    "net": "SD0_CLK",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "D15",
+    "pin": "PS_MIO33_501",
+    "net": "USB_ULPI_D[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "E12",
+    "pin": "PS_MIO42_501",
+    "net": "SD0_D[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "E13",
+    "pin": "PS_MIO38_501",
+    "net": "USB_ULPI_D[6]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "E16",
+    "pin": "PS_MIO31_501",
+    "net": "USB_ULPI_NXT",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "F12",
+    "pin": "PS_MIO35_501",
+    "net": "USB_ULPI_D[3]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 2,
+    "ball": "F13",
+    "pin": "PS_MIO44_501",
+    "net": "SD0_D[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "A1",
+    "pin": "PS_DDR_DM0_502",
+    "net": "DDR_DM[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "A2",
+    "pin": "PS_DDR_DQ2_502",
+    "net": "DDR_DQ[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "A4",
+    "pin": "PS_DDR_DQ3_502",
+    "net": "DDR_DQ[3]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "B2",
+    "pin": "PS_DDR_DQS_N0_502",
+    "net": "DDR_DQS_N[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "B3",
+    "pin": "PS_DDR_DQ1_502",
+    "net": "DDR_DQ[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "C1",
+    "pin": "PS_DDR_DQ6_502",
+    "net": "DDR_DQ[6]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "C2",
+    "pin": "PS_DDR_DQS_P0_502",
+    "net": "DDR_DQS_P[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "C3",
+    "pin": "PS_DDR_DQ0_502",
+    "net": "DDR_DQ[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "D1",
+    "pin": "PS_DDR_DQ5_502",
+    "net": "DDR_DQ[5]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "D3",
+    "pin": "PS_DDR_DQ4_502",
+    "net": "DDR_DQ[4]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "E1",
+    "pin": "PS_DDR_DQ7_502",
+    "net": "DDR_DQ[7]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "E2",
+    "pin": "PS_DDR_DQ8_502",
+    "net": "DDR_DQ[8]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "E3",
+    "pin": "PS_DDR_DQ9_502",
+    "net": "DDR_DQ[9]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "F1",
+    "pin": "PS_DDR_DM1_502",
+    "net": "DDR_DM[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "F2",
+    "pin": "PS_DDR_DQS_N1_502",
+    "net": "DDR_DQS_N[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "G2",
+    "pin": "PS_DDR_DQS_P1_502",
+    "net": "DDR_DQS_P[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "G3",
+    "pin": "PS_DDR_DQ10_502",
+    "net": "DDR_DQ[10]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "H1",
+    "pin": "PS_DDR_DQ14_502",
+    "net": "DDR_DQ[14]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "H2",
+    "pin": "PS_DDR_DQ13_502",
+    "net": "DDR_DQ[13]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "H3",
+    "pin": "PS_DDR_DQ11_502",
+    "net": "DDR_DQ[11]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "J1",
+    "pin": "PS_DDR_DQ15_502",
+    "net": "DDR_DQ[15]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "J3",
+    "pin": "PS_DDR_DQ12_502",
+    "net": "DDR_DQ[12]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "P1",
+    "pin": "PS_DDR_DQ16_502",
+    "net": "DDR_DQ[16]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "P3",
+    "pin": "PS_DDR_DQ17_502",
+    "net": "DDR_DQ[17]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "R1",
+    "pin": "PS_DDR_DQ19_502",
+    "net": "DDR_DQ[19]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "R2",
+    "pin": "PS_DDR_DQS_P2_502",
+    "net": "DDR_DQS_P[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "R3",
+    "pin": "PS_DDR_DQ18_502",
+    "net": "DDR_DQ[18]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "T1",
+    "pin": "PS_DDR_DM2_502",
+    "net": "DDR_DM[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "T2",
+    "pin": "PS_DDR_DQS_N2_502",
+    "net": "DDR_DQS_N[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "T4",
+    "pin": "PS_DDR_DQ20_502",
+    "net": "DDR_DQ[20]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "U2",
+    "pin": "PS_DDR_DQ22_502",
+    "net": "DDR_DQ[22]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "U3",
+    "pin": "PS_DDR_DQ23_502",
+    "net": "DDR_DQ[23]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "U4",
+    "pin": "PS_DDR_DQ21_502",
+    "net": "DDR_DQ[21]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "V1",
+    "pin": "PS_DDR_DQ24_502",
+    "net": "DDR_DQ[24]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "V2",
+    "pin": "PS_DDR_DQ30_502",
+    "net": "DDR_DQ[30]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "V3",
+    "pin": "PS_DDR_DQ31_502",
+    "net": "DDR_DQ[31]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "W1",
+    "pin": "PS_DDR_DQ26_502",
+    "net": "DDR_DQ[26]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "W3",
+    "pin": "PS_DDR_DQ29_502",
+    "net": "DDR_DQ[29]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "W4",
+    "pin": "PS_DDR_DQS_N3_502",
+    "net": "DDR_DQS_N[3]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "W5",
+    "pin": "PS_DDR_DQS_P3_502",
+    "net": "DDR_DQS_P[3]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "Y1",
+    "pin": "PS_DDR_DM3_502",
+    "net": "DDR_DM[3]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "Y2",
+    "pin": "PS_DDR_DQ28_502",
+    "net": "DDR_DQ[28]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "Y3",
+    "pin": "PS_DDR_DQ25_502",
+    "net": "DDR_DQ[25]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 3,
+    "ball": "Y4",
+    "pin": "PS_DDR_DQ27_502",
+    "net": "DDR_DQ[27]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "B4",
+    "pin": "PS_DDR_DRST_B_502",
+    "net": "DDR_RESET_B",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "D4",
+    "pin": "PS_DDR_A13_502",
+    "net": "DDR_A[13]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "E4",
+    "pin": "PS_DDR_A12_502",
+    "net": "DDR_A[12]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "F4",
+    "pin": "PS_DDR_A14_502",
+    "net": "DDR_A[14]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "F5",
+    "pin": "PS_DDR_A10_502",
+    "net": "DDR_A[10]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "G4",
+    "pin": "PS_DDR_A11_502",
+    "net": "DDR_A[11]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "G5",
+    "pin": "PS_DDR_VRN_502",
+    "net": "DDR_VRN",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "H5",
+    "pin": "PS_DDR_VRP_502",
+    "net": "DDR_VRP",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "H6",
+    "pin": "PS_DDR_VREF0_502",
+    "net": "DDR_VREF",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "J4",
+    "pin": "PS_DDR_A9_502",
+    "net": "DDR_A[9]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "J5",
+    "pin": "PS_DDR_BA2_502",
+    "net": "DDR_BA[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "K1",
+    "pin": "PS_DDR_A8_502",
+    "net": "DDR_A[8]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "K2",
+    "pin": "PS_DDR_A1_502",
+    "net": "DDR_A[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "K3",
+    "pin": "PS_DDR_A3_502",
+    "net": "DDR_A[3]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "K4",
+    "pin": "PS_DDR_A7_502",
+    "net": "DDR_A[7]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "L1",
+    "pin": "PS_DDR_A5_502",
+    "net": "DDR_A[5]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "L2",
+    "pin": "PS_DDR_CKP_502",
+    "net": "DDR_CK_P",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "L4",
+    "pin": "PS_DDR_A6_502",
+    "net": "DDR_A[6]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "L5",
+    "pin": "PS_DDR_BA0_502",
+    "net": "DDR_BA[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "M2",
+    "pin": "PS_DDR_CKN_502",
+    "net": "DDR_CK_N",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "M3",
+    "pin": "PS_DDR_A2_502",
+    "net": "DDR_A[2]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "M4",
+    "pin": "PS_DDR_A4_502",
+    "net": "DDR_A[4]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "M5",
+    "pin": "PS_DDR_WE_B_502",
+    "net": "DDR_WE_B",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "N1",
+    "pin": "PS_DDR_CS_B_502",
+    "net": "DDR_CS_B",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "N2",
+    "pin": "PS_DDR_A0_502",
+    "net": "DDR_A[0]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "N3",
+    "pin": "PS_DDR_CKE_502",
+    "net": "DDR_CKE",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "N5",
+    "pin": "PS_DDR_ODT_502",
+    "net": "DDR_ODT",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "P4",
+    "pin": "PS_DDR_RAS_B_502",
+    "net": "DDR_RAS_B",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "P5",
+    "pin": "PS_DDR_CAS_B_502",
+    "net": "DDR_CAS_B",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "P6",
+    "pin": "PS_DDR_VREF1_502",
+    "net": "DDR_VREF",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 4,
+    "ball": "R4",
+    "pin": "PS_DDR_BA1_502",
+    "net": "DDR_BA[1]",
+    "sheet": "02_Zynq_PS"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "P14",
+    "pin": "IO_L6P_T0_34",
+    "net": "RF_SYNC_IN",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "R14",
+    "pin": "IO_L6N_T0_VREF_34",
+    "net": "PPS_IN",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "T10",
+    "pin": "IO_L1N_T0_34",
+    "net": "RF_SPI_MOSI",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "T11",
+    "pin": "IO_L1P_T0_34",
+    "net": "RF_SPI_SCK",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "T12",
+    "pin": "IO_L2P_T0_34",
+    "net": "RF_SPI_MISO",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "T14",
+    "pin": "IO_L5P_T0_34",
+    "net": "RF_TXNRX",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "T15",
+    "pin": "IO_L5N_T0_34",
+    "net": "RF_EN_AGC",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "T16",
+    "pin": "IO_L9P_T1_DQS_34",
+    "net": "RF_STATUS0",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "U12",
+    "pin": "IO_L2N_T0_34",
+    "net": "RF_SPI_CS_B",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "U13",
+    "pin": "IO_L3P_T0_DQS_PUDC_B_34",
+    "net": "GND",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "U17",
+    "pin": "IO_L9N_T1_DQS_34",
+    "net": "RF_STATUS1",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "V12",
+    "pin": "IO_L4P_T0_34",
+    "net": "RF_RESET_B",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "V15",
+    "pin": "IO_L10P_T1_34",
+    "net": "LED_STATUS",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "W13",
+    "pin": "IO_L4N_T0_34",
+    "net": "RF_ENABLE",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "W14",
+    "pin": "IO_L8P_T1_34",
+    "net": "PPS_OUT",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "Y14",
+    "pin": "IO_L8N_T1_34",
+    "net": "REF_SELECT",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "Y16",
+    "pin": "IO_L7P_T1_34",
+    "net": "TRIGGER_IN",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 5,
+    "ball": "Y17",
+    "pin": "IO_L7N_T1_34",
+    "net": "TRIGGER_OUT",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "A20",
+    "pin": "IO_L2N_T0_AD8N_35",
+    "net": "RF_RX_DATA[3]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "B19",
+    "pin": "IO_L2P_T0_AD8P_35",
+    "net": "RF_RX_DATA[2]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "B20",
+    "pin": "IO_L1N_T0_AD0N_35",
+    "net": "RF_RX_DATA[1]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "C20",
+    "pin": "IO_L1P_T0_AD0P_35",
+    "net": "RF_RX_DATA[0]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "D18",
+    "pin": "IO_L3N_T0_DQS_AD1N_35",
+    "net": "RF_RX_DATA[5]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "D19",
+    "pin": "IO_L4P_T0_35",
+    "net": "RF_RX_DATA[6]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "D20",
+    "pin": "IO_L4N_T0_35",
+    "net": "RF_RX_DATA[7]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "E17",
+    "pin": "IO_L3P_T0_DQS_AD1P_35",
+    "net": "RF_RX_DATA[4]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "E18",
+    "pin": "IO_L5P_T0_AD9P_35",
+    "net": "RF_RX_DATA[8]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "E19",
+    "pin": "IO_L5N_T0_AD9N_35",
+    "net": "RF_RX_DATA[9]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "F16",
+    "pin": "IO_L6P_T0_35",
+    "net": "RF_RX_DATA[10]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "F17",
+    "pin": "IO_L6N_T0_VREF_35",
+    "net": "RF_RX_DATA[11]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "F19",
+    "pin": "IO_L15P_T2_DQS_AD12P_35",
+    "net": "RF_TX_DATA[8]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "F20",
+    "pin": "IO_L15N_T2_DQS_AD12N_35",
+    "net": "RF_TX_DATA[9]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "G17",
+    "pin": "IO_L16P_T2_35",
+    "net": "RF_TX_DATA[10]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "G18",
+    "pin": "IO_L16N_T2_35",
+    "net": "RF_TX_DATA[11]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "H16",
+    "pin": "IO_L13P_T2_MRCC_35",
+    "net": "RF_FB_CLK",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "J18",
+    "pin": "IO_L14P_T2_AD4P_SRCC_35",
+    "net": "RF_TX_FRAME",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "J19",
+    "pin": "IO_L10N_T1_AD11N_35",
+    "net": "RF_TX_DATA[7]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "K17",
+    "pin": "IO_L12P_T1_MRCC_35",
+    "net": "RF_DATA_CLK",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "K19",
+    "pin": "IO_L10P_T1_AD11P_35",
+    "net": "RF_TX_DATA[6]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "L16",
+    "pin": "IO_L11P_T1_SRCC_35",
+    "net": "RF_RX_FRAME",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "L19",
+    "pin": "IO_L9P_T1_DQS_AD3P_35",
+    "net": "RF_TX_DATA[4]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "L20",
+    "pin": "IO_L9N_T1_DQS_AD3N_35",
+    "net": "RF_TX_DATA[5]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "M17",
+    "pin": "IO_L8P_T1_AD10P_35",
+    "net": "RF_TX_DATA[2]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "M18",
+    "pin": "IO_L8N_T1_AD10N_35",
+    "net": "RF_TX_DATA[3]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "M19",
+    "pin": "IO_L7P_T1_AD2P_35",
+    "net": "RF_TX_DATA[0]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 6,
+    "ball": "M20",
+    "pin": "IO_L7N_T1_AD2N_35",
+    "net": "RF_TX_DATA[1]",
+    "sheet": "03_Zynq_PL"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "F6",
+    "pin": "TDO_0",
+    "net": "JTAG_TDO",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "F9",
+    "pin": "TCK_0",
+    "net": "JTAG_TCK",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "G6",
+    "pin": "TDI_0",
+    "net": "JTAG_TDI",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "J6",
+    "pin": "TMS_0",
+    "net": "JTAG_TMS",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "L6",
+    "pin": "PROGRAM_B_0",
+    "net": "FPGA_PROGRAM_B",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "M6",
+    "pin": "CFGBVS_0",
+    "net": "+3V3_CONFIG",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "N6",
+    "pin": "RSVDVCC3",
+    "net": "+3V3_CONFIG",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "R6",
+    "pin": "RSVDVCC2",
+    "net": "+3V3_CONFIG",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "R10",
+    "pin": "INIT_B_0",
+    "net": "FPGA_INIT_B",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "R11",
+    "pin": "DONE_0",
+    "net": "FPGA_DONE",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 8,
+    "ball": "T6",
+    "pin": "RSVDVCC1",
+    "net": "+3V3_CONFIG",
+    "sheet": "14_Debug"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "A3",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "A13",
+    "pin": "VCCO_MIO1_501",
+    "net": "+3V3_MIO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "B6",
+    "pin": "VCCO_MIO0_500",
+    "net": "+3V3_MIO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "B16",
+    "pin": "VCCO_MIO1_501",
+    "net": "+3V3_MIO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "C19",
+    "pin": "VCCO_35",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "D2",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "D7",
+    "pin": "VCCO_MIO0_500",
+    "net": "+3V3_MIO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "D12",
+    "pin": "VCCO_MIO1_501",
+    "net": "+3V3_MIO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "E5",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "E15",
+    "pin": "VCCO_MIO1_501",
+    "net": "+3V3_MIO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "F8",
+    "pin": "VCCPAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "F11",
+    "pin": "VCCBATT_0",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "F18",
+    "pin": "VCCO_35",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "G1",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "G7",
+    "pin": "VCCPINT",
+    "net": "+1V0_PS",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "G8",
+    "pin": "VCCPLL",
+    "net": "+1V8_PLL_FILTERED",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "G9",
+    "pin": "VCCPAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "G11",
+    "pin": "VCCBRAM",
+    "net": "+1V0_BRAM",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "G13",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "H4",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "H8",
+    "pin": "VCCPAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "H10",
+    "pin": "VCCBRAM",
+    "net": "+1V0_BRAM",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "H12",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "H14",
+    "pin": "VCCO_35",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "J7",
+    "pin": "VCCPINT",
+    "net": "+1V0_PS",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "J11",
+    "pin": "VCCAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "J13",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "J17",
+    "pin": "VCCO_35",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "K6",
+    "pin": "VCCO_0",
+    "net": "+3V3_CONFIG",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "K8",
+    "pin": "VCCPAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "K12",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "K20",
+    "pin": "VCCO_35",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "L3",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "L7",
+    "pin": "VCCPINT",
+    "net": "+1V0_PS",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "L11",
+    "pin": "VCCAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "L13",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "M8",
+    "pin": "VCCPAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "M12",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "M16",
+    "pin": "VCCO_35",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "N7",
+    "pin": "VCCPINT",
+    "net": "+1V0_PS",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "N9",
+    "pin": "VCCAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "N11",
+    "pin": "VCCAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "N13",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "N19",
+    "pin": "VCCO_34",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "P2",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "P8",
+    "pin": "VCCPINT",
+    "net": "+1V0_PS",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "P10",
+    "pin": "VCCAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "P12",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "R5",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "R7",
+    "pin": "VCCPINT",
+    "net": "+1V0_PS",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "R9",
+    "pin": "VCCAUX",
+    "net": "+1V8_AUX",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "R13",
+    "pin": "VCCINT",
+    "net": "+1V0_PL",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "R15",
+    "pin": "VCCO_34",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "T8",
+    "pin": "VCCO_13",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "T18",
+    "pin": "VCCO_34",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "U1",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "U11",
+    "pin": "VCCO_13",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "V4",
+    "pin": "VCCO_DDR_502",
+    "net": "+1V35_DDR",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "V14",
+    "pin": "VCCO_34",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "W7",
+    "pin": "VCCO_13",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "W17",
+    "pin": "VCCO_34",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "Y10",
+    "pin": "VCCO_13",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 9,
+    "ball": "Y20",
+    "pin": "VCCO_34",
+    "net": "+1V8_PL_IO",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "A8",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "A18",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "B1",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "B11",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "C4",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "C9",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "C14",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "D17",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "E10",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "E20",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "F3",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "F7",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "G10",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "G12",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "G16",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "H7",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "H9",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "H11",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "H13",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "H19",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "J2",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "J8",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "J10",
+    "pin": "GNDADC_0",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "J12",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "K5",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "K7",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "K11",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "K13",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "K15",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "L8",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "L12",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "L18",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "M1",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "M7",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "M11",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "M13",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "N4",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "N8",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "N10",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "N12",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "N14",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "P7",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "P9",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "P11",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "P13",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "P17",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "R8",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "R12",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "R20",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "T3",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "T7",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "T13",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "U6",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "U16",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "V9",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "V19",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "W2",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "W12",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "Y5",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  },
+  {
+    "reference": "U1",
+    "unit": 10,
+    "ball": "Y15",
+    "pin": "GND",
+    "net": "GND",
+    "sheet": "04_Zynq_Power"
+  }
+]

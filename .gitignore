@@ -1,0 +1,11 @@
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
+.kicad-mcp/
+*.bak
+.Xil/
+*.jou
+*.log
+__pycache__/
+*.pyc

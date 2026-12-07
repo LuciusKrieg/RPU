@@ -1,0 +1,373 @@
+[
+  {
+    "reference": "C100",
+    "net": "+1V0_PL",
+    "value": "330uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C101",
+    "net": "+1V0_PL",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C102",
+    "net": "+1V0_PL",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C103",
+    "net": "+1V0_PL",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C104",
+    "net": "+1V0_PL",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C105",
+    "net": "+1V0_PL",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C106",
+    "net": "+1V0_PL",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C107",
+    "net": "+1V0_BRAM",
+    "value": "47uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C108",
+    "net": "+1V0_BRAM",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C109",
+    "net": "+1V0_BRAM",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C110",
+    "net": "+1V8_AUX",
+    "value": "47uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C111",
+    "net": "+1V8_AUX",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C112",
+    "net": "+1V8_AUX",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C113",
+    "net": "+1V0_PS",
+    "value": "100uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C114",
+    "net": "+1V0_PS",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C115",
+    "net": "+1V0_PS",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C116",
+    "net": "+1V0_PS",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C117",
+    "net": "+1V0_PS",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C118",
+    "net": "+1V8_AUX",
+    "value": "100uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C119",
+    "net": "+1V8_AUX",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C120",
+    "net": "+1V8_AUX",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C121",
+    "net": "+1V35_DDR",
+    "value": "100uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C122",
+    "net": "+1V35_DDR",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C123",
+    "net": "+1V35_DDR",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C124",
+    "net": "+1V35_DDR",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C125",
+    "net": "+1V35_DDR",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C126",
+    "net": "+1V35_DDR",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C127",
+    "net": "+3V3_MIO",
+    "value": "100uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C128",
+    "net": "+3V3_MIO",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C129",
+    "net": "+3V3_MIO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C130",
+    "net": "+3V3_MIO",
+    "value": "100uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C131",
+    "net": "+3V3_MIO",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C132",
+    "net": "+3V3_MIO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C133",
+    "net": "+1V8_PL_IO",
+    "value": "47uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C134",
+    "net": "+1V8_PL_IO",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C135",
+    "net": "+1V8_PL_IO",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C136",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C137",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C138",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C139",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C140",
+    "net": "+1V8_PL_IO",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C141",
+    "net": "+1V8_PL_IO",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C142",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C143",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C144",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C145",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C146",
+    "net": "+1V8_PL_IO",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C147",
+    "net": "+1V8_PL_IO",
+    "value": "4.7uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C148",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C149",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C150",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C151",
+    "net": "+1V8_PL_IO",
+    "value": "470nF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  },
+  {
+    "reference": "C152",
+    "net": "+3V3_CONFIG",
+    "value": "47uF",
+    "source": "UG933 v1.13.1 Tables3-1/3-2/3-3; XC7Z020 CLG400 row",
+    "status": "SOURCE_BACKED_BASELINE; MPN_BIAS_ESR_OPEN"
+  }
+]

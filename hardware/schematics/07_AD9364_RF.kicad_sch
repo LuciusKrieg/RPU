@@ -1,0 +1,101 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9d968df3-bb16-406a-86b3-a564185646c4")
+	(paper "A4")
+	(title_block
+		(title "RPU-D1 / 07_AD9364_RF")
+		(rev "002-A")
+		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
+	)
+	(lib_symbols)
+	(text "Reference-derived matching, no circuits yet"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "1cb6bfb6-19af-479c-8c65-c121cc16051f")
+	)
+	(text "07_AD9364_RF"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "2faa330a-1a02-4d71-9957-037fe855c666")
+	)
+	(text "Task 002: verified Zynq endpoints only; incomplete circuits remain OPEN."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "62b61b3e-e57c-4380-860c-3509dc1a21db")
+	)
+	(text "See docs/architecture/INTERFACES.md and PIN-ALLOCATION.md before implementation."
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a205d5e5-30ad-4a78-b93d-0f686f5786f2")
+	)
+	(hierarchical_label "RF_TX_N"
+		(shape input)
+		(at 45.72 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0516efbc-a253-4ee2-9172-0fb8a61ae361")
+	)
+	(hierarchical_label "RF_RX_P"
+		(shape output)
+		(at 45.72 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1fc8a701-9106-4bf5-b759-935272dd6011")
+	)
+	(hierarchical_label "RF_TX_P"
+		(shape input)
+		(at 45.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2eadbac8-f8a0-4f40-9504-cc77e25a9573")
+	)
+	(hierarchical_label "RF_RX_N"
+		(shape output)
+		(at 45.72 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "453c9d76-dc3b-4b6c-98da-1de7a04ec423")
+	)
+)

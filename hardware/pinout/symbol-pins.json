@@ -1,0 +1,2802 @@
+[
+  {
+    "number": "A1",
+    "name": "PS_DDR_DM0_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "A2",
+    "name": "PS_DDR_DQ2_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "A3",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "A4",
+    "name": "PS_DDR_DQ3_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "A5",
+    "name": "PS_MIO6_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "A6",
+    "name": "PS_MIO5_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "A7",
+    "name": "PS_MIO1_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "A8",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "A9",
+    "name": "PS_MIO43_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A10",
+    "name": "PS_MIO37_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A11",
+    "name": "PS_MIO36_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A12",
+    "name": "PS_MIO34_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A13",
+    "name": "VCCO_MIO1_501",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "A14",
+    "name": "PS_MIO32_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A15",
+    "name": "PS_MIO26_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A16",
+    "name": "PS_MIO24_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A17",
+    "name": "PS_MIO20_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A18",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "A19",
+    "name": "PS_MIO16_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "A20",
+    "name": "IO_L2N_T0_AD8N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "B1",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "B2",
+    "name": "PS_DDR_DQS_N0_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "B3",
+    "name": "PS_DDR_DQ1_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "B4",
+    "name": "PS_DDR_DRST_B_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "B5",
+    "name": "PS_MIO9_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "B6",
+    "name": "VCCO_MIO0_500",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "B7",
+    "name": "PS_MIO4_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "B8",
+    "name": "PS_MIO2_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "B9",
+    "name": "PS_MIO51_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "B10",
+    "name": "PS_SRST_B_501",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "B11",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "B12",
+    "name": "PS_MIO48_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "B13",
+    "name": "PS_MIO50_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "B14",
+    "name": "PS_MIO47_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "B15",
+    "name": "PS_MIO45_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "B16",
+    "name": "VCCO_MIO1_501",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "B17",
+    "name": "PS_MIO22_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "B18",
+    "name": "PS_MIO18_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "B19",
+    "name": "IO_L2P_T0_AD8P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "B20",
+    "name": "IO_L1N_T0_AD0N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "C1",
+    "name": "PS_DDR_DQ6_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "C2",
+    "name": "PS_DDR_DQS_P0_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "C3",
+    "name": "PS_DDR_DQ0_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "C4",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "C5",
+    "name": "PS_MIO14_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "C6",
+    "name": "PS_MIO11_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "C7",
+    "name": "PS_POR_B_500",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "C8",
+    "name": "PS_MIO15_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "C9",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "C10",
+    "name": "PS_MIO52_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "C11",
+    "name": "PS_MIO53_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "C12",
+    "name": "PS_MIO49_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "C13",
+    "name": "PS_MIO29_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "C14",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "C15",
+    "name": "PS_MIO30_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "C16",
+    "name": "PS_MIO28_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "C17",
+    "name": "PS_MIO41_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "C18",
+    "name": "PS_MIO39_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "C19",
+    "name": "VCCO_35",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "C20",
+    "name": "IO_L1P_T0_AD0P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "D1",
+    "name": "PS_DDR_DQ5_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "D2",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "D3",
+    "name": "PS_DDR_DQ4_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "D4",
+    "name": "PS_DDR_A13_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "D5",
+    "name": "PS_MIO8_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "D6",
+    "name": "PS_MIO3_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "D7",
+    "name": "VCCO_MIO0_500",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "D8",
+    "name": "PS_MIO7_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "D9",
+    "name": "PS_MIO12_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "D10",
+    "name": "PS_MIO19_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "D11",
+    "name": "PS_MIO23_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "D12",
+    "name": "VCCO_MIO1_501",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "D13",
+    "name": "PS_MIO27_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "D14",
+    "name": "PS_MIO40_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "D15",
+    "name": "PS_MIO33_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "D16",
+    "name": "PS_MIO46_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "D17",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "D18",
+    "name": "IO_L3N_T0_DQS_AD1N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "D19",
+    "name": "IO_L4P_T0_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "D20",
+    "name": "IO_L4N_T0_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "E1",
+    "name": "PS_DDR_DQ7_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "E2",
+    "name": "PS_DDR_DQ8_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "E3",
+    "name": "PS_DDR_DQ9_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "E4",
+    "name": "PS_DDR_A12_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "E5",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "E6",
+    "name": "PS_MIO0_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "E7",
+    "name": "PS_CLK_500",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "E8",
+    "name": "PS_MIO13_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "E9",
+    "name": "PS_MIO10_500",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 1
+  },
+  {
+    "number": "E10",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "E11",
+    "name": "PS_MIO_VREF_501",
+    "pin_type": "passive",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "E12",
+    "name": "PS_MIO42_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "E13",
+    "name": "PS_MIO38_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "E14",
+    "name": "PS_MIO17_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "E15",
+    "name": "VCCO_MIO1_501",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "E16",
+    "name": "PS_MIO31_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "E17",
+    "name": "IO_L3P_T0_DQS_AD1P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "E18",
+    "name": "IO_L5P_T0_AD9P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "E19",
+    "name": "IO_L5N_T0_AD9N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "E20",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "F1",
+    "name": "PS_DDR_DM1_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "F2",
+    "name": "PS_DDR_DQS_N1_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "F3",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "F4",
+    "name": "PS_DDR_A14_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "F5",
+    "name": "PS_DDR_A10_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "F6",
+    "name": "TDO_0",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "F7",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "F8",
+    "name": "VCCPAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "F9",
+    "name": "TCK_0",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "F10",
+    "name": "RSVDGND",
+    "pin_type": "passive",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "F11",
+    "name": "VCCBATT_0",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "F12",
+    "name": "PS_MIO35_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "F13",
+    "name": "PS_MIO44_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "F14",
+    "name": "PS_MIO21_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "F15",
+    "name": "PS_MIO25_501",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 2
+  },
+  {
+    "number": "F16",
+    "name": "IO_L6P_T0_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "F17",
+    "name": "IO_L6N_T0_VREF_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "F18",
+    "name": "VCCO_35",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "F19",
+    "name": "IO_L15P_T2_DQS_AD12P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "F20",
+    "name": "IO_L15N_T2_DQS_AD12N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "G1",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "G2",
+    "name": "PS_DDR_DQS_P1_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "G3",
+    "name": "PS_DDR_DQ10_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "G4",
+    "name": "PS_DDR_A11_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "G5",
+    "name": "PS_DDR_VRN_502",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "G6",
+    "name": "TDI_0",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "G7",
+    "name": "VCCPINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "G8",
+    "name": "VCCPLL",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "G9",
+    "name": "VCCPAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "G10",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "G11",
+    "name": "VCCBRAM",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "G12",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "G13",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "G14",
+    "name": "IO_0_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "G15",
+    "name": "IO_L19N_T3_VREF_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "G16",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "G17",
+    "name": "IO_L16P_T2_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "G18",
+    "name": "IO_L16N_T2_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "G19",
+    "name": "IO_L18P_T2_AD13P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "G20",
+    "name": "IO_L18N_T2_AD13N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "H1",
+    "name": "PS_DDR_DQ14_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "H2",
+    "name": "PS_DDR_DQ13_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "H3",
+    "name": "PS_DDR_DQ11_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "H4",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "H5",
+    "name": "PS_DDR_VRP_502",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "H6",
+    "name": "PS_DDR_VREF0_502",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "H7",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "H8",
+    "name": "VCCPAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "H9",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "H10",
+    "name": "VCCBRAM",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "H11",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "H12",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "H13",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "H14",
+    "name": "VCCO_35",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "H15",
+    "name": "IO_L19P_T3_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "H16",
+    "name": "IO_L13P_T2_MRCC_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "H17",
+    "name": "IO_L13N_T2_MRCC_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "H18",
+    "name": "IO_L14N_T2_AD4N_SRCC_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "H19",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "H20",
+    "name": "IO_L17N_T2_AD5N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "J1",
+    "name": "PS_DDR_DQ15_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "J2",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "J3",
+    "name": "PS_DDR_DQ12_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "J4",
+    "name": "PS_DDR_A9_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "J5",
+    "name": "PS_DDR_BA2_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "J6",
+    "name": "TMS_0",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "J7",
+    "name": "VCCPINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "J8",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "J9",
+    "name": "VCCADC_0",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "J10",
+    "name": "GNDADC_0",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "J11",
+    "name": "VCCAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "J12",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "J13",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "J14",
+    "name": "IO_L20N_T3_AD6N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "J15",
+    "name": "IO_25_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "J16",
+    "name": "IO_L24N_T3_AD15N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "J17",
+    "name": "VCCO_35",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "J18",
+    "name": "IO_L14P_T2_AD4P_SRCC_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "J19",
+    "name": "IO_L10N_T1_AD11N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "J20",
+    "name": "IO_L17P_T2_AD5P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "K1",
+    "name": "PS_DDR_A8_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "K2",
+    "name": "PS_DDR_A1_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "K3",
+    "name": "PS_DDR_A3_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "K4",
+    "name": "PS_DDR_A7_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "K5",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "K6",
+    "name": "VCCO_0",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "K7",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "K8",
+    "name": "VCCPAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "K9",
+    "name": "VP_0",
+    "pin_type": "passive",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "K10",
+    "name": "VREFN_0",
+    "pin_type": "passive",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "K11",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "K12",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "K13",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "K14",
+    "name": "IO_L20P_T3_AD6P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "K15",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "K16",
+    "name": "IO_L24P_T3_AD15P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "K17",
+    "name": "IO_L12P_T1_MRCC_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "K18",
+    "name": "IO_L12N_T1_MRCC_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "K19",
+    "name": "IO_L10P_T1_AD11P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "K20",
+    "name": "VCCO_35",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "L1",
+    "name": "PS_DDR_A5_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "L2",
+    "name": "PS_DDR_CKP_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "L3",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "L4",
+    "name": "PS_DDR_A6_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "L5",
+    "name": "PS_DDR_BA0_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "L6",
+    "name": "PROGRAM_B_0",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "L7",
+    "name": "VCCPINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "L8",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "L9",
+    "name": "VREFP_0",
+    "pin_type": "passive",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "L10",
+    "name": "VN_0",
+    "pin_type": "passive",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "L11",
+    "name": "VCCAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "L12",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "L13",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "L14",
+    "name": "IO_L22P_T3_AD7P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "L15",
+    "name": "IO_L22N_T3_AD7N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "L16",
+    "name": "IO_L11P_T1_SRCC_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "L17",
+    "name": "IO_L11N_T1_SRCC_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "L18",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "L19",
+    "name": "IO_L9P_T1_DQS_AD3P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "L20",
+    "name": "IO_L9N_T1_DQS_AD3N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "M1",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "M2",
+    "name": "PS_DDR_CKN_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "M3",
+    "name": "PS_DDR_A2_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "M4",
+    "name": "PS_DDR_A4_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "M5",
+    "name": "PS_DDR_WE_B_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "M6",
+    "name": "CFGBVS_0",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "M7",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "M8",
+    "name": "VCCPAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "M9",
+    "name": "DXP_0",
+    "pin_type": "passive",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "M10",
+    "name": "DXN_0",
+    "pin_type": "passive",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "M11",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "M12",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "M13",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "M14",
+    "name": "IO_L23P_T3_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "M15",
+    "name": "IO_L23N_T3_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "M16",
+    "name": "VCCO_35",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "M17",
+    "name": "IO_L8P_T1_AD10P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "M18",
+    "name": "IO_L8N_T1_AD10N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "M19",
+    "name": "IO_L7P_T1_AD2P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "M20",
+    "name": "IO_L7N_T1_AD2N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "N1",
+    "name": "PS_DDR_CS_B_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "N2",
+    "name": "PS_DDR_A0_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "N3",
+    "name": "PS_DDR_CKE_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "N4",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "N5",
+    "name": "PS_DDR_ODT_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "N6",
+    "name": "RSVDVCC3",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "N7",
+    "name": "VCCPINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "N8",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "N9",
+    "name": "VCCAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "N10",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "N11",
+    "name": "VCCAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "N12",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "N13",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "N14",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "N15",
+    "name": "IO_L21P_T3_DQS_AD14P_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "N16",
+    "name": "IO_L21N_T3_DQS_AD14N_35",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 6
+  },
+  {
+    "number": "N17",
+    "name": "IO_L23P_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "N18",
+    "name": "IO_L13P_T2_MRCC_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "N19",
+    "name": "VCCO_34",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "N20",
+    "name": "IO_L14P_T2_SRCC_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "P1",
+    "name": "PS_DDR_DQ16_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "P2",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "P3",
+    "name": "PS_DDR_DQ17_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "P4",
+    "name": "PS_DDR_RAS_B_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "P5",
+    "name": "PS_DDR_CAS_B_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "P6",
+    "name": "PS_DDR_VREF1_502",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "P7",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "P8",
+    "name": "VCCPINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "P9",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "P10",
+    "name": "VCCAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "P11",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "P12",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "P13",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "P14",
+    "name": "IO_L6P_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "P15",
+    "name": "IO_L24P_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "P16",
+    "name": "IO_L24N_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "P17",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "P18",
+    "name": "IO_L23N_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "P19",
+    "name": "IO_L13N_T2_MRCC_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "P20",
+    "name": "IO_L14N_T2_SRCC_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "R1",
+    "name": "PS_DDR_DQ19_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "R2",
+    "name": "PS_DDR_DQS_P2_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "R3",
+    "name": "PS_DDR_DQ18_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "R4",
+    "name": "PS_DDR_BA1_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 4
+  },
+  {
+    "number": "R5",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "R6",
+    "name": "RSVDVCC2",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "R7",
+    "name": "VCCPINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "R8",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "R9",
+    "name": "VCCAUX",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "R10",
+    "name": "INIT_B_0",
+    "pin_type": "open_collector",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "R11",
+    "name": "DONE_0",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "R12",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "R13",
+    "name": "VCCINT",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "R14",
+    "name": "IO_L6N_T0_VREF_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "R15",
+    "name": "VCCO_34",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "R16",
+    "name": "IO_L19P_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "R17",
+    "name": "IO_L19N_T3_VREF_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "R18",
+    "name": "IO_L20N_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "R19",
+    "name": "IO_0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "R20",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "T1",
+    "name": "PS_DDR_DM2_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "T2",
+    "name": "PS_DDR_DQS_N2_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "T3",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "T4",
+    "name": "PS_DDR_DQ20_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "T5",
+    "name": "IO_L19P_T3_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "T6",
+    "name": "RSVDVCC1",
+    "pin_type": "input",
+    "side": "left",
+    "unit": 8
+  },
+  {
+    "number": "T7",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "T8",
+    "name": "VCCO_13",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "T9",
+    "name": "IO_L12P_T1_MRCC_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "T10",
+    "name": "IO_L1N_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "T11",
+    "name": "IO_L1P_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "T12",
+    "name": "IO_L2P_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "T13",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "T14",
+    "name": "IO_L5P_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "T15",
+    "name": "IO_L5N_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "T16",
+    "name": "IO_L9P_T1_DQS_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "T17",
+    "name": "IO_L20P_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "T18",
+    "name": "VCCO_34",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "T19",
+    "name": "IO_25_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "T20",
+    "name": "IO_L15P_T2_DQS_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "U1",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "U2",
+    "name": "PS_DDR_DQ22_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "U3",
+    "name": "PS_DDR_DQ23_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "U4",
+    "name": "PS_DDR_DQ21_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "U5",
+    "name": "IO_L19N_T3_VREF_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "U6",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "U7",
+    "name": "IO_L11P_T1_SRCC_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "U8",
+    "name": "IO_L17N_T2_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "U9",
+    "name": "IO_L17P_T2_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "U10",
+    "name": "IO_L12N_T1_MRCC_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "U11",
+    "name": "VCCO_13",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "U12",
+    "name": "IO_L2N_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "U13",
+    "name": "IO_L3P_T0_DQS_PUDC_B_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "U14",
+    "name": "IO_L11P_T1_SRCC_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "U15",
+    "name": "IO_L11N_T1_SRCC_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "U16",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "U17",
+    "name": "IO_L9N_T1_DQS_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "U18",
+    "name": "IO_L12P_T1_MRCC_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "U19",
+    "name": "IO_L12N_T1_MRCC_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "U20",
+    "name": "IO_L15N_T2_DQS_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "V1",
+    "name": "PS_DDR_DQ24_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "V2",
+    "name": "PS_DDR_DQ30_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "V3",
+    "name": "PS_DDR_DQ31_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "V4",
+    "name": "VCCO_DDR_502",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "V5",
+    "name": "IO_L6N_T0_VREF_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "V6",
+    "name": "IO_L22P_T3_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "V7",
+    "name": "IO_L11N_T1_SRCC_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "V8",
+    "name": "IO_L15P_T2_DQS_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "V9",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "V10",
+    "name": "IO_L21N_T3_DQS_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "V11",
+    "name": "IO_L21P_T3_DQS_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "V12",
+    "name": "IO_L4P_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "V13",
+    "name": "IO_L3N_T0_DQS_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "V14",
+    "name": "VCCO_34",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "V15",
+    "name": "IO_L10P_T1_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "V16",
+    "name": "IO_L18P_T2_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "V17",
+    "name": "IO_L21P_T3_DQS_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "V18",
+    "name": "IO_L21N_T3_DQS_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "V19",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "V20",
+    "name": "IO_L16P_T2_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "W1",
+    "name": "PS_DDR_DQ26_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "W2",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "W3",
+    "name": "PS_DDR_DQ29_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "W4",
+    "name": "PS_DDR_DQS_N3_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "W5",
+    "name": "PS_DDR_DQS_P3_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "W6",
+    "name": "IO_L22N_T3_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "W7",
+    "name": "VCCO_13",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "W8",
+    "name": "IO_L15N_T2_DQS_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "W9",
+    "name": "IO_L16N_T2_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "W10",
+    "name": "IO_L16P_T2_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "W11",
+    "name": "IO_L18P_T2_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "W12",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "W13",
+    "name": "IO_L4N_T0_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "W14",
+    "name": "IO_L8P_T1_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "W15",
+    "name": "IO_L10N_T1_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "W16",
+    "name": "IO_L18N_T2_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "W17",
+    "name": "VCCO_34",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "W18",
+    "name": "IO_L22P_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "W19",
+    "name": "IO_L22N_T3_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "W20",
+    "name": "IO_L16N_T2_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "Y1",
+    "name": "PS_DDR_DM3_502",
+    "pin_type": "output",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "Y2",
+    "name": "PS_DDR_DQ28_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "Y3",
+    "name": "PS_DDR_DQ25_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "Y4",
+    "name": "PS_DDR_DQ27_502",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 3
+  },
+  {
+    "number": "Y5",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "Y6",
+    "name": "IO_L13N_T2_MRCC_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "Y7",
+    "name": "IO_L13P_T2_MRCC_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "Y8",
+    "name": "IO_L14N_T2_SRCC_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "Y9",
+    "name": "IO_L14P_T2_SRCC_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "Y10",
+    "name": "VCCO_13",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  },
+  {
+    "number": "Y11",
+    "name": "IO_L18N_T2_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "Y12",
+    "name": "IO_L20P_T3_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "Y13",
+    "name": "IO_L20N_T3_13",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 7
+  },
+  {
+    "number": "Y14",
+    "name": "IO_L8N_T1_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "Y15",
+    "name": "GND",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 10
+  },
+  {
+    "number": "Y16",
+    "name": "IO_L7P_T1_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "Y17",
+    "name": "IO_L7N_T1_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "Y18",
+    "name": "IO_L17P_T2_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "Y19",
+    "name": "IO_L17N_T2_34",
+    "pin_type": "bidirectional",
+    "side": "left",
+    "unit": 5
+  },
+  {
+    "number": "Y20",
+    "name": "VCCO_34",
+    "pin_type": "power_in",
+    "side": "left",
+    "unit": 9
+  }
+]

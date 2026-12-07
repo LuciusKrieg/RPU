@@ -1,0 +1,382 @@
+[
+  {
+    "name": "01_System",
+    "file": "schematics/01_System.kicad_sch",
+    "purpose": "System integration and operating modes",
+    "ports": []
+  },
+  {
+    "name": "02_Zynq_PS",
+    "file": "schematics/02_Zynq_PS.kicad_sch",
+    "purpose": "Processing system, MIO and reset",
+    "ports": [
+      [
+        "PS_CLK",
+        "input"
+      ],
+      [
+        "PS_POR_B",
+        "input"
+      ],
+      [
+        "PS_SRST_B",
+        "input"
+      ],
+      [
+        "GEM0_MDC",
+        "output"
+      ],
+      [
+        "GEM0_MDIO",
+        "bidirectional"
+      ]
+    ]
+  },
+  {
+    "name": "03_Zynq_PL",
+    "file": "schematics/03_Zynq_PL.kicad_sch",
+    "purpose": "Radio capture, DSP fabric and DMA boundary",
+    "ports": [
+      [
+        "RF_RX_DATA[0..11]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[0..11]",
+        "output"
+      ],
+      [
+        "RF_DATA_CLK",
+        "input"
+      ],
+      [
+        "RF_FB_CLK",
+        "output"
+      ],
+      [
+        "RF_RX_FRAME",
+        "input"
+      ],
+      [
+        "RF_TX_FRAME",
+        "output"
+      ]
+    ]
+  },
+  {
+    "name": "04_Zynq_Power",
+    "file": "schematics/04_Zynq_Power.kicad_sch",
+    "purpose": "PS/PL domains and bank supplies",
+    "ports": [
+      [
+        "+1V0_PS",
+        "input"
+      ],
+      [
+        "+1V0_PL",
+        "input"
+      ],
+      [
+        "+1V8_AUX",
+        "input"
+      ],
+      [
+        "PS_POR_B",
+        "output"
+      ]
+    ]
+  },
+  {
+    "name": "05_DDR3",
+    "file": "schematics/05_DDR3.kicad_sch",
+    "purpose": "Two x16 DDR3L devices, 1 GiB, PS x32",
+    "ports": [
+      [
+        "DDR_DQ[0..31]",
+        "bidirectional"
+      ],
+      [
+        "DDR_A[0..14]",
+        "input"
+      ],
+      [
+        "DDR_DQS_P[0..3]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[0..3]",
+        "bidirectional"
+      ],
+      [
+        "DDR_CK_P",
+        "input"
+      ],
+      [
+        "DDR_CK_N",
+        "input"
+      ]
+    ]
+  },
+  {
+    "name": "06_AD9364_Digital",
+    "file": "schematics/06_AD9364_Digital.kicad_sch",
+    "purpose": "CMOS DDR 1R1T, 1.8 V proposal",
+    "ports": [
+      [
+        "RF_RX_DATA[0..11]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[0..11]",
+        "input"
+      ],
+      [
+        "RF_DATA_CLK",
+        "output"
+      ],
+      [
+        "RF_FB_CLK",
+        "input"
+      ],
+      [
+        "RF_RX_FRAME",
+        "output"
+      ],
+      [
+        "RF_TX_FRAME",
+        "input"
+      ]
+    ]
+  },
+  {
+    "name": "07_AD9364_RF",
+    "file": "schematics/07_AD9364_RF.kicad_sch",
+    "purpose": "Reference-derived matching, no circuits yet",
+    "ports": [
+      [
+        "RF_RX_P",
+        "output"
+      ],
+      [
+        "RF_RX_N",
+        "output"
+      ],
+      [
+        "RF_TX_P",
+        "input"
+      ],
+      [
+        "RF_TX_N",
+        "input"
+      ]
+    ]
+  },
+  {
+    "name": "08_AD9364_Power",
+    "file": "schematics/08_AD9364_Power.kicad_sch",
+    "purpose": "Filtered RF analog and digital power domains",
+    "ports": [
+      [
+        "+1V3_RF_A",
+        "input"
+      ],
+      [
+        "+1V3_RF_D",
+        "input"
+      ],
+      [
+        "+1V8_RF_IO",
+        "input"
+      ]
+    ]
+  },
+  {
+    "name": "09_Clocking",
+    "file": "schematics/09_Clocking.kicad_sch",
+    "purpose": "PS, RF, PHY reference clock generation",
+    "ports": [
+      [
+        "RF_REF_CLK",
+        "output"
+      ],
+      [
+        "PS_CLK",
+        "output"
+      ],
+      [
+        "EXT_REF_IN",
+        "input"
+      ],
+      [
+        "REF_SELECT",
+        "input"
+      ]
+    ]
+  },
+  {
+    "name": "10_USB",
+    "file": "schematics/10_USB.kicad_sch",
+    "purpose": "USB 2.0 ULPI PHY and Type-C UFP",
+    "ports": [
+      [
+        "USB_ULPI_D[0..7]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_CLK",
+        "output"
+      ],
+      [
+        "USB_ULPI_DIR",
+        "output"
+      ],
+      [
+        "USB_ULPI_NXT",
+        "output"
+      ],
+      [
+        "USB_ULPI_STP",
+        "input"
+      ]
+    ]
+  },
+  {
+    "name": "11_Ethernet",
+    "file": "schematics/11_Ethernet.kicad_sch",
+    "purpose": "GEM0 RGMII, PHY and magnetics",
+    "ports": [
+      [
+        "GEM0_TXD[0..3]",
+        "input"
+      ],
+      [
+        "GEM0_RXD[0..3]",
+        "output"
+      ],
+      [
+        "GEM0_TX_CLK",
+        "input"
+      ],
+      [
+        "GEM0_RX_CLK",
+        "output"
+      ],
+      [
+        "GEM0_MDC",
+        "input"
+      ],
+      [
+        "GEM0_MDIO",
+        "bidirectional"
+      ]
+    ]
+  },
+  {
+    "name": "12_Boot_Storage",
+    "file": "schematics/12_Boot_Storage.kicad_sch",
+    "purpose": "256 Mbit QSPI and translated microSD",
+    "ports": [
+      [
+        "QSPI_DQ[0..3]",
+        "bidirectional"
+      ],
+      [
+        "QSPI_SCK",
+        "input"
+      ],
+      [
+        "QSPI_CS_B",
+        "input"
+      ],
+      [
+        "SD0_D[0..3]",
+        "bidirectional"
+      ],
+      [
+        "SD0_CMD",
+        "bidirectional"
+      ],
+      [
+        "SD0_CLK",
+        "input"
+      ]
+    ]
+  },
+  {
+    "name": "13_Power_Management",
+    "file": "schematics/13_Power_Management.kicad_sch",
+    "purpose": "Protected external 5 V and USB power policy",
+    "ports": [
+      [
+        "EXT_5V_IN",
+        "input"
+      ],
+      [
+        "USB_VBUS",
+        "input"
+      ],
+      [
+        "SYSTEM_PGOOD",
+        "output"
+      ],
+      [
+        "POWER_ENABLE",
+        "input"
+      ]
+    ]
+  },
+  {
+    "name": "14_Debug",
+    "file": "schematics/14_Debug.kicad_sch",
+    "purpose": "JTAG, UART and test access",
+    "ports": [
+      [
+        "JTAG_TCK",
+        "output"
+      ],
+      [
+        "JTAG_TMS",
+        "output"
+      ],
+      [
+        "JTAG_TDI",
+        "output"
+      ],
+      [
+        "JTAG_TDO",
+        "input"
+      ],
+      [
+        "UART_TX",
+        "input"
+      ],
+      [
+        "UART_RX",
+        "output"
+      ]
+    ]
+  },
+  {
+    "name": "15_Synchronization",
+    "file": "schematics/15_Synchronization.kicad_sch",
+    "purpose": "PPS/trigger protection, translation and timestamps",
+    "ports": [
+      [
+        "PPS_IN",
+        "input"
+      ],
+      [
+        "PPS_OUT",
+        "output"
+      ],
+      [
+        "TRIGGER_IN",
+        "input"
+      ],
+      [
+        "TRIGGER_OUT",
+        "output"
+      ]
+    ]
+  }
+]

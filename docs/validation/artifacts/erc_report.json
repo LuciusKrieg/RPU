@@ -1,0 +1,1395 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-07T17:19:28+0300",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9",
+            "violations": [
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V0_PS",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.1176
+                            },
+                            "uuid": "6c58c6f7-6522-4375-933f-3b469781723a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V0_PL",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.1811
+                            },
+                            "uuid": "19adbd73-85b9-4d5a-ba4b-ac59a183f162"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V8_AUX",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.2446
+                            },
+                            "uuid": "fe1a3939-30b0-4926-8562-251b5eba8e6c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа PS_POR_B",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.3081
+                            },
+                            "uuid": "43cc2477-6d46-4fa1-bff2-6b8e2600fa56"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V3_RF_A",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.8034
+                            },
+                            "uuid": "665e178c-3fd4-4a2f-b550-73bc6fa3895b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V3_RF_D",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.8669
+                            },
+                            "uuid": "84cba8cd-57cc-47a6-96b5-224a8cf5ef2e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V8_RF_IO",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.9304
+                            },
+                            "uuid": "99d25888-bd80-4ee4-aa0e-1a710ea8554d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа GEM0_TXD[0..3]",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 2.4892
+                            },
+                            "uuid": "84569f0b-dd60-41cf-989c-573104d8e603"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа GEM0_RXD[0..3]",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 2.5527
+                            },
+                            "uuid": "ac976d84-b82d-4626-96e7-6a3c261c66eb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа GEM0_TX_CLK",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 2.6162
+                            },
+                            "uuid": "fcbf880d-b01c-46ae-94b1-7a0ee2d6e2f0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа GEM0_RX_CLK",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 2.6797
+                            },
+                            "uuid": "af8c07bd-aa1e-4f49-97e1-7f60ff8b7bcf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа GEM0_MDC",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 2.7432
+                            },
+                            "uuid": "fd81c273-a9b8-45c6-b909-f6635c14af87"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа GEM0_MDIO",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 2.8067
+                            },
+                            "uuid": "f55e52fa-90ee-4a33-aa8a-b490c7d5e0f0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа JTAG_TCK",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.175
+                            },
+                            "uuid": "093a61f8-1097-4b19-a72c-e9016e3c631d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа JTAG_TMS",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.2385
+                            },
+                            "uuid": "97a68a39-4014-4085-a374-690acaca70e0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа JTAG_TDI",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.302
+                            },
+                            "uuid": "5441fb59-ed4f-4eaa-a06f-1c9db178e7e7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа JTAG_TDO",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.3655
+                            },
+                            "uuid": "95fc49ba-916c-4ff5-a93f-eaeebedbfa7a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_RX_DATA[0..11]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 0.4318
+                            },
+                            "uuid": "76cd44f8-b7e4-408f-b3b8-0d52e139fd9a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_TX_DATA[0..11]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 0.4953
+                            },
+                            "uuid": "44e22dc7-04d2-46d9-b72a-ef8de6812598"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_DATA_CLK",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 0.5588
+                            },
+                            "uuid": "c16b15e0-91d9-48e8-abd1-5aa9693b1de3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_FB_CLK",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 0.6223
+                            },
+                            "uuid": "fffed4cd-bedd-42ae-abac-e41a7cdd5cef"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_RX_FRAME",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 0.6858
+                            },
+                            "uuid": "d5746c8a-9219-400e-818c-8d873274c81d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа UART_TX",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.429
+                            },
+                            "uuid": "f6fd0108-2088-4aed-a62a-8c5855ff3c9d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_TX_FRAME",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 0.7493
+                            },
+                            "uuid": "c186ce7a-cf6f-42f0-a30f-dd55314f919e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа UART_RX",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.4925
+                            },
+                            "uuid": "ef785109-3b9e-4515-99bb-acd8e439e9c4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_RX_DATA[0..11]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.1176
+                            },
+                            "uuid": "20f2e325-68bb-4fa4-8646-93a65d276444"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_TX_DATA[0..11]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.1811
+                            },
+                            "uuid": "44de02cc-80f8-4a61-823b-89bc8848ad78"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_DATA_CLK",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.2446
+                            },
+                            "uuid": "9bebdc1c-1a99-4680-89ca-a103fdcc9f77"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_FB_CLK",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.3081
+                            },
+                            "uuid": "18be6891-9411-48b3-9434-af29dab1504a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_RX_FRAME",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.3716
+                            },
+                            "uuid": "b6377ec5-870f-4efa-85c3-55629ad70aba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_TX_FRAME",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.4351
+                            },
+                            "uuid": "37176455-9458-4d9b-9c61-ce52b356427f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V0_PS'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "3c50725f-b284-44ea-af33-74c0b007d5f4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V0_PL'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "67b526ec-5a0b-4052-b9bd-599b12375e40"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V8_AUX'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "facacd81-470d-49ad-8ba7-aab84a2ffbb5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_POR_B'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "5d3a94d8-cabf-44f4-a4ed-25f866f3e321"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_RX_P'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "1fc8a701-9106-4bf5-b759-935272dd6011"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_RX_N'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "453c9d76-dc3b-4b6c-98da-1de7a04ec423"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_TX_P'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "2eadbac8-f8a0-4f40-9504-cc77e25a9573"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_TX_N'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "0516efbc-a253-4ee2-9172-0fb8a61ae361"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'USB_ULPI_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "7a374c6b-992c-4020-afe8-06a1c7fc2c2d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'USB_ULPI_DIR'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "56cca117-1f14-4664-b2d1-a3cd2a9d6a42"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'USB_ULPI_NXT'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "0a4fa177-938a-4b09-9ff4-d5bad14e2afa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'USB_ULPI_STP'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "4b0cd799-1f7c-41e3-9434-36f5757a17a4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'EXT_5V_IN'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "715083bc-69c8-4f79-be99-b684e249d623"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'USB_VBUS'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "b931b39a-d967-4932-b1ab-69cf72f37e70"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'SYSTEM_PGOOD'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "e15f6e84-0b00-436c-b748-fdb34f9dfc44"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'POWER_ENABLE'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "3c1cb542-5240-43b0-9eee-e98685e31a20"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "5f4e3bbd-e427-48b1-9d27-d1cb8dc5af84"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_POR_B'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "1aa020f0-14dd-444a-a25b-fa5bca35e1b1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_SRST_B'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "ac101510-5351-4f78-9622-91be18e34bdf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'GEM0_MDC'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "645954eb-4f2e-451e-834a-1b3ac5f13aaa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'GEM0_MDIO'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "9503a0e5-30e0-4815-a1b6-67c668590cbe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'DDR_CK_P'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "7b9a9e96-807e-4a0f-b51a-b54e659f5601"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'DDR_CK_N'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.1938
+                            },
+                            "uuid": "77824fb7-fc51-47ea-b3d3-6090b9cd4957"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V3_RF_A'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "05c38256-ca30-42d8-83b5-6967fdbce84c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V3_RF_D'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "901bd9ab-0dd8-4ba3-ad3c-9e3a966cda45"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V8_RF_IO'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "a6224823-c7e2-4214-bb9c-5c36f068987e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'GEM0_TX_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "4d883d95-216f-4b93-b736-2406517791c3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'GEM0_RX_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "991c7651-1be5-4dac-b24e-f2292822072d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'GEM0_MDC'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "d84320de-7067-42ec-ad2c-3abc1135df4e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'GEM0_MDIO'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.1938
+                            },
+                            "uuid": "d69c9a6d-7049-4023-8b92-fd112a9f64bc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'JTAG_TCK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "ac1ea010-042e-4872-abc3-e90812e50963"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'JTAG_TMS'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "e6b76921-619a-4190-9041-a9ab4d1359ca"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'JTAG_TDI'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "79261a5b-270b-40da-970d-dfb4f4ac426a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'JTAG_TDO'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "bc9de922-5813-4b00-8c10-cc07385303ba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'UART_TX'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "728b72b1-d10c-47ad-8fa9-15f69c44b164"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'UART_RX'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.1938
+                            },
+                            "uuid": "670fd31e-3baa-4bcc-b56b-e418b7bbe7dc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_DATA_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "136e6e3f-6f74-47a1-b9ed-4ad58994ebe4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_FB_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "538bca14-2d4b-4a3c-9393-29215c1baece"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_RX_FRAME'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "b5608148-60dc-49e0-a079-a80580697bc6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_TX_FRAME'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.1938
+                            },
+                            "uuid": "40af3c6b-797f-4254-9c7b-95579f0b7a28"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_DATA_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "ff6b0666-0955-4d5f-8c09-0fc786ae0c8b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_FB_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "a1ff7ae9-f767-4a7a-a600-dce7c2a7ac7f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_RX_FRAME'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "6114cf7b-eca4-453d-aa03-b8062b4ad6fa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_TX_FRAME'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.1938
+                            },
+                            "uuid": "d6d8e045-d965-4760-aac6-24b6ed1a37d6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_REF_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "db7a7399-ca16-4240-9603-15fdd9e5b54d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "99e47aeb-0772-44a1-a1f7-5594016fedcc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'EXT_REF_IN'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "478cd366-24d5-434c-b640-ccb1cb36e640"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'REF_SELECT'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "85046c6a-452e-4938-aedf-81e40fb12fd0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'QSPI_SCK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "08a13a31-1136-4091-92ee-3217c61cf855"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'QSPI_CS_B'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "d74fd4bd-2309-430b-9c4b-0e249deaaaaa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'SD0_CMD'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "d5d66d76-37d9-45ad-b4ee-9c3fed9eb7ca"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'SD0_CLK'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.1938
+                            },
+                            "uuid": "a9995cdf-07f7-42fa-b5a9-438ea111caa6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PPS_IN'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "1fb73eec-abdd-4db6-bf29-9a6a3eb995aa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PPS_OUT'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "2e238814-4c21-4efb-87a0-d12fa175df1d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'TRIGGER_IN'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "58a702ea-239e-4ad0-a3a9-4cd87fc79c97"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'TRIGGER_OUT'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "8dc0e623-7cff-4af6-ac53-93d0cf1de673"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                }
+            ]
+        },
+        {
+            "path": "/01_System/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/450a62e4-84ed-422b-abdd-358f3e683495",
+            "violations": []
+        },
+        {
+            "path": "/02_Zynq_PS/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/dafda55f-15b7-4fcd-a572-2d326f3ac4b7",
+            "violations": []
+        },
+        {
+            "path": "/03_Zynq_PL/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/521377c6-e91e-4e1f-91d1-98eab2f3f33e",
+            "violations": []
+        },
+        {
+            "path": "/04_Zynq_Power/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/74ffe2b4-f0f3-4739-883c-e29c4b327a42",
+            "violations": []
+        },
+        {
+            "path": "/05_DDR3/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/05f49768-0ab6-49b7-8acf-35d2f67178b7",
+            "violations": []
+        },
+        {
+            "path": "/06_AD9364_Digital/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/1ab7db25-8c50-46c5-825d-1027c88a2f21",
+            "violations": []
+        },
+        {
+            "path": "/07_AD9364_RF/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/76950c90-83fb-4320-b78b-91ef391ff320",
+            "violations": []
+        },
+        {
+            "path": "/08_AD9364_Power/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/77449cd8-8f8f-42f4-8b21-55ae791b80cc",
+            "violations": []
+        },
+        {
+            "path": "/09_Clocking/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/1256ae4f-756a-4c18-90ea-f49af84e5869",
+            "violations": []
+        },
+        {
+            "path": "/10_USB/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/181ec8c3-9a71-40a4-a146-44f1042e6de3",
+            "violations": []
+        },
+        {
+            "path": "/11_Ethernet/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/f0619ed9-d1c2-4ead-adf5-634dcad13e33",
+            "violations": []
+        },
+        {
+            "path": "/12_Boot_Storage/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/ad61b8f3-1212-46ce-a9ef-059ca0dc6094",
+            "violations": []
+        },
+        {
+            "path": "/13_Power_Management/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4",
+            "violations": []
+        },
+        {
+            "path": "/14_Debug/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/5155bb83-04c8-4074-a68b-4c622bf7c666",
+            "violations": []
+        },
+        {
+            "path": "/15_Synchronization/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6",
+            "violations": []
+        }
+    ],
+    "source": "RPU-1.kicad_sch"
+}

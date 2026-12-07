@@ -1,0 +1,967 @@
+{
+  "status": "PASS_PIN_MAP_PACKAGE_GEOMETRY",
+  "source": "Micron 4Gb_DDR3L Rev R 09/18 Fig7 p18; Fig13 p28; Table4 pp21-22. Manufacturer-authored PDF served by DatasheetArchive mirror; original binary checksum not available. Official catalog cross-checked.",
+  "pads": [
+    {
+      "ball": "A1",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": -6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "A2",
+      "official_name": "DQ13",
+      "symbol_name": "DQ13",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": -6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "A3",
+      "official_name": "DQ15",
+      "symbol_name": "DQ15",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": -6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "A7",
+      "official_name": "DQ12",
+      "symbol_name": "DQ12",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": -6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "A8",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": -6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "A9",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": -6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "B1",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": -5.2,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "B2",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": -5.2,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "B3",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": -5.2,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "B7",
+      "official_name": "UDQS#",
+      "symbol_name": "~{UDQS}",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": -5.2,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "B8",
+      "official_name": "DQ14",
+      "symbol_name": "DQ14",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": -5.2,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "B9",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": -5.2,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "C1",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": -4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "C2",
+      "official_name": "DQ11",
+      "symbol_name": "DQ11",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": -4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "C3",
+      "official_name": "DQ9",
+      "symbol_name": "DQ9",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": -4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "C7",
+      "official_name": "UDQS",
+      "symbol_name": "UDQS",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": -4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "C8",
+      "official_name": "DQ10",
+      "symbol_name": "DQ10",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": -4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "C9",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": -4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "D1",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": -3.5999999999999996,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "D2",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": -3.5999999999999996,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "D3",
+      "official_name": "UDM",
+      "symbol_name": "UDM",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": -3.5999999999999996,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "D7",
+      "official_name": "DQ8",
+      "symbol_name": "DQ8",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": -3.5999999999999996,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "D8",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": -3.5999999999999996,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "D9",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": -3.5999999999999996,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "E1",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": -2.8,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "E2",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": -2.8,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "E3",
+      "official_name": "DQ0",
+      "symbol_name": "DQ0",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": -2.8,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "E7",
+      "official_name": "LDM",
+      "symbol_name": "LDM",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": -2.8,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "E8",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": -2.8,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "E9",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": -2.8,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "F1",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": -2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "F2",
+      "official_name": "DQ2",
+      "symbol_name": "DQ2",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": -2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "F3",
+      "official_name": "LDQS",
+      "symbol_name": "LDQS",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": -2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "F7",
+      "official_name": "DQ1",
+      "symbol_name": "DQ1",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": -2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "F8",
+      "official_name": "DQ3",
+      "symbol_name": "DQ3",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": -2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "F9",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": -2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "G1",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": -1.1999999999999993,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "G2",
+      "official_name": "DQ6",
+      "symbol_name": "DQ6",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": -1.1999999999999993,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "G3",
+      "official_name": "LDQS#",
+      "symbol_name": "~{LDQS}",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": -1.1999999999999993,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "G7",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": -1.1999999999999993,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "G8",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": -1.1999999999999993,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "G9",
+      "official_name": "VSSQ",
+      "symbol_name": "V_{SSQ}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": -1.1999999999999993,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "H1",
+      "official_name": "VREFDQ",
+      "symbol_name": "V_{REFDQ}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": -0.39999999999999947,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "H2",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": -0.39999999999999947,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "H3",
+      "official_name": "DQ4",
+      "symbol_name": "DQ4",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": -0.39999999999999947,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "H7",
+      "official_name": "DQ7",
+      "symbol_name": "DQ7",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": -0.39999999999999947,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "H8",
+      "official_name": "DQ5",
+      "symbol_name": "DQ5",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": -0.39999999999999947,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "H9",
+      "official_name": "VDDQ",
+      "symbol_name": "V_{DDQ}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": -0.39999999999999947,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "J1",
+      "official_name": "NC",
+      "symbol_name": "NC",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": 0.40000000000000036,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "J2",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": 0.40000000000000036,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "J3",
+      "official_name": "RAS#",
+      "symbol_name": "~{RAS}",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": 0.40000000000000036,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "J7",
+      "official_name": "CK",
+      "symbol_name": "CK",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": 0.40000000000000036,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "J8",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": 0.40000000000000036,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "J9",
+      "official_name": "NC",
+      "symbol_name": "NC",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": 0.40000000000000036,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "K1",
+      "official_name": "ODT",
+      "symbol_name": "ODT",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": 1.2000000000000002,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "K2",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": 1.2000000000000002,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "K3",
+      "official_name": "CAS#",
+      "symbol_name": "~{CAS}",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": 1.2000000000000002,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "K7",
+      "official_name": "CK#",
+      "symbol_name": "~{CK}",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": 1.2000000000000002,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "K8",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": 1.2000000000000002,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "K9",
+      "official_name": "CKE",
+      "symbol_name": "CKE",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": 1.2000000000000002,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "L1",
+      "official_name": "NC",
+      "symbol_name": "NC",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": 2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "L2",
+      "official_name": "CS#",
+      "symbol_name": "~{CS}",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": 2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "L3",
+      "official_name": "WE#",
+      "symbol_name": "~{WE}",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": 2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "L7",
+      "official_name": "A10/AP",
+      "symbol_name": "A10/AP",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": 2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "L8",
+      "official_name": "ZQ",
+      "symbol_name": "ZQ",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": 2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "L9",
+      "official_name": "NC",
+      "symbol_name": "NC",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": 2.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "M1",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": 2.8000000000000007,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "M2",
+      "official_name": "BA0",
+      "symbol_name": "BA0",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": 2.8000000000000007,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "M3",
+      "official_name": "BA2",
+      "symbol_name": "BA2",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": 2.8000000000000007,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "M7",
+      "official_name": "NC",
+      "symbol_name": "NC",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": 2.8000000000000007,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "M8",
+      "official_name": "VREFCA",
+      "symbol_name": "V_{REFCA}",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": 2.8000000000000007,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "M9",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": 2.8000000000000007,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "N1",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": 3.6000000000000014,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "N2",
+      "official_name": "A3",
+      "symbol_name": "A3",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": 3.6000000000000014,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "N3",
+      "official_name": "A0",
+      "symbol_name": "A0",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": 3.6000000000000014,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "N7",
+      "official_name": "A12/BC#",
+      "symbol_name": "A12/~{BC}",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": 3.6000000000000014,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "N8",
+      "official_name": "BA1",
+      "symbol_name": "BA1",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": 3.6000000000000014,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "N9",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": 3.6000000000000014,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "P1",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": 4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "P2",
+      "official_name": "A5",
+      "symbol_name": "A5",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": 4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "P3",
+      "official_name": "A2",
+      "symbol_name": "A2",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": 4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "P7",
+      "official_name": "A1",
+      "symbol_name": "A1",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": 4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "P8",
+      "official_name": "A4",
+      "symbol_name": "A4",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": 4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "P9",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": 4.4,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "R1",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": 5.200000000000001,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "R2",
+      "official_name": "A7",
+      "symbol_name": "A7",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": 5.200000000000001,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "R3",
+      "official_name": "A9",
+      "symbol_name": "A9",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": 5.200000000000001,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "R7",
+      "official_name": "A11",
+      "symbol_name": "A11",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": 5.200000000000001,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "R8",
+      "official_name": "A6",
+      "symbol_name": "A6",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": 5.200000000000001,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "R9",
+      "official_name": "VDD",
+      "symbol_name": "V_{DD}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": 5.200000000000001,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "T1",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": -3.2,
+      "y_mm": 6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "T2",
+      "official_name": "RESET#",
+      "symbol_name": "~{RESET}",
+      "match": true,
+      "x_mm": -2.4000000000000004,
+      "y_mm": 6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "T3",
+      "official_name": "A13",
+      "symbol_name": "A13",
+      "match": true,
+      "x_mm": -1.6,
+      "y_mm": 6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "T7",
+      "official_name": "A14",
+      "symbol_name": "A14",
+      "match": true,
+      "x_mm": 1.6000000000000005,
+      "y_mm": 6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "T8",
+      "official_name": "A8",
+      "symbol_name": "A8",
+      "match": true,
+      "x_mm": 2.4000000000000004,
+      "y_mm": 6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    },
+    {
+      "ball": "T9",
+      "official_name": "VSS",
+      "symbol_name": "V_{SS}",
+      "match": true,
+      "x_mm": 3.2,
+      "y_mm": 6.0,
+      "land_mm": 0.52,
+      "mask_opening_mm": 0.42
+    }
+  ],
+  "assembly": "0.52 mm copper with -0.05 mm mask margin yields manufacturer drawing 0.42 mm SMD opening; paste policy requires assembler approval"
+}

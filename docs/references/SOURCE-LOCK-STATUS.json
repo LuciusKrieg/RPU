@@ -1,0 +1,13 @@
+{
+  "review_date": "2026-12-07",
+  "build_locked": false,
+  "reason": "Hardware sources/normalized official package data partially locked; exact remaining components and original source archives pending. Vivado deferred by owner; full ADI HDL checkout absent.",
+  "observed_snapshots": {
+    "community-zynq": "f2f0a422ae954a154e1929b15962e26f9cdf078d",
+    "maia-history": "c96c496a63d720912fcd56e530b905c8bc2c6c84"
+  },
+  "latest_head_claimed": false,
+  "task002_manifest": "docs/setup/dependency-manifest.json",
+  "package_maps_acquired": true,
+  "package_map_representation": "Normalized web-rendered text, not raw server-byte checksum"
+}

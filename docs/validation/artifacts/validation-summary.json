@@ -1,0 +1,24 @@
+{
+  "native-erc.json": {
+    "violations": 87,
+    "types": {
+      "pin_not_connected": 31,
+      "label_dangling": 56
+    },
+    "status": "FAIL",
+    "exit_code": 5
+  },
+  "native-drc.json": {
+    "violations": 1,
+    "types": {
+      "invalid_outline": 1
+    },
+    "status": "FAIL",
+    "exit_code": 5
+  },
+  "structure": {
+    "status": "PASS",
+    "sheets": 16,
+    "contract_ports": 69
+  }
+}

@@ -1,0 +1,4 @@
+COMMAND: kicad-cli sch erc --format json --output docs/validation/task002/native-erc.json hardware/RPU-1.kicad_sch
+EXIT: 0
+Found 273 violations
+Saved ERC Report to docs/validation/task002/native-erc.json

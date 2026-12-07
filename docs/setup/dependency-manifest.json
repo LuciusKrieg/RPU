@@ -1,0 +1,96 @@
+{
+  "tool_target": {
+    "KiCad": "9.0.7",
+    "KiCad_MCP": "4.22.6",
+    "Vivado": "2025.1",
+    "part": "xc7z020clg400-1"
+  },
+  "build_locked": false,
+  "reason": "Vivado and full ADI HDL commit/tool tuple absent; manufacturer DDR base datasheet absent",
+  "assets": [
+    {
+      "path": "docs/references/ds187-XC7Z010-XC7Z020-Data-Sheet.pdf",
+      "sha256": "61e245380c01d2b9cc1350d529265d185e04c1c0379b0fdb3adcba76585c8dac"
+    },
+    {
+      "path": "docs/references/ug471_7Series_SelectIO.pdf",
+      "sha256": "187298d2c8072595f00e433fab42082c0ced0ae0e2fd60599188d1cc9dc5788e"
+    },
+    {
+      "path": "docs/references/ug865-Zynq-7000-Pkg-Pinout.pdf",
+      "sha256": "582c7df66888d97b1bce1fd6afaa5e007b30b0e2c73e985e1c2904fb870f8610"
+    },
+    {
+      "path": "docs/references/ug933-Zynq-7000-PCB.pdf",
+      "sha256": "6fde2b63f9e2a084f148be6318214bcd76457383d9831313707caf631dbd5d47"
+    },
+    {
+      "path": "docs/references/xc7z010clg400pkg.web.txt",
+      "sha256": "0919612e6d7df95597071812ed4759200d9e4c0079641dd90e500fdd65fff281"
+    },
+    {
+      "path": "docs/references/xc7z020clg400pkg.web.txt",
+      "sha256": "04137ce6241e6326078059e5648e44531688369b10f4a0d3928f8cac4c1b0399"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_BGA.pretty/Micron_FBGA-96_8x14mm_Layout9x16_P0.8mm.kicad_mod",
+      "sha256": "cc3197dc9d9dd1ae804f682084d6c9f6a0b29cc1935b022f2d54b5958e6440f1"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_BGA.pretty/Xilinx_CLG400.kicad_mod",
+      "sha256": "7aba5a9a28bdc63739d90cd6da4cb2290342aebe85b941b2e2e9c8d42f6adad1"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/C_0402_1005Metric.kicad_mod",
+      "sha256": "b53002c0ebf9dbb15d9d3e6b34ce21201e720204ed2791912ed31ec4aae5ab38"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/C_0603_1608Metric.kicad_mod",
+      "sha256": "8d6dbd0ab886b6d547d3bccf8bdc35ab7946349e30aecbd9d36b1daaebb732ae"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/C_0805_2012Metric.kicad_mod",
+      "sha256": "caf2b0193a91f7b8938355b456044d42bd51aedb8211d628d5f70202c64650c0"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/C_1210_3225Metric.kicad_mod",
+      "sha256": "85d8ccdad238d22d16a0bcd00f2630c7610a90af1a951547840508f01e41ef42"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/L_0603_1608Metric.kicad_mod",
+      "sha256": "bc8eb38451fe50c5e835471e71bab78a4707588d324e7ad08310472ba9e52fa3"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/PinHeader_1x04_P1.27mm_Vertical.kicad_mod",
+      "sha256": "1516e64b291f05806b16c7870ef0dc9e06a667d07c9528ecfc7364694301046d"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/PinHeader_1x06_P1.27mm_Vertical.kicad_mod",
+      "sha256": "401bbe384625655b54ce47586ef868b231d23f1da2c6b8df8e6a3260f8f12e37"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/R_0603_1608Metric.kicad_mod",
+      "sha256": "a5aa103f566f8e70bc5518b06f89f0528daccdbd2da76a09e57dd521ec394309"
+    },
+    {
+      "path": "hardware/libraries/footprints/RPU_Passive.pretty/SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_NumberLabels.kicad_mod",
+      "sha256": "b4189d806106dc0e420f37766c6fc4720d02e4a5d3f8097393a4db244343be28"
+    },
+    {
+      "path": "hardware/libraries/symbols/RPU_Memory.kicad_sym",
+      "sha256": "70bd85084bcf3a5e68f491f3b24921844e33967c84f088c940763c28ee4df9cc"
+    },
+    {
+      "path": "hardware/libraries/symbols/RPU_Passive.kicad_sym",
+      "sha256": "e8fb3750b44063990dda958b61ad94afdf75b5d652214a4d966f2c7b8d994125"
+    },
+    {
+      "path": "hardware/libraries/symbols/RPU_Zynq.kicad_sym",
+      "sha256": "f5f9595c14ed270e67aa3685d28d8b7a81f369c1f74992db7427d22eac24f6cb"
+    },
+    {
+      "path": "hardware/libraries/symbols/staging/RPU_AD9364.kicad_sym",
+      "sha256": "ff78502d8cbc75b972c9b611939a31ba83edeb6c28f3137639a0dc2a0ec72472"
+    }
+  ]
+}

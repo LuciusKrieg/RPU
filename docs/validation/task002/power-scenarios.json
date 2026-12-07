@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "startup",
+    "load_W": 5.413,
+    "assumed_efficiency": 0.85,
+    "input_W": 6.369,
+    "input_A_at_5V": 1.274,
+    "status": "ASSUMED_NOT_MEASURED"
+  },
+  {
+    "mode": "idle",
+    "load_W": 2.019,
+    "assumed_efficiency": 0.85,
+    "input_W": 2.376,
+    "input_A_at_5V": 0.475,
+    "status": "ASSUMED_NOT_MEASURED"
+  },
+  {
+    "mode": "rx",
+    "load_W": 4.304,
+    "assumed_efficiency": 0.85,
+    "input_W": 5.063,
+    "input_A_at_5V": 1.013,
+    "status": "ASSUMED_NOT_MEASURED"
+  },
+  {
+    "mode": "tx",
+    "load_W": 4.629,
+    "assumed_efficiency": 0.85,
+    "input_W": 5.446,
+    "input_A_at_5V": 1.089,
+    "status": "ASSUMED_NOT_MEASURED"
+  },
+  {
+    "mode": "full_duplex",
+    "load_W": 6.165,
+    "assumed_efficiency": 0.85,
+    "input_W": 7.253,
+    "input_A_at_5V": 1.451,
+    "status": "ASSUMED_NOT_MEASURED"
+  },
+  {
+    "mode": "max_dsp",
+    "load_W": 9.016,
+    "assumed_efficiency": 0.85,
+    "input_W": 10.607,
+    "input_A_at_5V": 2.121,
+    "status": "ASSUMED_NOT_MEASURED"
+  },
+  {
+    "mode": "combined_peak",
+    "load_W": 12.216,
+    "assumed_efficiency": 0.8,
+    "input_W": 15.27,
+    "input_A_at_5V": 3.054,
+    "status": "ASSUMED_NOT_MEASURED"
+  }
+]

@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-07",
+  "scope": "All deliverable files except this self-referential manifest, .git, transient MCP data and Python caches",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 98,
+      "sha256": "5d2a8eda86f05fd5864ac23002c541707af101bf08795d6a26823062837e3ab4"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 1589,
+      "sha256": "1f21c60e25280db7e0aff4cab90140168cc15cca950ed634073c0cdec5d2ff12"
+    },
+    {
+      "path": "LICENSE-STATUS.md",
+      "bytes": 835,
+      "sha256": "253cd043cda65da7e3521afb92bc3516a7b7bb06892a0996a2b083a8e91fd966"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3256,
+      "sha256": "94046a4684f05251c7190a2ca487ea870843efbfabf28185353454a0ede7f483"
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "bytes": 3141,
+      "sha256": "e9c212303c65744d607b73d787f17c21c3f6d4e4aa482fa4114f83e234a0ef94"
+    },
+    {
+      "path": "docs/architecture/INTERFACES.md",
+      "bytes": 6999,
+      "sha256": "9c0b34a7ca31e67af685fbca14c7be10a93fe42f3b1023be2cf52343ac64b0e1"
+    },
+    {
+      "path": "docs/architecture/MEMORY.md",
+      "bytes": 3616,
+      "sha256": "2b4619f4e69bf2cbf11263992f5e29eb9878fc65d10611709d2dd884b4fab2b5"
+    },
+    {
+      "path": "docs/architecture/PCB-PLAN.md",
+      "bytes": 5004,
+      "sha256": "a4bac8fe2274b803d24e6a7c23f21afa19b8ae3ab007b94992daa104289f4069"
+    },
+    {
+      "path": "docs/architecture/PIN-ALLOCATION.md",
+      "bytes": 5043,
+      "sha256": "6caff706fa2846521c8e3cd5eb325332d090ba861406bc995b837cd66721a823"
+    },
+    {
+      "path": "docs/architecture/POWER-TREE.md",
+      "bytes": 9308,
+      "sha256": "e9e785f8c7bad9685229e0c57516e70de638a9f739d41e5b11390c7d3ababdf7"
+    },
+    {
+      "path": "docs/architecture/RPU-FABRIC.md",
+      "bytes": 9232,
+      "sha256": "e5175e632e1a601390281d3b86ae8f95b30683f63fb0c2c2b8eba2792b0f13f6"
+    },
+    {
+      "path": "docs/architecture/SYSTEM-ARCHITECTURE.md",
+      "bytes": 5628,
+      "sha256": "56a057ab827935acac1124d0303f5ef661d667e4a2d12d75da61363ff2d205d7"
+    },
+    {
+      "path": "docs/architecture/floorplan.svg",
+      "bytes": 2684,
+      "sha256": "4a44a95f6302e4a1cb4b7f5cdab8b99d08f60e285674ebb3d1d33e0788075451"
+    },
+    {
+      "path": "docs/architecture/sheet-contracts.json",
+      "bytes": 6317,
+      "sha256": "0e172f165ddb839319f134bfdf722da8a6990016836f05716fe4dd6f6f3ea331"
+    },
+    {
+      "path": "docs/architecture/system-block-diagram.svg",
+      "bytes": 3539,
+      "sha256": "5fa30854df32135773ad103104927fb8c102079922f9f72b2f2e62406b08c8dd"
+    },
+    {
+      "path": "docs/decisions/ADR-001-zynq-selection.md",
+      "bytes": 3993,
+      "sha256": "e6bd924ccfce9cd86d932cef74fb7c8c88aba76d861eed41f34fb373b90c19f0"
+    },
+    {
+      "path": "docs/references/REFERENCE-DESIGNS.md",
+      "bytes": 9298,
+      "sha256": "018fac0b88525797072ca90f2357fbca798cc78514b95fb4188c166da7d720e3"
+    },
+    {
+      "path": "docs/references/SOURCE-LOCK-STATUS.json",
+      "bytes": 377,
+      "sha256": "8da070eaa6a873367a8e29c108b1bdc0635e538393b3712adff90d5b18708e21"
+    },
+    {
+      "path": "docs/validation/OPEN-ISSUES.md",
+      "bytes": 5087,
+      "sha256": "d5ac82dc63edd8143685babc12dbc6da02a12c6ee826abbd9d663c00f152e6fd"
+    },
+    {
+      "path": "docs/validation/TASK-001-REPORT.md",
+      "bytes": 6200,
+      "sha256": "7ee63793e6c4e097b482b675d71e940912fe432a1f032b9588ecaf67c99b544c"
+    },
+    {
+      "path": "docs/validation/TASK-001-VALIDATION.md",
+      "bytes": 4995,
+      "sha256": "160b249b9328280642f33c37159ff44c33085dfecb1f90237d59ea93ba336837"
+    },
+    {
+      "path": "docs/validation/artifacts/drc_report.json",
+      "bytes": 843,
+      "sha256": "18faffae2dbeee6f3ef889eee952a7e00d4526ddcb380521d5bb41aa79bb4b72"
+    },
+    {
+      "path": "docs/validation/artifacts/erc_report.json",
+      "bytes": 59637,
+      "sha256": "d5489006deb5b8001f14bb2709d651fe88e62d0b1f83f2e8cef6d68fefd8cfcc"
+    },
+    {
+      "path": "docs/validation/artifacts/floorplan.png",
+      "bytes": 64746,
+      "sha256": "75face883e7b11e93533066065abcf11412c20b286dfb42290ac6e6cd7db4b75"
+    },
+    {
+      "path": "docs/validation/artifacts/hierarchy.png",
+      "bytes": 690501,
+      "sha256": "db97a3b2262e471721f25bf1c7ba8ed0283958e9045a19099c321fc834a2215c"
+    },
+    {
+      "path": "docs/validation/artifacts/mcp-capabilities.json",
+      "bytes": 8658,
+      "sha256": "2be75ebf8e08ed8606648148cdc4b777384dd72d74efc8832873f7f0b88771a6"
+    },
+    {
+      "path": "docs/validation/artifacts/native-drc.json",
+      "bytes": 763,
+      "sha256": "048f6c7ec0bc3478e38ad9f54cd4addc2d1654624570189d02550e4d8be6ff32"
+    },
+    {
+      "path": "docs/validation/artifacts/native-erc.json",
+      "bytes": 55884,
+      "sha256": "b65ebebbed8f8bdb10f71aacdd6722f8643639fc05aef4b49fa9e8d0fdc9d1c8"
+    },
+    {
+      "path": "docs/validation/artifacts/structure-check.txt",
+      "bytes": 189,
+      "sha256": "8516d82d6b05d31f9d84910465eeb4f76780994c1b07825a471b9a72111aaa24"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-01_System.svg",
+      "bytes": 268984,
+      "sha256": "223bfe2ec1bd48fa2c54ec0b55c74f1e5b5ba7d05ae6ac0be116adf301a9c60d"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-02_Zynq_PS.svg",
+      "bytes": 189892,
+      "sha256": "10785ebebe0d2ca23e8b4cf9cc833084bc6d6f12ef823a7ed1b01e443f7f3f7d"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-03_Zynq_PL.svg",
+      "bytes": 190596,
+      "sha256": "5291dc516dbc39bd486c527a2bcde0c536607db0a9398d14330ad05898d1ab6f"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-04_Zynq_Power.svg",
+      "bytes": 184001,
+      "sha256": "af5ea0e7ba910082f0ec5f08c90476dd6d455ce689130e1a2c63dce52543d2c1"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-05_DDR3.svg",
+      "bytes": 200625,
+      "sha256": "969acd61958841438dfcea35deb5fd18f0aa48ba00691b5e4256d2265736770c"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-06_AD9364_Digital.svg",
+      "bytes": 207153,
+      "sha256": "e682cf2d8c643ecf7875c8f2e2f790512241e0a85f1fbbf0bab473886b777c37"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-07_AD9364_RF.svg",
+      "bytes": 184844,
+      "sha256": "26d0516b15e84098669ce4cb82b859e28f206fa85fad5f930bd556dea4228735"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-08_AD9364_Power.svg",
+      "bytes": 199708,
+      "sha256": "d70f9896d8d3414c1ca4715d2888722884ca57e9d14bb34ede3f924705592700"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-09_Clocking.svg",
+      "bytes": 187571,
+      "sha256": "c28684e5be5708ffc149d71520c7d503457fdb32f821a944854534be03c425df"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-10_USB.svg",
+      "bytes": 187878,
+      "sha256": "305d5569745f62b88e1b58984834b5200fe3cb6478627d578374c237d988bf28"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-11_Ethernet.svg",
+      "bytes": 190825,
+      "sha256": "0072a21a8c3346866051865d5da4452a85f00eb635cf24b00643dcc675ab594e"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-12_Boot_Storage.svg",
+      "bytes": 217710,
+      "sha256": "8a8226785b44c49f2ee77c199926345b046e3add3b4419274f1f39b9dfe8aaa9"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-13_Power_Management.svg",
+      "bytes": 206122,
+      "sha256": "063817327ab2f30ca587b3b2d171d781e044c5a7a65ae3d556c7b264299c415e"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-14_Debug.svg",
+      "bytes": 177039,
+      "sha256": "7bea5cece1f4be997c479fc1abf04f5036b4100d8012af855567396b59a1d93b"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1-15_Synchronization.svg",
+      "bytes": 205357,
+      "sha256": "5e56f692859017bc5aebec1c4c493f348593d9327c2e0576f2ff3d5b714e0dcb"
+    },
+    {
+      "path": "docs/validation/artifacts/svg/RPU-1.svg",
+      "bytes": 1090900,
+      "sha256": "128a1bf16988e9d8e21230dfc7e507ee08ce3f3fb62c2edee90a2778899582cf"
+    },
+    {
+      "path": "docs/validation/artifacts/validation-summary.json",
+      "bytes": 400,
+      "sha256": "a039ec452613ba6df1278509eb72d3cf04b8eea4df1d2e1c28bbfb6401ebadb2"
+    },
+    {
+      "path": "firmware/device-tree/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "firmware/linux/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "firmware/runtime/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gateware/constraints/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gateware/ip/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gateware/rtl/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gateware/simulations/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "gateware/vivado/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware/RPU-1.kicad_pcb",
+      "bytes": 6973,
+      "sha256": "4f4b05c9c95eff0fee581a76101a41dd8be350ff1e117229c309fd67da2dd95a"
+    },
+    {
+      "path": "hardware/RPU-1.kicad_prl",
+      "bytes": 2080,
+      "sha256": "f99fa949d497a2c3380d5480104b4eef9686e0c60266a7093a516cc2c3010256"
+    },
+    {
+      "path": "hardware/RPU-1.kicad_pro",
+      "bytes": 8358,
+      "sha256": "80e30e6d99f20e3deda9cd7e0c84ba948ffbb403e229012b93a79e4e03248298"
+    },
+    {
+      "path": "hardware/RPU-1.kicad_sch",
+      "bytes": 20955,
+      "sha256": "1cb15fb6230abf10fb6d4bc24ff4dcf5a9cc812d69f049fddd9cb21bb9f71d82"
+    },
+    {
+      "path": "hardware/bom/preliminary-components.csv",
+      "bytes": 903,
+      "sha256": "641ab87408488286876f6c36598e2d55a0c3fbb056022c5d02ddabd61f1f1e0e"
+    },
+    {
+      "path": "hardware/fp-lib-table",
+      "bytes": 27,
+      "sha256": "c712cfa161419912eea8e73616d62224ee9ee44d321b4ab68962ff6fa11ad92a"
+    },
+    {
+      "path": "hardware/libraries/3dmodels/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware/libraries/footprints/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware/libraries/symbols/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware/manufacturing/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "hardware/schematics/01_System.kicad_sch",
+      "bytes": 1797,
+      "sha256": "bbdc2dc2037f95ac54aecf5fd6100ef37b672a62028aea167950205ffc5980ed"
+    },
+    {
+      "path": "hardware/schematics/02_Zynq_PS.kicad_sch",
+      "bytes": 1828,
+      "sha256": "6c03c666e1932e6944caf50f172c91293a5e536b4c07f15ce8636dc206a0b94c"
+    },
+    {
+      "path": "hardware/schematics/03_Zynq_PL.kicad_sch",
+      "bytes": 2021,
+      "sha256": "23113fedfcacd850ce81b38b16f50d25e7ecb7c41d0279d5f35cb8391e77f942"
+    },
+    {
+      "path": "hardware/schematics/04_Zynq_Power.kicad_sch",
+      "bytes": 1662,
+      "sha256": "bdb4a482151765761c5370ba8dae187b7db2ca0e5cda6b91587c08000f591bfb"
+    },
+    {
+      "path": "hardware/schematics/05_DDR3.kicad_sch",
+      "bytes": 2025,
+      "sha256": "ebbc503323e58416ce71a4b6829ce857dc1d2fc7532aacd83f01b9a6126cf5eb"
+    },
+    {
+      "path": "hardware/schematics/06_AD9364_Digital.kicad_sch",
+      "bytes": 2022,
+      "sha256": "fb3c2f2599b8830fdf8fdf5c8628a7e7233eb891b129644a83bb2aaff184abac"
+    },
+    {
+      "path": "hardware/schematics/07_AD9364_RF.kicad_sch",
+      "bytes": 1671,
+      "sha256": "7875ec16317eac2dbb5758ca898de93329add0abeea0a9826c65d75bc4257520"
+    },
+    {
+      "path": "hardware/schematics/08_AD9364_Power.kicad_sch",
+      "bytes": 1512,
+      "sha256": "0eb9fdd3cf79cb7759e05e683dd0ab1f3cfb898959a2702372fc92af7d80dd8c"
+    },
+    {
+      "path": "hardware/schematics/09_Clocking.kicad_sch",
+      "bytes": 1672,
+      "sha256": "3b7f4e8eb2f902dabfe6d0971ed2e13e6a0d2d4854867bca3cd65461a91209df"
+    },
+    {
+      "path": "hardware/schematics/10_USB.kicad_sch",
+      "bytes": 1845,
+      "sha256": "636778cc1cb053b75ddddf1dde3fd5c080a949eee1e9d6f09d89635a4b0299dd"
+    },
+    {
+      "path": "hardware/schematics/11_Ethernet.kicad_sch",
+      "bytes": 2008,
+      "sha256": "9c23e80499c3e29d2e0b2fbaf33191a54d64fb41333c75c83513576b256d82b1"
+    },
+    {
+      "path": "hardware/schematics/12_Boot_Storage.kicad_sch",
+      "bytes": 2025,
+      "sha256": "19b4f2effe874d7f254b3da64a89a0ecb4287af4763bdbecb9567e9ea0d39a33"
+    },
+    {
+      "path": "hardware/schematics/13_Power_Management.kicad_sch",
+      "bytes": 1697,
+      "sha256": "0e7439f8f7c42a89b87afa8bf9b274ad180e19cc0521dc2344b5b72679167517"
+    },
+    {
+      "path": "hardware/schematics/14_Debug.kicad_sch",
+      "bytes": 1972,
+      "sha256": "9a0c224d7085dfa88023d2245bfc032687d00117b0dcc69cd2b0f747431918a4"
+    },
+    {
+      "path": "hardware/schematics/15_Synchronization.kicad_sch",
+      "bytes": 1696,
+      "sha256": "ed4d7a74ce79d4a947c148db9e66dbf62d14dcffb065d3494e4632abb1f338ae"
+    },
+    {
+      "path": "hardware/sym-lib-table",
+      "bytes": 28,
+      "sha256": "2ac1e9bef5584f52c3fffbee0b569694a7935f845985fd02a69bc6ddceee5c7d"
+    },
+    {
+      "path": "software/examples/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "software/rpu-studio/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "software/sdk/.gitkeep",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/validate_structure.py",
+      "bytes": 2642,
+      "sha256": "ee5e4343908259bd95bed47a23e4802813b10b5d3e4753c963417f6e24752e3b"
+    }
+  ]
+}

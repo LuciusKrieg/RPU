@@ -1,0 +1,101 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "8c2a915b-0385-45ee-a692-1e825d8e4640")
+	(paper "A4")
+	(title_block
+		(title "RPU-D1 / 01_System")
+		(rev "002-A")
+		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
+	)
+	(lib_symbols)
+	(text "System integration and operating modes"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "29a98133-5ca2-4dec-b5b0-a318a5a65803")
+	)
+	(text "Task 002: verified Zynq endpoints only; incomplete circuits remain OPEN."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "638725d4-3c50-4f17-9bc1-259c3f00cad8")
+	)
+	(text "RX: AD9364 -> capture / timestamp -> stream router -> DSP -> DMA -> PS DDR"
+		(exclude_from_sim no)
+		(at 25.4 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "8d22b8e5-ed8b-4c06-a59c-102172910c4c")
+	)
+	(text "See docs/architecture/INTERFACES.md and PIN-ALLOCATION.md before implementation."
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c2599e8e-36d5-4cfb-8810-4bafe7ef1cf8")
+	)
+	(text "01_System"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "cd50e8ed-0c60-4177-9f08-e215d00b0ef4")
+	)
+	(text "Control: Linux -> AXI4-Lite; data: AXI4-Stream; no partial reconfiguration."
+		(exclude_from_sim no)
+		(at 25.4 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d7381a63-4658-472f-8351-1350bb2be823")
+	)
+	(text "Power: external protected 5 V preferred; Type-C current must be detected."
+		(exclude_from_sim no)
+		(at 25.4 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d79b006c-69f3-4f1f-a7e8-9985b0691c3f")
+	)
+	(text "TX: DDR or NCO -> DSP / router -> paced TX FIFO -> AD9364"
+		(exclude_from_sim no)
+		(at 25.4 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ddca7680-88fb-436e-9825-3ca55653e70b")
+	)
+)

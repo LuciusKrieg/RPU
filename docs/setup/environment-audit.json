@@ -1,0 +1,60 @@
+{
+  "audit_date": "2026-12-07",
+  "executables": {
+    "kicad-cli": "/usr/bin/kicad-cli",
+    "python3": "/usr/bin/python3",
+    "git": "/usr/bin/git",
+    "vivado": null,
+    "vitis": null,
+    "xsct": null,
+    "iverilog": null,
+    "verilator": null,
+    "yosys": null,
+    "tclsh": "/usr/bin/tclsh",
+    "pdftotext": "/usr/bin/pdftotext"
+  },
+  "versions": {
+    "kicad": {
+      "exit_code": 0,
+      "output": "9.0.7"
+    },
+    "python": {
+      "exit_code": 0,
+      "output": "Python 3.13.5"
+    },
+    "git": {
+      "exit_code": 0,
+      "output": "git version 2.47.3"
+    }
+  },
+  "libraries": {
+    "symbols": {
+      "path": "/usr/share/kicad/symbols",
+      "exists": true,
+      "count": 223
+    },
+    "footprints": {
+      "path": "/usr/share/kicad/footprints",
+      "exists": true,
+      "count": 155
+    },
+    "3dmodels": {
+      "path": "/usr/share/kicad/3dmodels",
+      "exists": false,
+      "count": 0
+    },
+    "packages3d": {
+      "path": "/usr/share/kicad/packages3d",
+      "exists": false,
+      "count": 0
+    }
+  },
+  "vivado_installer_destination": "/mnt/tools/2025.2",
+  "destination_exists": false,
+  "notes": [
+    "Installer configuration is not proof of installation",
+    "License file contents were not inspected",
+    "No privileged installs performed",
+    "No simulator or synthesis results claimed"
+  ]
+}

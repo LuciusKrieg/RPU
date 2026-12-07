@@ -1,0 +1,771 @@
+{
+  "server": "4.22.6",
+  "profile": "schematic_authoring",
+  "ipc": "unavailable",
+  "tools": [
+    {
+      "name": "mcp__kicad__drc_add_exclusion",
+      "description": "Add DRC exclusions for the current violation set."
+    },
+    {
+      "name": "mcp__kicad__drc_check_rule_conflicts",
+      "description": "Report conflicting or unsatisfiable rules in the active ``.kicad_dru``."
+    },
+    {
+      "name": "mcp__kicad__drc_export_rules",
+      "description": "Export the active custom DRC rules file for sharing or CI."
+    },
+    {
+      "name": "mcp__kicad__drc_list_exclusions",
+      "description": "List all DRC violation exclusions stored for the active project."
+    },
+    {
+      "name": "mcp__kicad__drc_list_rules",
+      "description": "List known DRC rules from the active ``.kicad_dru`` file. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__drc_remove_exclusion",
+      "description": "Remove a single DRC exclusion by its violation UUID."
+    },
+    {
+      "name": "mcp__kicad__drc_rule_create",
+      "description": "Create or update a custom DRC rule in the active ``.kicad_dru`` file."
+    },
+    {
+      "name": "mcp__kicad__drc_rule_delete",
+      "description": "Delete a custom DRC rule from the active rules file."
+    },
+    {
+      "name": "mcp__kicad__drc_rule_enable",
+      "description": "Enable or disable a custom DRC rule. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__drc_validate_exclusions",
+      "description": "Validate that stored DRC exclusions still cover active violations."
+    },
+    {
+      "name": "mcp__kicad__erc_list_rules",
+      "description": "List known ERC rules and their current severity levels."
+    },
+    {
+      "name": "mcp__kicad__erc_reset_rules",
+      "description": "Reset one or all ERC rule severities back to their default (``error``)."
+    },
+    {
+      "name": "mcp__kicad__erc_set_rule_severity",
+      "description": "Override the severity of an ERC rule."
+    },
+    {
+      "name": "mcp__kicad__get_courtyard_violations",
+      "description": "Return only courtyard DRC issues for focused follow-up after run_drc."
+    },
+    {
+      "name": "mcp__kicad__get_silk_to_pad_violations",
+      "description": "Return silkscreen overlap issues from DRC. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__get_unconnected_nets",
+      "description": "Return only unconnected DRC issues for focused follow-up after run_drc."
+    },
+    {
+      "name": "mcp__kicad__kicad_capability_parity",
+      "description": "Report how much of KiCad's programmatic surface this server can drive."
+    },
+    {
+      "name": "mcp__kicad__kicad_create_new_project",
+      "description": "Create a new minimal KiCad project structure and activate it."
+    },
+    {
+      "name": "mcp__kicad__kicad_get_project_info",
+      "description": "Show the currently configured KiCad project paths. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__kicad_get_server_info",
+      "description": "Return versioned server information and capability diagnostics for clients. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__kicad_get_tools_in_category",
+      "description": "Get tool names in a category, optionally filtered by maturity."
+    },
+    {
+      "name": "mcp__kicad__kicad_get_version",
+      "description": "Get KiCad version information and current connection status. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__kicad_help",
+      "description": "Show a concise startup guide and all tool categories. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__kicad_list_recent_projects",
+      "description": "List recently opened KiCad projects from KiCad's config files. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__kicad_list_tool_categories",
+      "description": "List all available tool categories and capabilities. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__kicad_scan_directory",
+      "description": "Scan a directory and report any KiCad project files it contains."
+    },
+    {
+      "name": "mcp__kicad__kicad_set_project",
+      "description": "Set the active KiCad project directory and file paths. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_assign_footprint",
+      "description": "Assign a footprint property to a schematic symbol. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_assign_lcsc_to_symbol",
+      "description": "Assign an LCSC part code to a schematic symbol property."
+    },
+    {
+      "name": "mcp__kicad__lib_bind_part_to_symbol",
+      "description": "Assign a live part (LCSC/MPN) to a schematic symbol and optionally its footprint."
+    },
+    {
+      "name": "mcp__kicad__lib_bulk_assign_3d_models",
+      "description": "Bulk-assign a 3D model to multiple footprints matching a pattern."
+    },
+    {
+      "name": "mcp__kicad__lib_certify_footprint",
+      "description": "Certify a footprint against package, documentation, and standard checks (#201)."
+    },
+    {
+      "name": "mcp__kicad__lib_check_derating",
+      "description": "Check a part choice for reliability derating and approved-vendor (AVL) compliance."
+    },
+    {
+      "name": "mcp__kicad__lib_check_sourcing_policy",
+      "description": "Return a structured sourcing policy verdict for one live part."
+    },
+    {
+      "name": "mcp__kicad__lib_check_stock_availability",
+      "description": "Check live stock availability by schematic reference or part number."
+    },
+    {
+      "name": "mcp__kicad__lib_create_custom_symbol",
+      "description": "Create a simple custom symbol in the active project directory."
+    },
+    {
+      "name": "mcp__kicad__lib_find_alternative_parts",
+      "description": "Find nearby alternative parts for the supplied LCSC code. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_generate_footprint_ipc7351",
+      "description": "Generate an IPC-7351B compliant KiCad footprint (.kicad_mod) and save it."
+    },
+    {
+      "name": "mcp__kicad__lib_generate_symbol_from_pintable",
+      "description": "Generate a KiCad symbol (.kicad_sym) from a pin table and save it."
+    },
+    {
+      "name": "mcp__kicad__lib_get_bom_with_pricing",
+      "description": "Generate a live BOM summary with unit and extended pricing."
+    },
+    {
+      "name": "mcp__kicad__lib_get_component_details",
+      "description": "Return live component detail for a specific LCSC code or MPN."
+    },
+    {
+      "name": "mcp__kicad__lib_get_datasheet_url",
+      "description": "Return a datasheet URL from the symbol library when available."
+    },
+    {
+      "name": "mcp__kicad__lib_get_footprint_3d_model",
+      "description": "Return the configured 3D model path for a footprint. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_get_footprint_info",
+      "description": "Return details for a single footprint. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_get_symbol_info",
+      "description": "Return details for a single symbol. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_list_footprints",
+      "description": "List footprints in a specific library. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_list_libraries",
+      "description": "List configured symbol and footprint libraries. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_rebuild_index",
+      "description": "Rebuild the in-memory symbol search index. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__lib_recommend_part",
+      "description": "Recommend a purchasable part given electrical requirements."
+    },
+    {
+      "name": "mcp__kicad__lib_remove_3d_model",
+      "description": "Remove 3D model reference(s) from a footprint."
+    },
+    {
+      "name": "mcp__kicad__lib_search_3d_models",
+      "description": "Search for available 3D model files in the footprint library directory."
+    },
+    {
+      "name": "mcp__kicad__lib_search_components",
+      "description": "Search live component sources for purchasable parts."
+    },
+    {
+      "name": "mcp__kicad__lib_search_footprints",
+      "description": "Search footprint libraries by footprint name."
+    },
+    {
+      "name": "mcp__kicad__lib_search_symbols",
+      "description": "Search symbol libraries by name, description, or keywords."
+    },
+    {
+      "name": "mcp__kicad__lib_set_3d_model_path",
+      "description": "Set or replace the 3D model path on a footprint."
+    },
+    {
+      "name": "mcp__kicad__lib_validate_footprint_ipc7351",
+      "description": "Validate a two-terminal chip footprint against its IPC-7351B nominal (hard gate)."
+    },
+    {
+      "name": "mcp__kicad__lib_verify_component_contract",
+      "description": "Verify a placed component's symbol, footprint, and pins actually match."
+    },
+    {
+      "name": "mcp__kicad__pcb_placement_quality_gate",
+      "description": "Evaluate whether footprint placement is overlap-free and inside the board frame."
+    },
+    {
+      "name": "mcp__kicad__pcb_placement_quality_report",
+      "description": "Return a structured placement-quality report for capable MCP clients."
+    },
+    {
+      "name": "mcp__kicad__pcb_quality_gate",
+      "description": "Evaluate whether the PCB is physically clean enough to proceed."
+    },
+    {
+      "name": "mcp__kicad__pcb_route_corner_style_gate",
+      "description": "Check whether routed tracks still contain non-professional 90-degree corners."
+    },
+    {
+      "name": "mcp__kicad__pcb_score_placement",
+      "description": "Score PCB placement quality and explain both hard failures and softer warnings."
+    },
+    {
+      "name": "mcp__kicad__pcb_stackup_consistency_gate",
+      "description": "Validate board layer table and stackup copper layer consistency. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__pcb_transfer_quality_gate",
+      "description": "Evaluate whether named schematic pad nets transferred cleanly onto PCB pads."
+    },
+    {
+      "name": "mcp__kicad__project_assess_edit_impact",
+      "description": "Scope re-validation after an edit: semantic-diff the design intent and report\nwhich gates must re-run."
+    },
+    {
+      "name": "mcp__kicad__project_auto_fix_loop",
+      "description": "Run the project quality gate and automatically apply server-side fixes."
+    },
+    {
+      "name": "mcp__kicad__project_design_report",
+      "description": "Generate a comprehensive design-status report."
+    },
+    {
+      "name": "mcp__kicad__project_design_workflow",
+      "description": "Return the professional PCB design workflow as a typed phase state machine."
+    },
+    {
+      "name": "mcp__kicad__project_embed_file",
+      "description": "Embed an external file into the KiCad project as project metadata."
+    },
+    {
+      "name": "mcp__kicad__project_extract_embedded_file",
+      "description": "Extract an embedded file from the project and write it to disk."
+    },
+    {
+      "name": "mcp__kicad__project_full_validation_loop",
+      "description": "Run ERC/DRC/project gates in a bounded fix-and-rerun validation loop."
+    },
+    {
+      "name": "mcp__kicad__project_gate_trend",
+      "description": "Return persisted quality-gate trend history for one gate. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__project_generate_design_prompt",
+      "description": "Generate a professional workflow prompt tailored to the resolved project spec."
+    },
+    {
+      "name": "mcp__kicad__project_get_design_intent",
+      "description": "Show the persisted project design intent used by placement and release gates."
+    },
+    {
+      "name": "mcp__kicad__project_get_design_spec",
+      "description": "Return the resolved project design spec with explicit and inferred fields."
+    },
+    {
+      "name": "mcp__kicad__project_get_next_action",
+      "description": "Return the next high-priority action derived from the current project gate."
+    },
+    {
+      "name": "mcp__kicad__project_import_design_spec",
+      "description": "Import structured product/spec text into ProjectDesignIntent conservatively."
+    },
+    {
+      "name": "mcp__kicad__project_infer_design_spec",
+      "description": "Infer a design spec from the active PCB without writing it to disk."
+    },
+    {
+      "name": "mcp__kicad__project_list_embedded_files",
+      "description": "List all embedded (project-embedded) files in the active project."
+    },
+    {
+      "name": "mcp__kicad__project_professional_release_gate",
+      "description": "Run the professional release gate bundle before manufacturing handoff. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__project_quality_gate",
+      "description": "Run the full project quality gate across schematic, PCB, DFM, and parity checks."
+    },
+    {
+      "name": "mcp__kicad__project_quality_gate_report",
+      "description": "Return the full project gate in structured form for capable MCP clients."
+    },
+    {
+      "name": "mcp__kicad__project_release_readiness",
+      "description": "Assemble a release-readiness evidence bundle for human manufacturing review."
+    },
+    {
+      "name": "mcp__kicad__project_remove_embedded_file",
+      "description": "Remove an embedded file entry from the project metadata."
+    },
+    {
+      "name": "mcp__kicad__project_revalidate_after_edit",
+      "description": "Re-run only the gates an edit could have invalidated; prove the rest preserved."
+    },
+    {
+      "name": "mcp__kicad__project_set_design_intent",
+      "description": "Persist high-level project design intent and structural group constraints."
+    },
+    {
+      "name": "mcp__kicad__project_signoff_report",
+      "description": "Produce the single manufacturing sign-off report."
+    },
+    {
+      "name": "mcp__kicad__project_validate_design_spec",
+      "description": "Validate the resolved design spec against the active project PCB."
+    },
+    {
+      "name": "mcp__kicad__run_drc",
+      "description": "Return full DRC report with PCB violations, unconnected items, and courtyard issues."
+    },
+    {
+      "name": "mcp__kicad__run_erc",
+      "description": "Run schematic electrical rule checks. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__sch_add_bus",
+      "description": "Add a schematic bus, snapping endpoints to the 1.27 mm / 50 mil grid by default."
+    },
+    {
+      "name": "mcp__kicad__sch_add_bus_wire_entry",
+      "description": "Add a bus wire entry marker."
+    },
+    {
+      "name": "mcp__kicad__sch_add_component",
+      "description": "Add a schematic component through the hybrid IPC reload path."
+    },
+    {
+      "name": "mcp__kicad__sch_add_global_label",
+      "description": "Add a global label, preserving the requested shape and rotation."
+    },
+    {
+      "name": "mcp__kicad__sch_add_hierarchical_label",
+      "description": "Add a hierarchical label, preserving the requested shape and rotation."
+    },
+    {
+      "name": "mcp__kicad__sch_add_label",
+      "description": "Add a schematic label, snapping its anchor to the 1.27 mm / 50 mil grid by default."
+    },
+    {
+      "name": "mcp__kicad__sch_add_labels",
+      "description": "Place many labels in one call, snapping each to the 1.27 mm / 50 mil grid."
+    },
+    {
+      "name": "mcp__kicad__sch_add_missing_junctions",
+      "description": "Insert missing schematic junctions where KiCad needs a dot."
+    },
+    {
+      "name": "mcp__kicad__sch_add_no_connect",
+      "description": "Add a no-connect marker, snapping it to the 1.27 mm / 50 mil grid by default."
+    },
+    {
+      "name": "mcp__kicad__sch_add_pin_labels",
+      "description": "Connect placed-symbol pins to nets with a short outward wire stub plus a\nterminal placed clear of the symbol body (avoids label-on-pin overlap)."
+    },
+    {
+      "name": "mcp__kicad__sch_add_power_symbol",
+      "description": "Add a power symbol, snapping its anchor to the 1.27 mm / 50 mil grid by default."
+    },
+    {
+      "name": "mcp__kicad__sch_add_sheet_pin",
+      "description": "Add one hierarchical sheet pin to a sheet symbol at an explicit position."
+    },
+    {
+      "name": "mcp__kicad__sch_add_symbol",
+      "description": "Add a schematic symbol at an absolute coordinate."
+    },
+    {
+      "name": "mcp__kicad__sch_add_wire",
+      "description": "Add a schematic wire, snapping endpoints to the 1.27 mm / 50 mil grid by default."
+    },
+    {
+      "name": "mcp__kicad__sch_align_to_grid",
+      "description": "Snap off-grid symbols, labels, wires, and junctions onto the drawing grid."
+    },
+    {
+      "name": "mcp__kicad__sch_analyze_net_compilation",
+      "description": "Preview how netlist-aware schematic compilation will resolve endpoints and wires."
+    },
+    {
+      "name": "mcp__kicad__sch_annotate",
+      "description": "Renumber schematic references sequentially. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__sch_apply_plan",
+      "description": "Checkpoint the schematic, then apply the plan's net labels."
+    },
+    {
+      "name": "mcp__kicad__sch_auto_place_functional",
+      "description": "Place schematic symbols into semantically meaningful zones on the sheet."
+    },
+    {
+      "name": "mcp__kicad__sch_auto_place_symbols",
+      "description": "Place selected references with a deterministic cluster, linear, star, or grid layout."
+    },
+    {
+      "name": "mcp__kicad__sch_auto_resize_sheet",
+      "description": "Automatically grow the sheet to fit all currently placed symbols."
+    },
+    {
+      "name": "mcp__kicad__sch_autoplace_fields",
+      "description": "Reposition symbol Reference/Value text onto the clearest body side."
+    },
+    {
+      "name": "mcp__kicad__sch_build_circuit",
+      "description": "Build (overwrite) the active schematic from structured symbol, wire, and label inputs."
+    },
+    {
+      "name": "mcp__kicad__sch_check_power_flags",
+      "description": "Report undriven power pins using cross-sheet KiCad ERC evidence."
+    },
+    {
+      "name": "mcp__kicad__sch_cosmetic_score",
+      "description": "Score the active schematic's cosmetic quality on a 0-100 scale."
+    },
+    {
+      "name": "mcp__kicad__sch_create_sheet",
+      "description": "Create a child schematic sheet and add it to the active top-level schematic."
+    },
+    {
+      "name": "mcp__kicad__sch_delete_label",
+      "description": "Delete label(s) (local/global/hierarchical) matching ``name`` at the\ngiven coordinate. Use sch_get_labels() to find exact names/positions."
+    },
+    {
+      "name": "mcp__kicad__sch_delete_no_connect",
+      "description": "Delete the no-connect marker(s) at the given coordinate.\nUse sch_get_symbols()/sch_get_connectivity_graph() to find pin positions."
+    },
+    {
+      "name": "mcp__kicad__sch_delete_sheet",
+      "description": "Remove the hierarchical sheet named ``name`` (its ``Sheetname``) from the parent."
+    },
+    {
+      "name": "mcp__kicad__sch_delete_symbol",
+      "description": "Remove a placed symbol and any directly attached wire segments."
+    },
+    {
+      "name": "mcp__kicad__sch_delete_wire",
+      "description": "Remove a specific wire segment using its UUID or unique UUID prefix."
+    },
+    {
+      "name": "mcp__kicad__sch_find_free_placement",
+      "description": "Find N collision-free placement coordinates for new symbols."
+    },
+    {
+      "name": "mcp__kicad__sch_fix_readability",
+      "description": "Iteratively fix schematic readability defects until clean or stable."
+    },
+    {
+      "name": "mcp__kicad__sch_get_bounding_boxes",
+      "description": "Return the estimated bounding box of every symbol in the active schematic."
+    },
+    {
+      "name": "mcp__kicad__sch_get_circuit_ir",
+      "description": "Return the semantic circuit IR for the active schematic."
+    },
+    {
+      "name": "mcp__kicad__sch_get_connectivity_graph",
+      "description": "Summarize the active schematic as a textual net connectivity graph."
+    },
+    {
+      "name": "mcp__kicad__sch_get_labels",
+      "description": "List all labels in the schematic, optionally from a child sheet."
+    },
+    {
+      "name": "mcp__kicad__sch_get_net_names",
+      "description": "List unique net names derived from labels, optionally from a child sheet."
+    },
+    {
+      "name": "mcp__kicad__sch_get_pin_positions",
+      "description": "Calculate absolute pin positions for a given symbol placement. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__sch_get_population_status",
+      "description": "Report native KiCad Populate/DNP status for schematic components."
+    },
+    {
+      "name": "mcp__kicad__sch_get_sheet_info",
+      "description": "Return metadata for a specific child sheet. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__sch_get_symbols",
+      "description": "List all schematic symbols, optionally from a child sheet. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__sch_get_template_info",
+      "description": "Return full details for a subcircuit template."
+    },
+    {
+      "name": "mcp__kicad__sch_get_wires",
+      "description": "List all wires in the schematic, optionally from a child sheet."
+    },
+    {
+      "name": "mcp__kicad__sch_import_sheet_pins",
+      "description": "Mirror each child sheet's hierarchical labels as pins on its sheet symbol."
+    },
+    {
+      "name": "mcp__kicad__sch_instantiate_template",
+      "description": "Instantiate a subcircuit template — returns a structured action plan."
+    },
+    {
+      "name": "mcp__kicad__sch_list_sheet_pins",
+      "description": "List the hierarchical sheet pins of one child sheet symbol."
+    },
+    {
+      "name": "mcp__kicad__sch_list_sheets",
+      "description": "List child sheets from the active top-level schematic. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__sch_list_swappable_pins",
+      "description": "List candidate pins and units that can participate in a swap workflow."
+    },
+    {
+      "name": "mcp__kicad__sch_list_templates",
+      "description": "List all available reference subcircuit templates."
+    },
+    {
+      "name": "mcp__kicad__sch_live_preview",
+      "description": "Poll a safe live schematic preview state and refresh rendered output on changes."
+    },
+    {
+      "name": "mcp__kicad__sch_modify_label",
+      "description": "Set the text justification of an existing label (local/global/\nhierarchical) matching ``name`` at (x_mm, y_mm). Use sch_get_labels()\nto find exact names/positions."
+    },
+    {
+      "name": "mcp__kicad__sch_modify_property",
+      "description": "Modify a schematic symbol property by reference. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__sch_move_label",
+      "description": "Move the label matching ``name`` at (x_mm, y_mm) to a new coordinate,\noptionally re-rotating it. snap_to_grid defaults to False so the anchor\ncan land exactly on a pin/wire endpoint."
+    },
+    {
+      "name": "mcp__kicad__sch_move_sheet",
+      "description": "Move the hierarchical sheet named ``name`` (its ``Sheetname``) to a new anchor."
+    },
+    {
+      "name": "mcp__kicad__sch_move_symbol",
+      "description": "Move an existing symbol instance to a new absolute coordinate."
+    },
+    {
+      "name": "mcp__kicad__sch_normalize_power_orientation",
+      "description": "Upright sideways power/ground symbols, rotating about the pin to keep the net."
+    },
+    {
+      "name": "mcp__kicad__sch_normalize_text_sizes",
+      "description": "Normalise outlier font sizes onto the sheet's dominant size."
+    },
+    {
+      "name": "mcp__kicad__sch_plan_from_spec",
+      "description": "Create a stored schematic change plan from a JSON spec (no write)."
+    },
+    {
+      "name": "mcp__kicad__sch_preview_plan",
+      "description": "Return the object changes a plan would make, without writing anything."
+    },
+    {
+      "name": "mcp__kicad__sch_render_png",
+      "description": "Render a schematic sheet to PNG for visual self-checks."
+    },
+    {
+      "name": "mcp__kicad__sch_render_visual_diff",
+      "description": "Render the exact visual delta produced by the last schematic mutation."
+    },
+    {
+      "name": "mcp__kicad__sch_resolve_label_overlaps",
+      "description": "Flip the justify of overlapping labels so their text stops colliding."
+    },
+    {
+      "name": "mcp__kicad__sch_rollback_plan",
+      "description": "Restore the schematic from a plan's checkpoint, undoing the apply."
+    },
+    {
+      "name": "mcp__kicad__sch_route_wire_between_pins",
+      "description": "Route deterministic Manhattan wire segments between two placed symbol pins."
+    },
+    {
+      "name": "mcp__kicad__sch_set_dnp",
+      "description": "Set KiCad's native Do Not Populate flag on a placed symbol."
+    },
+    {
+      "name": "mcp__kicad__sch_set_hop_over",
+      "description": "Toggle KiCad 10 hop-over display in the active project settings."
+    },
+    {
+      "name": "mcp__kicad__sch_set_sheet_size",
+      "description": "Change the schematic sheet (paper) size."
+    },
+    {
+      "name": "mcp__kicad__sch_set_title_block_info",
+      "description": "Set schematic title block fields on the root sheet or a child sheet."
+    },
+    {
+      "name": "mcp__kicad__sch_spread_sheets",
+      "description": "Move sheet-symbol columns apart to make room for stub-and-label wiring."
+    },
+    {
+      "name": "mcp__kicad__sch_straighten_wires",
+      "description": "Straighten almost-orthogonal wire segments onto the horizontal/vertical axis."
+    },
+    {
+      "name": "mcp__kicad__sch_trace_net",
+      "description": "Trace a named net through the active schematic and matching child sheets."
+    },
+    {
+      "name": "mcp__kicad__sch_update_properties",
+      "description": "Update a property on a placed symbol. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__sch_verify_plan",
+      "description": "Verify an applied plan against the schematic; report ERC availability."
+    },
+    {
+      "name": "mcp__kicad__sch_visual_baseline_compare",
+      "description": "Compare a sheet's current render against its stored visual baseline."
+    },
+    {
+      "name": "mcp__kicad__sch_visual_baseline_set",
+      "description": "Capture the current render of a schematic sheet as its visual baseline."
+    },
+    {
+      "name": "mcp__kicad__sch_visual_qa",
+      "description": "Run headless visual/readability QA on the active schematic sheet(s)."
+    },
+    {
+      "name": "mcp__kicad__sch_wire_sheet_pins",
+      "description": "Connect sheet pins by giving each one a wire stub and a local label."
+    },
+    {
+      "name": "mcp__kicad__schematic_connectivity_gate",
+      "description": "Evaluate whether schematic structure and hierarchy look electrically meaningful. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__schematic_design_rule_check",
+      "description": "Check the schematic against professional electrical-design rules (advisory)."
+    },
+    {
+      "name": "mcp__kicad__schematic_quality_gate",
+      "description": "Evaluate whether the schematic is clean enough to proceed. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__studio_push_context",
+      "description": "Update the active IDE context pushed by KiCad Studio. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__validate_design",
+      "description": "Run DRC and ERC and summarize readiness. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__validate_footprints_vs_schematic",
+      "description": "Compare PCB footprint references against the schematic symbol references. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__variant_clone",
+      "description": "Clone an existing design variant under a new name."
+    },
+    {
+      "name": "mcp__kicad__variant_create",
+      "description": "Create a new design variant, optionally cloning an existing variant."
+    },
+    {
+      "name": "mcp__kicad__variant_delete",
+      "description": "Delete a design variant."
+    },
+    {
+      "name": "mcp__kicad__variant_diff_bom",
+      "description": "Diff the effective BOM between two design variants. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__variant_export_bom",
+      "description": "Export a variant-specific BOM into the project output directory."
+    },
+    {
+      "name": "mcp__kicad__variant_export_manufacturing_package",
+      "description": "Export a manufacturing package for a specific variant."
+    },
+    {
+      "name": "mcp__kicad__variant_export_schematic",
+      "description": "Export a variant-specific schematic PDF with overrides applied."
+    },
+    {
+      "name": "mcp__kicad__variant_get_component_status",
+      "description": "Get the effective status of a single component in a variant."
+    },
+    {
+      "name": "mcp__kicad__variant_list",
+      "description": "List available design variants and basic component counts. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__variant_set_active",
+      "description": "Set the active design variant for the current project. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__variant_set_component_override",
+      "description": "Override component population, value, or footprint in a variant. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__vcs_commit_checkpoint",
+      "description": "Commit the current project state as a named checkpoint. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__vcs_diff_with_checkpoint",
+      "description": "Show the current project diff versus a checkpoint commit. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__vcs_init_git",
+      "description": "Initialize a Git repository for the KiCad project directory. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__vcs_list_checkpoints",
+      "description": "List checkpoint commits created by the MCP tool. This KiCad MCP Pro tool supports production EDA automation workflows for MCP clients."
+    },
+    {
+      "name": "mcp__kicad__vcs_restore_checkpoint",
+      "description": "Restore project files and keep a recovery branch for the stashed pre-restore state."
+    },
+    {
+      "name": "mcp__kicad__vcs_tag_release",
+      "description": "Create an annotated release tag after the full project quality gate passes."
+    }
+  ]
+}

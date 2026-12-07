@@ -1,0 +1,13 @@
+domain,nominal_voltage,startup_A_assumed,idle_A_assumed,rx_A_assumed,tx_A_assumed,full_duplex_A_assumed,max_dsp_A_assumed,combined_peak_A_assumed
+PS core,1.0,1.2,0.55,0.9,0.9,1.1,1.2,1.5
+PL core,1.0,0.8,0.18,0.65,0.65,1.0,3.0,4.0
+BRAM,1.0,0.2,0.04,0.12,0.12,0.2,0.35,0.5
+PS+PL auxiliary,1.8,0.25,0.1,0.15,0.15,0.18,0.23,0.3
+DDR3L + PS DDR IO,1.35,0.8,0.18,0.55,0.55,0.8,1.1,1.5
+MIO/config/flash/SD IO,3.3,0.15,0.06,0.08,0.08,0.1,0.1,0.2
+PL RF/control IO,1.8,0.12,0.025,0.07,0.07,0.09,0.12,0.18
+RF analog+digital1V3,1.3,0.15,0.05,0.4,0.65,0.9,0.9,1.2
+RF interface1V8,1.8,0.04,0.025,0.06,0.06,0.09,0.09,0.12
+USB PHY total equivalent3V3,3.3,0.12,0.09,0.1,0.1,0.1,0.1,0.13
+Reference/XADC/PLL equivalent1V8,1.8,0.06,0.035,0.04,0.04,0.04,0.05,0.07
+DDR VTT equivalent source/sink allowance,0.675,0.15,0.02,0.15,0.15,0.2,0.25,0.35

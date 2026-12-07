@@ -1,0 +1,3500 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/Lucius/Git/RPU-1/hardware/RPU-1.kicad_sch</source>
+    <date>2026-12-07T18:52:32+0300</date>
+    <tool>Eeschema 9.0.7+1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>RPU-D1 / subsystem index</title>
+        <company/>
+        <rev>002-A</rev>
+        <date>2026-12-07</date>
+        <source>RPU-1.kicad_sch</source>
+        <comment number="1" value="INTERFACE INTENT ONLY - NO COMPONENT CIRCUITS - NOT FOR FABRICATION"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/01_System/" tstamps="/450a62e4-84ed-422b-abdd-358f3e683495/">
+      <title_block>
+        <title>RPU-D1 / 01_System</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>01_System.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/">
+      <title_block>
+        <title>RPU-D1 / 02_Zynq_PS</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>02_Zynq_PS.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/03_Zynq_PL/" tstamps="/521377c6-e91e-4e1f-91d1-98eab2f3f33e/">
+      <title_block>
+        <title>RPU-D1 / 03_Zynq_PL</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>03_Zynq_PL.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/">
+      <title_block>
+        <title>RPU-D1 / 04_Zynq_Power</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>04_Zynq_Power.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/">
+      <title_block>
+        <title>RPU-D1 / 05_DDR3</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>05_DDR3.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/06_AD9364_Digital/" tstamps="/1ab7db25-8c50-46c5-825d-1027c88a2f21/">
+      <title_block>
+        <title>RPU-D1 / 06_AD9364_Digital</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>06_AD9364_Digital.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/07_AD9364_RF/" tstamps="/76950c90-83fb-4320-b78b-91ef391ff320/">
+      <title_block>
+        <title>RPU-D1 / 07_AD9364_RF</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>07_AD9364_RF.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/08_AD9364_Power/" tstamps="/77449cd8-8f8f-42f4-8b21-55ae791b80cc/">
+      <title_block>
+        <title>RPU-D1 / 08_AD9364_Power</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>08_AD9364_Power.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="10" name="/09_Clocking/" tstamps="/1256ae4f-756a-4c18-90ea-f49af84e5869/">
+      <title_block>
+        <title>RPU-D1 / 09_Clocking</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>09_Clocking.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="11" name="/10_USB/" tstamps="/181ec8c3-9a71-40a4-a146-44f1042e6de3/">
+      <title_block>
+        <title>RPU-D1 / 10_USB</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>10_USB.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="12" name="/12_Boot_Storage/" tstamps="/ad61b8f3-1212-46ce-a9ef-059ca0dc6094/">
+      <title_block>
+        <title>RPU-D1 / 12_Boot_Storage</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>12_Boot_Storage.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="13" name="/13_Power_Management/" tstamps="/7f7c5192-206d-4308-abff-8092ab6a0cd4/">
+      <title_block>
+        <title>RPU-D1 / 13_Power_Management</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>13_Power_Management.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="14" name="/14_Debug/" tstamps="/5155bb83-04c8-4074-a68b-4c622bf7c666/">
+      <title_block>
+        <title>RPU-D1 / 14_Debug</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>14_Debug.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="15" name="/15_Synchronization/" tstamps="/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6/">
+      <title_block>
+        <title>RPU-D1 / 15_Synchronization</title>
+        <company/>
+        <rev>002-A</rev>
+        <date/>
+        <source>15_Synchronization.kicad_sch</source>
+        <comment number="1" value="ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="JP1">
+      <value>QSPI / JTAG boot</value>
+      <footprint>RPU_Passive:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_NumberLabels</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_NumberLabels</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="SolderJumper_3_Bridged12" description="3-pole Solder Jumper, pins 1+2 closed/bridged"/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <property name="ki_keywords" value="Solder Jumper SPDT"/>
+      <property name="ki_fp_filters" value="SolderJumper*Bridged12*"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>94f943d3-3b73-4d7b-b579-7655efa8d41b</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>20k</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>6a15d076-b8bf-4a55-9b9d-2b52bbf6b699</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>20k</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>d9d4b31d-8054-40ac-be49-970705f40890</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>20k</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>9c7f9430-7f65-4940-8096-fc210253edc9</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>20k</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>93e9bf38-640a-4b7a-b0cb-54d693d97189</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>20k</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>7bc5fe0b-305e-496f-8c2c-3281ceeb445f</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>20k</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>a3032ac5-985b-49f1-a2a1-078c591fdaf5</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>20k</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>3c0418a3-c1e9-45e9-a5a4-cf44dd73c5a5</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>XC7Z020-1CLG400C</value>
+      <footprint>RPU_BGA:Xilinx_CLG400</footprint>
+      <fields>
+        <field name="Footprint">RPU_BGA:Xilinx_CLG400</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Zynq" part="XC7Z020_CLG400" description=""/>
+      <property name="Sheetname" value="02_Zynq_PS"/>
+      <property name="Sheetfile" value="schematics/02_Zynq_PS.kicad_sch"/>
+      <sheetpath names="/02_Zynq_PS/" tstamps="/dafda55f-15b7-4fcd-a572-2d326f3ac4b7/"/>
+      <tstamps>7ce85eeb-1bb7-4d7e-bf08-4e40f3220224 99ce7b59-fd2c-4d9c-9747-b7982edf639a e8d2d0e9-3524-45c6-a948-d16bce1017c5 446fe4ce-4330-491a-af4f-cbf741846cbf</tstamps>
+    </comp>
+    <comp ref="C100">
+      <value>330uF</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>4071106f-22f6-451f-a3c4-ed05c2d0c0cf</tstamps>
+    </comp>
+    <comp ref="C101">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>4cf767e7-3546-48a9-846f-cd1d60a62271</tstamps>
+    </comp>
+    <comp ref="C102">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>02249a0c-559f-4d21-a095-8c86e2d9264a</tstamps>
+    </comp>
+    <comp ref="C103">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>ccd0df71-f632-4497-b998-b6d1e3c92a0d</tstamps>
+    </comp>
+    <comp ref="C104">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>701d845a-313f-4f39-bc04-9d9a48c8a772</tstamps>
+    </comp>
+    <comp ref="C105">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>944a6250-9dc7-4f7a-b74d-946e99df2520</tstamps>
+    </comp>
+    <comp ref="C106">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>de96566b-0ddd-4a73-8f34-b4a3ece58cf3</tstamps>
+    </comp>
+    <comp ref="C107">
+      <value>47uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>e8c69ee9-7ab9-454c-8188-788456d0a281</tstamps>
+    </comp>
+    <comp ref="C108">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>e0c14eae-4ed4-463d-922e-052f2c873801</tstamps>
+    </comp>
+    <comp ref="C109">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>70738afb-4f23-48ad-a8d1-3a6be3c0174b</tstamps>
+    </comp>
+    <comp ref="C110">
+      <value>47uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>901a0e4f-f732-41f7-9c6c-43f29eeb7154</tstamps>
+    </comp>
+    <comp ref="C111">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>b2fc30a5-fed2-41bd-a9a2-6cf2b21097fe</tstamps>
+    </comp>
+    <comp ref="C112">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>e27d6deb-e56a-49b7-b76e-0c1ab456d1e1</tstamps>
+    </comp>
+    <comp ref="C113">
+      <value>100uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>5788ca74-3c44-486d-bef0-fa15b8ea6d9f</tstamps>
+    </comp>
+    <comp ref="C114">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>d0880ede-eb2f-4729-8d09-299047c5f407</tstamps>
+    </comp>
+    <comp ref="C115">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>e5e4990a-e475-4307-bf70-c341c0363785</tstamps>
+    </comp>
+    <comp ref="C116">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>15dfe629-ba14-4f02-8be0-e56d4df4ffa6</tstamps>
+    </comp>
+    <comp ref="C117">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>534248bb-f433-4e78-9008-febb78f5ccf5</tstamps>
+    </comp>
+    <comp ref="C118">
+      <value>100uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>bf7cbbc8-d54f-49ad-9aa8-eed7d7c21c48</tstamps>
+    </comp>
+    <comp ref="C119">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>6b3cc989-1c51-4262-962e-ac31d221b783</tstamps>
+    </comp>
+    <comp ref="C120">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>af29a5db-c4b2-4f92-baeb-86595e9c4304</tstamps>
+    </comp>
+    <comp ref="C121">
+      <value>100uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>43ead97f-7073-4850-af85-a1c57257e3e4</tstamps>
+    </comp>
+    <comp ref="C122">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>8544a6ee-7127-4b4e-a8e6-7d4e2eda2688</tstamps>
+    </comp>
+    <comp ref="C123">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>0f32fad0-85bf-4c20-8599-4b091f124ada</tstamps>
+    </comp>
+    <comp ref="C124">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>7097febc-4b19-46ce-a1b0-7af73f9de41e</tstamps>
+    </comp>
+    <comp ref="C125">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>58393928-4317-4572-84ed-f5ec2b9e6ed7</tstamps>
+    </comp>
+    <comp ref="C126">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>7ba5fc3e-67b3-4fa9-9bff-7148fc4db153</tstamps>
+    </comp>
+    <comp ref="C127">
+      <value>100uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>a97e853a-0ed9-472e-a6ff-47d02e1a219c</tstamps>
+    </comp>
+    <comp ref="C128">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>5190a5a1-0411-44bd-bd38-8d5abd838847</tstamps>
+    </comp>
+    <comp ref="C129">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>21bfcbd1-375d-4843-baed-3f699ec395c0</tstamps>
+    </comp>
+    <comp ref="C130">
+      <value>100uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>27e0de12-48d5-4e57-bb6a-847bb4721218</tstamps>
+    </comp>
+    <comp ref="C131">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>1852d107-0f93-45fb-8e1b-3fc9d3ac5f1f</tstamps>
+    </comp>
+    <comp ref="C132">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>5efad6cd-391a-420c-a217-584dfc415113</tstamps>
+    </comp>
+    <comp ref="C133">
+      <value>47uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>09cb3be9-8c08-41ea-89a4-52f0f2a26a59</tstamps>
+    </comp>
+    <comp ref="C134">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>fc030180-1fed-485b-9b22-a425c69f6e93</tstamps>
+    </comp>
+    <comp ref="C135">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>dc33ac7d-b790-4fd9-bd2b-a00b48cbe0ab</tstamps>
+    </comp>
+    <comp ref="C136">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>f0da329b-55ea-457f-ae86-228a325b3d43</tstamps>
+    </comp>
+    <comp ref="C137">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>ff81b9ae-3ab7-4e3e-b1a5-668208435681</tstamps>
+    </comp>
+    <comp ref="C138">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>147cd740-cb92-42fb-9ef2-7bfcba26fe0e</tstamps>
+    </comp>
+    <comp ref="C139">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>d2889d1d-24cb-47fa-9dbb-c9acbb5178f8</tstamps>
+    </comp>
+    <comp ref="C140">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>327bbebc-f359-4607-a72f-81efb3176e76</tstamps>
+    </comp>
+    <comp ref="C141">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>88d0bd55-3d8b-4b19-9e4f-2473b4907039</tstamps>
+    </comp>
+    <comp ref="C142">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>87f7f0b0-2c59-49d2-bc9a-231e5f843ffb</tstamps>
+    </comp>
+    <comp ref="C143">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>60dca298-09b4-471e-8f32-fe636b983b39</tstamps>
+    </comp>
+    <comp ref="C144">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>3be3fe0d-39cc-4f85-a1ef-8d998d9e7a85</tstamps>
+    </comp>
+    <comp ref="C145">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>e980b5d4-0bcb-422e-a2b8-d3aa4efe86cb</tstamps>
+    </comp>
+    <comp ref="C146">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>bf4148f9-514d-4d36-a3a5-27861ecef18e</tstamps>
+    </comp>
+    <comp ref="C147">
+      <value>4.7uF</value>
+      <footprint>RPU_Passive:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>3900906b-538f-4669-b871-e8c820dd9ba0</tstamps>
+    </comp>
+    <comp ref="C148">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>ea96f303-9e81-4210-a8c9-9214d1f7250f</tstamps>
+    </comp>
+    <comp ref="C149">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>771c6123-2dac-4c51-8f5b-5f904272561d</tstamps>
+    </comp>
+    <comp ref="C150">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>66524a6d-2acc-48c7-9c9a-c9562d0d7a2f</tstamps>
+    </comp>
+    <comp ref="C151">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>f4b22ae7-085c-4d47-87a2-389dd700dde5</tstamps>
+    </comp>
+    <comp ref="C152">
+      <value>47uF</value>
+      <footprint>RPU_Passive:C_1210_3225Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>2c2feca5-4c00-4ad7-8258-d556ce2aa7f7</tstamps>
+    </comp>
+    <comp ref="C200">
+      <value>10uF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>b173eec0-8abd-4213-af7b-cbbff33a2c5d</tstamps>
+    </comp>
+    <comp ref="C201">
+      <value>470nF</value>
+      <footprint>RPU_Passive:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>0a41f1e2-55dd-46ed-b52f-a0e261599074</tstamps>
+    </comp>
+    <comp ref="FB1">
+      <value>120R @100MHz</value>
+      <footprint>RPU_Passive:L_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:L_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="FerriteBead" description="Ferrite bead"/>
+      <property name="Sheetname" value="04_Zynq_Power"/>
+      <property name="Sheetfile" value="schematics/04_Zynq_Power.kicad_sch"/>
+      <property name="ki_keywords" value="L ferrite bead inductor filter"/>
+      <property name="ki_fp_filters" value="Inductor_* L_* *Ferrite*"/>
+      <sheetpath names="/04_Zynq_Power/" tstamps="/74ffe2b4-f0f3-4739-883c-e29c4b327a42/"/>
+      <tstamps>76c45181-60d5-4a07-94ed-3768df02e900</tstamps>
+    </comp>
+    <comp ref="C1">
+      <value>10nF</value>
+      <footprint>RPU_Passive:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>1d5aa2e2-bc9d-4aff-85bc-a4433ce32ce7</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>10nF</value>
+      <footprint>RPU_Passive:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>f2072d22-2102-4f9a-8f33-b285ec9466da</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>10nF</value>
+      <footprint>RPU_Passive:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>877c2b06-48d4-41f5-bd77-c6570e00ff60</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>240R 1%</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>54d544ed-979e-4e38-93c2-50438a563d08</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>240R 1%</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>66c797bb-2cde-4404-a77f-cb14097f845d</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>80.6R 1%</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>fd0b3517-c182-4d8c-8171-8b88e089fd3e</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>80.6R 1%</value>
+      <footprint>RPU_Passive:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="R" description="Resistor"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>6f689c68-464e-4ab1-ad04-f86ac35b8ec2</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>MT41K256M16TW-107:P</value>
+      <footprint>RPU_Passive:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Memory" part="MT41K256M16TW" description="32M x 16-bit x 8 Banks (4-Gbit / 512 MB) DDR3L SDRAM, 1.35V nominal supply voltage, Rev. P, FBGA-96 (8x14mm)"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="Micron MEMORY Double-Data-Rate-3 Low-Voltage-Synchronous-DRAM"/>
+      <property name="ki_fp_filters" value="Micron*FBGA*8x14mm*Layout9x16*P0.8mm*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>0f55ed48-5754-4666-ac9e-e02966283700</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>MT41K256M16TW-107:P</value>
+      <footprint>RPU_Passive:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Memory" part="MT41K256M16TW" description="32M x 16-bit x 8 Banks (4-Gbit / 512 MB) DDR3L SDRAM, 1.35V nominal supply voltage, Rev. P, FBGA-96 (8x14mm)"/>
+      <property name="Sheetname" value="05_DDR3"/>
+      <property name="Sheetfile" value="schematics/05_DDR3.kicad_sch"/>
+      <property name="ki_keywords" value="Micron MEMORY Double-Data-Rate-3 Low-Voltage-Synchronous-DRAM"/>
+      <property name="ki_fp_filters" value="Micron*FBGA*8x14mm*Layout9x16*P0.8mm*"/>
+      <sheetpath names="/05_DDR3/" tstamps="/05f49768-0ab6-49b7-8acf-35d2f67178b7/"/>
+      <tstamps>7bdd68a3-1932-4fad-880d-a18676e9a42d</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>INTERNAL DEBUG / VTREF sense only</value>
+      <footprint>RPU_Passive:PinHeader_1x06_P1.27mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:PinHeader_1x06_P1.27mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="14_Debug"/>
+      <property name="Sheetfile" value="schematics/14_Debug.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/14_Debug/" tstamps="/5155bb83-04c8-4074-a68b-4c622bf7c666/"/>
+      <tstamps>0e478f32-a029-4735-bf37-5a6c9b0632bb</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>INTERNAL DEBUG / VTREF sense only</value>
+      <footprint>RPU_Passive:PinHeader_1x04_P1.27mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">RPU_Passive:PinHeader_1x04_P1.27mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="RPU_Passive" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Sheetname" value="14_Debug"/>
+      <property name="Sheetfile" value="schematics/14_Debug.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/14_Debug/" tstamps="/5155bb83-04c8-4074-a68b-4c622bf7c666/"/>
+      <tstamps>d71b5fca-a4b5-473d-afd1-44ee31030496</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="RPU_Memory" part="MT41K256M16TW">
+      <description>32M x 16-bit x 8 Banks (4-Gbit / 512 MB) DDR3L SDRAM, 1.35V nominal supply voltage, Rev. P, FBGA-96 (8x14mm)</description>
+      <docs>https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6128/MT41K1G4_MT41K512M8_MT41K256M16_RevR_Sep2018.pdf</docs>
+      <footprints>
+        <fp>Micron*FBGA*8x14mm*Layout9x16*P0.8mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MT41K256M16TW</field>
+        <field name="Footprint">RPU_BGA:Micron_FBGA-96_8x14mm_Layout9x16_P0.8mm</field>
+        <field name="Datasheet">https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6128/MT41K1G4_MT41K512M8_MT41K256M16_RevR_Sep2018.pdf</field>
+        <field name="Description">32M x 16-bit x 8 Banks (4-Gbit / 512 MB) DDR3L SDRAM, 1.35V nominal supply voltage, Rev. P, FBGA-96 (8x14mm)</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="V_{DDQ}" type="power_in"/>
+        <pin num="A2" name="DQ13" type="bidirectional"/>
+        <pin num="A3" name="DQ15" type="bidirectional"/>
+        <pin num="A7" name="DQ12" type="bidirectional"/>
+        <pin num="A8" name="V_{DDQ}" type="passive"/>
+        <pin num="A9" name="V_{SS}" type="passive"/>
+        <pin num="B1" name="V_{SSQ}" type="power_in"/>
+        <pin num="B2" name="V_{DD}" type="passive"/>
+        <pin num="B3" name="V_{SS}" type="passive"/>
+        <pin num="B7" name="~{UDQS}" type="bidirectional"/>
+        <pin num="B8" name="DQ14" type="bidirectional"/>
+        <pin num="B9" name="V_{SSQ}" type="passive"/>
+        <pin num="C1" name="V_{DDQ}" type="passive"/>
+        <pin num="C2" name="DQ11" type="bidirectional"/>
+        <pin num="C3" name="DQ9" type="bidirectional"/>
+        <pin num="C7" name="UDQS" type="bidirectional"/>
+        <pin num="C8" name="DQ10" type="bidirectional"/>
+        <pin num="C9" name="V_{DDQ}" type="passive"/>
+        <pin num="D1" name="V_{SSQ}" type="passive"/>
+        <pin num="D2" name="V_{DDQ}" type="passive"/>
+        <pin num="D3" name="UDM" type="input"/>
+        <pin num="D7" name="DQ8" type="bidirectional"/>
+        <pin num="D8" name="V_{SSQ}" type="passive"/>
+        <pin num="D9" name="V_{DD}" type="passive"/>
+        <pin num="E1" name="V_{SS}" type="power_in"/>
+        <pin num="E2" name="V_{SSQ}" type="passive"/>
+        <pin num="E3" name="DQ0" type="bidirectional"/>
+        <pin num="E7" name="LDM" type="input"/>
+        <pin num="E8" name="V_{SSQ}" type="passive"/>
+        <pin num="E9" name="V_{DDQ}" type="passive"/>
+        <pin num="F1" name="V_{DDQ}" type="passive"/>
+        <pin num="F2" name="DQ2" type="bidirectional"/>
+        <pin num="F3" name="LDQS" type="bidirectional"/>
+        <pin num="F7" name="DQ1" type="bidirectional"/>
+        <pin num="F8" name="DQ3" type="bidirectional"/>
+        <pin num="F9" name="V_{SSQ}" type="passive"/>
+        <pin num="G1" name="V_{SSQ}" type="passive"/>
+        <pin num="G2" name="DQ6" type="bidirectional"/>
+        <pin num="G3" name="~{LDQS}" type="bidirectional"/>
+        <pin num="G7" name="V_{DD}" type="passive"/>
+        <pin num="G8" name="V_{SS}" type="passive"/>
+        <pin num="G9" name="V_{SSQ}" type="passive"/>
+        <pin num="H1" name="V_{REFDQ}" type="passive"/>
+        <pin num="H2" name="V_{DDQ}" type="passive"/>
+        <pin num="H3" name="DQ4" type="bidirectional"/>
+        <pin num="H7" name="DQ7" type="bidirectional"/>
+        <pin num="H8" name="DQ5" type="bidirectional"/>
+        <pin num="H9" name="V_{DDQ}" type="passive"/>
+        <pin num="J1" name="NC" type="no_connect"/>
+        <pin num="J2" name="V_{SS}" type="passive"/>
+        <pin num="J3" name="~{RAS}" type="input"/>
+        <pin num="J7" name="CK" type="input"/>
+        <pin num="J8" name="V_{SS}" type="passive"/>
+        <pin num="J9" name="NC" type="no_connect"/>
+        <pin num="K1" name="ODT" type="input"/>
+        <pin num="K2" name="V_{DD}" type="passive"/>
+        <pin num="K3" name="~{CAS}" type="input"/>
+        <pin num="K7" name="~{CK}" type="input"/>
+        <pin num="K8" name="V_{DD}" type="passive"/>
+        <pin num="K9" name="CKE" type="input"/>
+        <pin num="L1" name="NC" type="no_connect"/>
+        <pin num="L2" name="~{CS}" type="input"/>
+        <pin num="L3" name="~{WE}" type="input"/>
+        <pin num="L7" name="A10/AP" type="input"/>
+        <pin num="L8" name="ZQ" type="passive"/>
+        <pin num="L9" name="NC" type="no_connect"/>
+        <pin num="M1" name="V_{SS}" type="passive"/>
+        <pin num="M2" name="BA0" type="input"/>
+        <pin num="M3" name="BA2" type="input"/>
+        <pin num="M7" name="NC" type="no_connect"/>
+        <pin num="M8" name="V_{REFCA}" type="passive"/>
+        <pin num="M9" name="V_{SS}" type="passive"/>
+        <pin num="N1" name="V_{DD}" type="power_in"/>
+        <pin num="N2" name="A3" type="input"/>
+        <pin num="N3" name="A0" type="input"/>
+        <pin num="N7" name="A12/~{BC}" type="input"/>
+        <pin num="N8" name="BA1" type="input"/>
+        <pin num="N9" name="V_{DD}" type="passive"/>
+        <pin num="P1" name="V_{SS}" type="passive"/>
+        <pin num="P2" name="A5" type="input"/>
+        <pin num="P3" name="A2" type="input"/>
+        <pin num="P7" name="A1" type="input"/>
+        <pin num="P8" name="A4" type="input"/>
+        <pin num="P9" name="V_{SS}" type="passive"/>
+        <pin num="R1" name="V_{DD}" type="passive"/>
+        <pin num="R2" name="A7" type="input"/>
+        <pin num="R3" name="A9" type="input"/>
+        <pin num="R7" name="A11" type="input"/>
+        <pin num="R8" name="A6" type="input"/>
+        <pin num="R9" name="V_{DD}" type="passive"/>
+        <pin num="T1" name="V_{SS}" type="passive"/>
+        <pin num="T2" name="~{RESET}" type="input"/>
+        <pin num="T3" name="A13" type="input"/>
+        <pin num="T7" name="A14" type="input"/>
+        <pin num="T8" name="A8" type="input"/>
+        <pin num="T9" name="V_{SS}" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RPU_Passive" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RPU_Passive" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RPU_Passive" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RPU_Passive" part="Conn_01x06">
+      <description>Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x06</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RPU_Passive" part="FerriteBead">
+      <description>Ferrite bead</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Inductor_*</fp>
+        <fp>L_*</fp>
+        <fp>*Ferrite*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">FB</field>
+        <field name="Value">FerriteBead</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Ferrite bead</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RPU_Passive" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RPU_Passive" part="SolderJumper_3_Bridged12">
+      <description>3-pole Solder Jumper, pins 1+2 closed/bridged</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>SolderJumper*Bridged12*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">JP</field>
+        <field name="Value">SolderJumper_3_Bridged12</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">3-pole Solder Jumper, pins 1+2 closed/bridged</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="C" type="passive"/>
+        <pin num="3" name="B" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="RPU_Zynq" part="XC7Z020_CLG400">
+      <docs>https://docs.amd.com/v/u/en-US/ug865-Zynq-7000-Pkg-Pinout</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">XC7Z020-1CLG400C</field>
+        <field name="Footprint">RPU_BGA:Xilinx_CLG400</field>
+        <field name="Datasheet">https://docs.amd.com/v/u/en-US/ug865-Zynq-7000-Pkg-Pinout</field>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="PS_DDR_DM0_502" type="output"/>
+        <pin num="A2" name="PS_DDR_DQ2_502" type="bidirectional"/>
+        <pin num="A3" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="A4" name="PS_DDR_DQ3_502" type="bidirectional"/>
+        <pin num="A5" name="PS_MIO6_500" type="bidirectional"/>
+        <pin num="A6" name="PS_MIO5_500" type="bidirectional"/>
+        <pin num="A7" name="PS_MIO1_500" type="bidirectional"/>
+        <pin num="A8" name="GND" type="power_in"/>
+        <pin num="A9" name="PS_MIO43_501" type="bidirectional"/>
+        <pin num="A10" name="PS_MIO37_501" type="bidirectional"/>
+        <pin num="A11" name="PS_MIO36_501" type="bidirectional"/>
+        <pin num="A12" name="PS_MIO34_501" type="bidirectional"/>
+        <pin num="A13" name="VCCO_MIO1_501" type="power_in"/>
+        <pin num="A14" name="PS_MIO32_501" type="bidirectional"/>
+        <pin num="A15" name="PS_MIO26_501" type="bidirectional"/>
+        <pin num="A16" name="PS_MIO24_501" type="bidirectional"/>
+        <pin num="A17" name="PS_MIO20_501" type="bidirectional"/>
+        <pin num="A18" name="GND" type="power_in"/>
+        <pin num="A19" name="PS_MIO16_501" type="bidirectional"/>
+        <pin num="A20" name="IO_L2N_T0_AD8N_35" type="bidirectional"/>
+        <pin num="B1" name="GND" type="power_in"/>
+        <pin num="B2" name="PS_DDR_DQS_N0_502" type="bidirectional"/>
+        <pin num="B3" name="PS_DDR_DQ1_502" type="bidirectional"/>
+        <pin num="B4" name="PS_DDR_DRST_B_502" type="output"/>
+        <pin num="B5" name="PS_MIO9_500" type="bidirectional"/>
+        <pin num="B6" name="VCCO_MIO0_500" type="power_in"/>
+        <pin num="B7" name="PS_MIO4_500" type="bidirectional"/>
+        <pin num="B8" name="PS_MIO2_500" type="bidirectional"/>
+        <pin num="B9" name="PS_MIO51_501" type="bidirectional"/>
+        <pin num="B10" name="PS_SRST_B_501" type="input"/>
+        <pin num="B11" name="GND" type="power_in"/>
+        <pin num="B12" name="PS_MIO48_501" type="bidirectional"/>
+        <pin num="B13" name="PS_MIO50_501" type="bidirectional"/>
+        <pin num="B14" name="PS_MIO47_501" type="bidirectional"/>
+        <pin num="B15" name="PS_MIO45_501" type="bidirectional"/>
+        <pin num="B16" name="VCCO_MIO1_501" type="power_in"/>
+        <pin num="B17" name="PS_MIO22_501" type="bidirectional"/>
+        <pin num="B18" name="PS_MIO18_501" type="bidirectional"/>
+        <pin num="B19" name="IO_L2P_T0_AD8P_35" type="bidirectional"/>
+        <pin num="B20" name="IO_L1N_T0_AD0N_35" type="bidirectional"/>
+        <pin num="C1" name="PS_DDR_DQ6_502" type="bidirectional"/>
+        <pin num="C2" name="PS_DDR_DQS_P0_502" type="bidirectional"/>
+        <pin num="C3" name="PS_DDR_DQ0_502" type="bidirectional"/>
+        <pin num="C4" name="GND" type="power_in"/>
+        <pin num="C5" name="PS_MIO14_500" type="bidirectional"/>
+        <pin num="C6" name="PS_MIO11_500" type="bidirectional"/>
+        <pin num="C7" name="PS_POR_B_500" type="input"/>
+        <pin num="C8" name="PS_MIO15_500" type="bidirectional"/>
+        <pin num="C9" name="GND" type="power_in"/>
+        <pin num="C10" name="PS_MIO52_501" type="bidirectional"/>
+        <pin num="C11" name="PS_MIO53_501" type="bidirectional"/>
+        <pin num="C12" name="PS_MIO49_501" type="bidirectional"/>
+        <pin num="C13" name="PS_MIO29_501" type="bidirectional"/>
+        <pin num="C14" name="GND" type="power_in"/>
+        <pin num="C15" name="PS_MIO30_501" type="bidirectional"/>
+        <pin num="C16" name="PS_MIO28_501" type="bidirectional"/>
+        <pin num="C17" name="PS_MIO41_501" type="bidirectional"/>
+        <pin num="C18" name="PS_MIO39_501" type="bidirectional"/>
+        <pin num="C19" name="VCCO_35" type="power_in"/>
+        <pin num="C20" name="IO_L1P_T0_AD0P_35" type="bidirectional"/>
+        <pin num="D1" name="PS_DDR_DQ5_502" type="bidirectional"/>
+        <pin num="D2" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="D3" name="PS_DDR_DQ4_502" type="bidirectional"/>
+        <pin num="D4" name="PS_DDR_A13_502" type="output"/>
+        <pin num="D5" name="PS_MIO8_500" type="bidirectional"/>
+        <pin num="D6" name="PS_MIO3_500" type="bidirectional"/>
+        <pin num="D7" name="VCCO_MIO0_500" type="power_in"/>
+        <pin num="D8" name="PS_MIO7_500" type="bidirectional"/>
+        <pin num="D9" name="PS_MIO12_500" type="bidirectional"/>
+        <pin num="D10" name="PS_MIO19_501" type="bidirectional"/>
+        <pin num="D11" name="PS_MIO23_501" type="bidirectional"/>
+        <pin num="D12" name="VCCO_MIO1_501" type="power_in"/>
+        <pin num="D13" name="PS_MIO27_501" type="bidirectional"/>
+        <pin num="D14" name="PS_MIO40_501" type="bidirectional"/>
+        <pin num="D15" name="PS_MIO33_501" type="bidirectional"/>
+        <pin num="D16" name="PS_MIO46_501" type="bidirectional"/>
+        <pin num="D17" name="GND" type="power_in"/>
+        <pin num="D18" name="IO_L3N_T0_DQS_AD1N_35" type="bidirectional"/>
+        <pin num="D19" name="IO_L4P_T0_35" type="bidirectional"/>
+        <pin num="D20" name="IO_L4N_T0_35" type="bidirectional"/>
+        <pin num="E1" name="PS_DDR_DQ7_502" type="bidirectional"/>
+        <pin num="E2" name="PS_DDR_DQ8_502" type="bidirectional"/>
+        <pin num="E3" name="PS_DDR_DQ9_502" type="bidirectional"/>
+        <pin num="E4" name="PS_DDR_A12_502" type="output"/>
+        <pin num="E5" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="E6" name="PS_MIO0_500" type="bidirectional"/>
+        <pin num="E7" name="PS_CLK_500" type="input"/>
+        <pin num="E8" name="PS_MIO13_500" type="bidirectional"/>
+        <pin num="E9" name="PS_MIO10_500" type="bidirectional"/>
+        <pin num="E10" name="GND" type="power_in"/>
+        <pin num="E11" name="PS_MIO_VREF_501" type="passive"/>
+        <pin num="E12" name="PS_MIO42_501" type="bidirectional"/>
+        <pin num="E13" name="PS_MIO38_501" type="bidirectional"/>
+        <pin num="E14" name="PS_MIO17_501" type="bidirectional"/>
+        <pin num="E15" name="VCCO_MIO1_501" type="power_in"/>
+        <pin num="E16" name="PS_MIO31_501" type="bidirectional"/>
+        <pin num="E17" name="IO_L3P_T0_DQS_AD1P_35" type="bidirectional"/>
+        <pin num="E18" name="IO_L5P_T0_AD9P_35" type="bidirectional"/>
+        <pin num="E19" name="IO_L5N_T0_AD9N_35" type="bidirectional"/>
+        <pin num="E20" name="GND" type="power_in"/>
+        <pin num="F1" name="PS_DDR_DM1_502" type="output"/>
+        <pin num="F2" name="PS_DDR_DQS_N1_502" type="bidirectional"/>
+        <pin num="F3" name="GND" type="power_in"/>
+        <pin num="F4" name="PS_DDR_A14_502" type="output"/>
+        <pin num="F5" name="PS_DDR_A10_502" type="output"/>
+        <pin num="F6" name="TDO_0" type="output"/>
+        <pin num="F7" name="GND" type="power_in"/>
+        <pin num="F8" name="VCCPAUX" type="power_in"/>
+        <pin num="F9" name="TCK_0" type="input"/>
+        <pin num="F10" name="RSVDGND" type="passive"/>
+        <pin num="F11" name="VCCBATT_0" type="power_in"/>
+        <pin num="F12" name="PS_MIO35_501" type="bidirectional"/>
+        <pin num="F13" name="PS_MIO44_501" type="bidirectional"/>
+        <pin num="F14" name="PS_MIO21_501" type="bidirectional"/>
+        <pin num="F15" name="PS_MIO25_501" type="bidirectional"/>
+        <pin num="F16" name="IO_L6P_T0_35" type="bidirectional"/>
+        <pin num="F17" name="IO_L6N_T0_VREF_35" type="bidirectional"/>
+        <pin num="F18" name="VCCO_35" type="power_in"/>
+        <pin num="F19" name="IO_L15P_T2_DQS_AD12P_35" type="bidirectional"/>
+        <pin num="F20" name="IO_L15N_T2_DQS_AD12N_35" type="bidirectional"/>
+        <pin num="G1" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="G2" name="PS_DDR_DQS_P1_502" type="bidirectional"/>
+        <pin num="G3" name="PS_DDR_DQ10_502" type="bidirectional"/>
+        <pin num="G4" name="PS_DDR_A11_502" type="output"/>
+        <pin num="G5" name="PS_DDR_VRN_502" type="input"/>
+        <pin num="G6" name="TDI_0" type="input"/>
+        <pin num="G7" name="VCCPINT" type="power_in"/>
+        <pin num="G8" name="VCCPLL" type="power_in"/>
+        <pin num="G9" name="VCCPAUX" type="power_in"/>
+        <pin num="G10" name="GND" type="power_in"/>
+        <pin num="G11" name="VCCBRAM" type="power_in"/>
+        <pin num="G12" name="GND" type="power_in"/>
+        <pin num="G13" name="VCCINT" type="power_in"/>
+        <pin num="G14" name="IO_0_35" type="bidirectional"/>
+        <pin num="G15" name="IO_L19N_T3_VREF_35" type="bidirectional"/>
+        <pin num="G16" name="GND" type="power_in"/>
+        <pin num="G17" name="IO_L16P_T2_35" type="bidirectional"/>
+        <pin num="G18" name="IO_L16N_T2_35" type="bidirectional"/>
+        <pin num="G19" name="IO_L18P_T2_AD13P_35" type="bidirectional"/>
+        <pin num="G20" name="IO_L18N_T2_AD13N_35" type="bidirectional"/>
+        <pin num="H1" name="PS_DDR_DQ14_502" type="bidirectional"/>
+        <pin num="H2" name="PS_DDR_DQ13_502" type="bidirectional"/>
+        <pin num="H3" name="PS_DDR_DQ11_502" type="bidirectional"/>
+        <pin num="H4" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="H5" name="PS_DDR_VRP_502" type="input"/>
+        <pin num="H6" name="PS_DDR_VREF0_502" type="input"/>
+        <pin num="H7" name="GND" type="power_in"/>
+        <pin num="H8" name="VCCPAUX" type="power_in"/>
+        <pin num="H9" name="GND" type="power_in"/>
+        <pin num="H10" name="VCCBRAM" type="power_in"/>
+        <pin num="H11" name="GND" type="power_in"/>
+        <pin num="H12" name="VCCINT" type="power_in"/>
+        <pin num="H13" name="GND" type="power_in"/>
+        <pin num="H14" name="VCCO_35" type="power_in"/>
+        <pin num="H15" name="IO_L19P_T3_35" type="bidirectional"/>
+        <pin num="H16" name="IO_L13P_T2_MRCC_35" type="bidirectional"/>
+        <pin num="H17" name="IO_L13N_T2_MRCC_35" type="bidirectional"/>
+        <pin num="H18" name="IO_L14N_T2_AD4N_SRCC_35" type="bidirectional"/>
+        <pin num="H19" name="GND" type="power_in"/>
+        <pin num="H20" name="IO_L17N_T2_AD5N_35" type="bidirectional"/>
+        <pin num="J1" name="PS_DDR_DQ15_502" type="bidirectional"/>
+        <pin num="J2" name="GND" type="power_in"/>
+        <pin num="J3" name="PS_DDR_DQ12_502" type="bidirectional"/>
+        <pin num="J4" name="PS_DDR_A9_502" type="output"/>
+        <pin num="J5" name="PS_DDR_BA2_502" type="output"/>
+        <pin num="J6" name="TMS_0" type="input"/>
+        <pin num="J7" name="VCCPINT" type="power_in"/>
+        <pin num="J8" name="GND" type="power_in"/>
+        <pin num="J9" name="VCCADC_0" type="power_in"/>
+        <pin num="J10" name="GNDADC_0" type="power_in"/>
+        <pin num="J11" name="VCCAUX" type="power_in"/>
+        <pin num="J12" name="GND" type="power_in"/>
+        <pin num="J13" name="VCCINT" type="power_in"/>
+        <pin num="J14" name="IO_L20N_T3_AD6N_35" type="bidirectional"/>
+        <pin num="J15" name="IO_25_35" type="bidirectional"/>
+        <pin num="J16" name="IO_L24N_T3_AD15N_35" type="bidirectional"/>
+        <pin num="J17" name="VCCO_35" type="power_in"/>
+        <pin num="J18" name="IO_L14P_T2_AD4P_SRCC_35" type="bidirectional"/>
+        <pin num="J19" name="IO_L10N_T1_AD11N_35" type="bidirectional"/>
+        <pin num="J20" name="IO_L17P_T2_AD5P_35" type="bidirectional"/>
+        <pin num="K1" name="PS_DDR_A8_502" type="output"/>
+        <pin num="K2" name="PS_DDR_A1_502" type="output"/>
+        <pin num="K3" name="PS_DDR_A3_502" type="output"/>
+        <pin num="K4" name="PS_DDR_A7_502" type="output"/>
+        <pin num="K5" name="GND" type="power_in"/>
+        <pin num="K6" name="VCCO_0" type="power_in"/>
+        <pin num="K7" name="GND" type="power_in"/>
+        <pin num="K8" name="VCCPAUX" type="power_in"/>
+        <pin num="K9" name="VP_0" type="passive"/>
+        <pin num="K10" name="VREFN_0" type="passive"/>
+        <pin num="K11" name="GND" type="power_in"/>
+        <pin num="K12" name="VCCINT" type="power_in"/>
+        <pin num="K13" name="GND" type="power_in"/>
+        <pin num="K14" name="IO_L20P_T3_AD6P_35" type="bidirectional"/>
+        <pin num="K15" name="GND" type="power_in"/>
+        <pin num="K16" name="IO_L24P_T3_AD15P_35" type="bidirectional"/>
+        <pin num="K17" name="IO_L12P_T1_MRCC_35" type="bidirectional"/>
+        <pin num="K18" name="IO_L12N_T1_MRCC_35" type="bidirectional"/>
+        <pin num="K19" name="IO_L10P_T1_AD11P_35" type="bidirectional"/>
+        <pin num="K20" name="VCCO_35" type="power_in"/>
+        <pin num="L1" name="PS_DDR_A5_502" type="output"/>
+        <pin num="L2" name="PS_DDR_CKP_502" type="output"/>
+        <pin num="L3" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="L4" name="PS_DDR_A6_502" type="output"/>
+        <pin num="L5" name="PS_DDR_BA0_502" type="output"/>
+        <pin num="L6" name="PROGRAM_B_0" type="input"/>
+        <pin num="L7" name="VCCPINT" type="power_in"/>
+        <pin num="L8" name="GND" type="power_in"/>
+        <pin num="L9" name="VREFP_0" type="passive"/>
+        <pin num="L10" name="VN_0" type="passive"/>
+        <pin num="L11" name="VCCAUX" type="power_in"/>
+        <pin num="L12" name="GND" type="power_in"/>
+        <pin num="L13" name="VCCINT" type="power_in"/>
+        <pin num="L14" name="IO_L22P_T3_AD7P_35" type="bidirectional"/>
+        <pin num="L15" name="IO_L22N_T3_AD7N_35" type="bidirectional"/>
+        <pin num="L16" name="IO_L11P_T1_SRCC_35" type="bidirectional"/>
+        <pin num="L17" name="IO_L11N_T1_SRCC_35" type="bidirectional"/>
+        <pin num="L18" name="GND" type="power_in"/>
+        <pin num="L19" name="IO_L9P_T1_DQS_AD3P_35" type="bidirectional"/>
+        <pin num="L20" name="IO_L9N_T1_DQS_AD3N_35" type="bidirectional"/>
+        <pin num="M1" name="GND" type="power_in"/>
+        <pin num="M2" name="PS_DDR_CKN_502" type="output"/>
+        <pin num="M3" name="PS_DDR_A2_502" type="output"/>
+        <pin num="M4" name="PS_DDR_A4_502" type="output"/>
+        <pin num="M5" name="PS_DDR_WE_B_502" type="output"/>
+        <pin num="M6" name="CFGBVS_0" type="input"/>
+        <pin num="M7" name="GND" type="power_in"/>
+        <pin num="M8" name="VCCPAUX" type="power_in"/>
+        <pin num="M9" name="DXP_0" type="passive"/>
+        <pin num="M10" name="DXN_0" type="passive"/>
+        <pin num="M11" name="GND" type="power_in"/>
+        <pin num="M12" name="VCCINT" type="power_in"/>
+        <pin num="M13" name="GND" type="power_in"/>
+        <pin num="M14" name="IO_L23P_T3_35" type="bidirectional"/>
+        <pin num="M15" name="IO_L23N_T3_35" type="bidirectional"/>
+        <pin num="M16" name="VCCO_35" type="power_in"/>
+        <pin num="M17" name="IO_L8P_T1_AD10P_35" type="bidirectional"/>
+        <pin num="M18" name="IO_L8N_T1_AD10N_35" type="bidirectional"/>
+        <pin num="M19" name="IO_L7P_T1_AD2P_35" type="bidirectional"/>
+        <pin num="M20" name="IO_L7N_T1_AD2N_35" type="bidirectional"/>
+        <pin num="N1" name="PS_DDR_CS_B_502" type="output"/>
+        <pin num="N2" name="PS_DDR_A0_502" type="output"/>
+        <pin num="N3" name="PS_DDR_CKE_502" type="output"/>
+        <pin num="N4" name="GND" type="power_in"/>
+        <pin num="N5" name="PS_DDR_ODT_502" type="output"/>
+        <pin num="N6" name="RSVDVCC3" type="power_in"/>
+        <pin num="N7" name="VCCPINT" type="power_in"/>
+        <pin num="N8" name="GND" type="power_in"/>
+        <pin num="N9" name="VCCAUX" type="power_in"/>
+        <pin num="N10" name="GND" type="power_in"/>
+        <pin num="N11" name="VCCAUX" type="power_in"/>
+        <pin num="N12" name="GND" type="power_in"/>
+        <pin num="N13" name="VCCINT" type="power_in"/>
+        <pin num="N14" name="GND" type="power_in"/>
+        <pin num="N15" name="IO_L21P_T3_DQS_AD14P_35" type="bidirectional"/>
+        <pin num="N16" name="IO_L21N_T3_DQS_AD14N_35" type="bidirectional"/>
+        <pin num="N17" name="IO_L23P_T3_34" type="bidirectional"/>
+        <pin num="N18" name="IO_L13P_T2_MRCC_34" type="bidirectional"/>
+        <pin num="N19" name="VCCO_34" type="power_in"/>
+        <pin num="N20" name="IO_L14P_T2_SRCC_34" type="bidirectional"/>
+        <pin num="P1" name="PS_DDR_DQ16_502" type="bidirectional"/>
+        <pin num="P2" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="P3" name="PS_DDR_DQ17_502" type="bidirectional"/>
+        <pin num="P4" name="PS_DDR_RAS_B_502" type="output"/>
+        <pin num="P5" name="PS_DDR_CAS_B_502" type="output"/>
+        <pin num="P6" name="PS_DDR_VREF1_502" type="input"/>
+        <pin num="P7" name="GND" type="power_in"/>
+        <pin num="P8" name="VCCPINT" type="power_in"/>
+        <pin num="P9" name="GND" type="power_in"/>
+        <pin num="P10" name="VCCAUX" type="power_in"/>
+        <pin num="P11" name="GND" type="power_in"/>
+        <pin num="P12" name="VCCINT" type="power_in"/>
+        <pin num="P13" name="GND" type="power_in"/>
+        <pin num="P14" name="IO_L6P_T0_34" type="bidirectional"/>
+        <pin num="P15" name="IO_L24P_T3_34" type="bidirectional"/>
+        <pin num="P16" name="IO_L24N_T3_34" type="bidirectional"/>
+        <pin num="P17" name="GND" type="power_in"/>
+        <pin num="P18" name="IO_L23N_T3_34" type="bidirectional"/>
+        <pin num="P19" name="IO_L13N_T2_MRCC_34" type="bidirectional"/>
+        <pin num="P20" name="IO_L14N_T2_SRCC_34" type="bidirectional"/>
+        <pin num="R1" name="PS_DDR_DQ19_502" type="bidirectional"/>
+        <pin num="R2" name="PS_DDR_DQS_P2_502" type="bidirectional"/>
+        <pin num="R3" name="PS_DDR_DQ18_502" type="bidirectional"/>
+        <pin num="R4" name="PS_DDR_BA1_502" type="output"/>
+        <pin num="R5" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="R6" name="RSVDVCC2" type="power_in"/>
+        <pin num="R7" name="VCCPINT" type="power_in"/>
+        <pin num="R8" name="GND" type="power_in"/>
+        <pin num="R9" name="VCCAUX" type="power_in"/>
+        <pin num="R10" name="INIT_B_0" type="open_collector"/>
+        <pin num="R11" name="DONE_0" type="bidirectional"/>
+        <pin num="R12" name="GND" type="power_in"/>
+        <pin num="R13" name="VCCINT" type="power_in"/>
+        <pin num="R14" name="IO_L6N_T0_VREF_34" type="bidirectional"/>
+        <pin num="R15" name="VCCO_34" type="power_in"/>
+        <pin num="R16" name="IO_L19P_T3_34" type="bidirectional"/>
+        <pin num="R17" name="IO_L19N_T3_VREF_34" type="bidirectional"/>
+        <pin num="R18" name="IO_L20N_T3_34" type="bidirectional"/>
+        <pin num="R19" name="IO_0_34" type="bidirectional"/>
+        <pin num="R20" name="GND" type="power_in"/>
+        <pin num="T1" name="PS_DDR_DM2_502" type="output"/>
+        <pin num="T2" name="PS_DDR_DQS_N2_502" type="bidirectional"/>
+        <pin num="T3" name="GND" type="power_in"/>
+        <pin num="T4" name="PS_DDR_DQ20_502" type="bidirectional"/>
+        <pin num="T5" name="IO_L19P_T3_13" type="bidirectional"/>
+        <pin num="T6" name="RSVDVCC1" type="power_in"/>
+        <pin num="T7" name="GND" type="power_in"/>
+        <pin num="T8" name="VCCO_13" type="power_in"/>
+        <pin num="T9" name="IO_L12P_T1_MRCC_13" type="bidirectional"/>
+        <pin num="T10" name="IO_L1N_T0_34" type="bidirectional"/>
+        <pin num="T11" name="IO_L1P_T0_34" type="bidirectional"/>
+        <pin num="T12" name="IO_L2P_T0_34" type="bidirectional"/>
+        <pin num="T13" name="GND" type="power_in"/>
+        <pin num="T14" name="IO_L5P_T0_34" type="bidirectional"/>
+        <pin num="T15" name="IO_L5N_T0_34" type="bidirectional"/>
+        <pin num="T16" name="IO_L9P_T1_DQS_34" type="bidirectional"/>
+        <pin num="T17" name="IO_L20P_T3_34" type="bidirectional"/>
+        <pin num="T18" name="VCCO_34" type="power_in"/>
+        <pin num="T19" name="IO_25_34" type="bidirectional"/>
+        <pin num="T20" name="IO_L15P_T2_DQS_34" type="bidirectional"/>
+        <pin num="U1" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="U2" name="PS_DDR_DQ22_502" type="bidirectional"/>
+        <pin num="U3" name="PS_DDR_DQ23_502" type="bidirectional"/>
+        <pin num="U4" name="PS_DDR_DQ21_502" type="bidirectional"/>
+        <pin num="U5" name="IO_L19N_T3_VREF_13" type="bidirectional"/>
+        <pin num="U6" name="GND" type="power_in"/>
+        <pin num="U7" name="IO_L11P_T1_SRCC_13" type="bidirectional"/>
+        <pin num="U8" name="IO_L17N_T2_13" type="bidirectional"/>
+        <pin num="U9" name="IO_L17P_T2_13" type="bidirectional"/>
+        <pin num="U10" name="IO_L12N_T1_MRCC_13" type="bidirectional"/>
+        <pin num="U11" name="VCCO_13" type="power_in"/>
+        <pin num="U12" name="IO_L2N_T0_34" type="bidirectional"/>
+        <pin num="U13" name="IO_L3P_T0_DQS_PUDC_B_34" type="bidirectional"/>
+        <pin num="U14" name="IO_L11P_T1_SRCC_34" type="bidirectional"/>
+        <pin num="U15" name="IO_L11N_T1_SRCC_34" type="bidirectional"/>
+        <pin num="U16" name="GND" type="power_in"/>
+        <pin num="U17" name="IO_L9N_T1_DQS_34" type="bidirectional"/>
+        <pin num="U18" name="IO_L12P_T1_MRCC_34" type="bidirectional"/>
+        <pin num="U19" name="IO_L12N_T1_MRCC_34" type="bidirectional"/>
+        <pin num="U20" name="IO_L15N_T2_DQS_34" type="bidirectional"/>
+        <pin num="V1" name="PS_DDR_DQ24_502" type="bidirectional"/>
+        <pin num="V2" name="PS_DDR_DQ30_502" type="bidirectional"/>
+        <pin num="V3" name="PS_DDR_DQ31_502" type="bidirectional"/>
+        <pin num="V4" name="VCCO_DDR_502" type="power_in"/>
+        <pin num="V5" name="IO_L6N_T0_VREF_13" type="bidirectional"/>
+        <pin num="V6" name="IO_L22P_T3_13" type="bidirectional"/>
+        <pin num="V7" name="IO_L11N_T1_SRCC_13" type="bidirectional"/>
+        <pin num="V8" name="IO_L15P_T2_DQS_13" type="bidirectional"/>
+        <pin num="V9" name="GND" type="power_in"/>
+        <pin num="V10" name="IO_L21N_T3_DQS_13" type="bidirectional"/>
+        <pin num="V11" name="IO_L21P_T3_DQS_13" type="bidirectional"/>
+        <pin num="V12" name="IO_L4P_T0_34" type="bidirectional"/>
+        <pin num="V13" name="IO_L3N_T0_DQS_34" type="bidirectional"/>
+        <pin num="V14" name="VCCO_34" type="power_in"/>
+        <pin num="V15" name="IO_L10P_T1_34" type="bidirectional"/>
+        <pin num="V16" name="IO_L18P_T2_34" type="bidirectional"/>
+        <pin num="V17" name="IO_L21P_T3_DQS_34" type="bidirectional"/>
+        <pin num="V18" name="IO_L21N_T3_DQS_34" type="bidirectional"/>
+        <pin num="V19" name="GND" type="power_in"/>
+        <pin num="V20" name="IO_L16P_T2_34" type="bidirectional"/>
+        <pin num="W1" name="PS_DDR_DQ26_502" type="bidirectional"/>
+        <pin num="W2" name="GND" type="power_in"/>
+        <pin num="W3" name="PS_DDR_DQ29_502" type="bidirectional"/>
+        <pin num="W4" name="PS_DDR_DQS_N3_502" type="bidirectional"/>
+        <pin num="W5" name="PS_DDR_DQS_P3_502" type="bidirectional"/>
+        <pin num="W6" name="IO_L22N_T3_13" type="bidirectional"/>
+        <pin num="W7" name="VCCO_13" type="power_in"/>
+        <pin num="W8" name="IO_L15N_T2_DQS_13" type="bidirectional"/>
+        <pin num="W9" name="IO_L16N_T2_13" type="bidirectional"/>
+        <pin num="W10" name="IO_L16P_T2_13" type="bidirectional"/>
+        <pin num="W11" name="IO_L18P_T2_13" type="bidirectional"/>
+        <pin num="W12" name="GND" type="power_in"/>
+        <pin num="W13" name="IO_L4N_T0_34" type="bidirectional"/>
+        <pin num="W14" name="IO_L8P_T1_34" type="bidirectional"/>
+        <pin num="W15" name="IO_L10N_T1_34" type="bidirectional"/>
+        <pin num="W16" name="IO_L18N_T2_34" type="bidirectional"/>
+        <pin num="W17" name="VCCO_34" type="power_in"/>
+        <pin num="W18" name="IO_L22P_T3_34" type="bidirectional"/>
+        <pin num="W19" name="IO_L22N_T3_34" type="bidirectional"/>
+        <pin num="W20" name="IO_L16N_T2_34" type="bidirectional"/>
+        <pin num="Y1" name="PS_DDR_DM3_502" type="output"/>
+        <pin num="Y2" name="PS_DDR_DQ28_502" type="bidirectional"/>
+        <pin num="Y3" name="PS_DDR_DQ25_502" type="bidirectional"/>
+        <pin num="Y4" name="PS_DDR_DQ27_502" type="bidirectional"/>
+        <pin num="Y5" name="GND" type="power_in"/>
+        <pin num="Y6" name="IO_L13N_T2_MRCC_13" type="bidirectional"/>
+        <pin num="Y7" name="IO_L13P_T2_MRCC_13" type="bidirectional"/>
+        <pin num="Y8" name="IO_L14N_T2_SRCC_13" type="bidirectional"/>
+        <pin num="Y9" name="IO_L14P_T2_SRCC_13" type="bidirectional"/>
+        <pin num="Y10" name="VCCO_13" type="power_in"/>
+        <pin num="Y11" name="IO_L18N_T2_13" type="bidirectional"/>
+        <pin num="Y12" name="IO_L20P_T3_13" type="bidirectional"/>
+        <pin num="Y13" name="IO_L20N_T3_13" type="bidirectional"/>
+        <pin num="Y14" name="IO_L8N_T1_34" type="bidirectional"/>
+        <pin num="Y15" name="GND" type="power_in"/>
+        <pin num="Y16" name="IO_L7P_T1_34" type="bidirectional"/>
+        <pin num="Y17" name="IO_L7N_T1_34" type="bidirectional"/>
+        <pin num="Y18" name="IO_L17P_T2_34" type="bidirectional"/>
+        <pin num="Y19" name="IO_L17N_T2_34" type="bidirectional"/>
+        <pin num="Y20" name="VCCO_34" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="RPU_Memory">
+      <uri>/home/Lucius/Git/RPU-1/hardware/libraries/symbols/RPU_Memory.kicad_sym</uri>
+    </library>
+    <library logical="RPU_Passive">
+      <uri>/home/Lucius/Git/RPU-1/hardware/libraries/symbols/RPU_Passive.kicad_sym</uri>
+    </library>
+    <library logical="RPU_Zynq">
+      <uri>/home/Lucius/Git/RPU-1/hardware/libraries/symbols/RPU_Zynq.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+1V0_BRAM" class="Default">
+      <node ref="C107" pin="1" pintype="passive"/>
+      <node ref="C108" pin="1" pintype="passive"/>
+      <node ref="C109" pin="1" pintype="passive"/>
+      <node ref="U1" pin="G11" pinfunction="VCCBRAM" pintype="power_in"/>
+      <node ref="U1" pin="H10" pinfunction="VCCBRAM" pintype="power_in"/>
+    </net>
+    <net code="2" name="+1V0_PL" class="Default">
+      <node ref="C100" pin="1" pintype="passive"/>
+      <node ref="C101" pin="1" pintype="passive"/>
+      <node ref="C102" pin="1" pintype="passive"/>
+      <node ref="C103" pin="1" pintype="passive"/>
+      <node ref="C104" pin="1" pintype="passive"/>
+      <node ref="C105" pin="1" pintype="passive"/>
+      <node ref="C106" pin="1" pintype="passive"/>
+      <node ref="U1" pin="G13" pinfunction="VCCINT" pintype="power_in"/>
+      <node ref="U1" pin="H12" pinfunction="VCCINT" pintype="power_in"/>
+      <node ref="U1" pin="J13" pinfunction="VCCINT" pintype="power_in"/>
+      <node ref="U1" pin="K12" pinfunction="VCCINT" pintype="power_in"/>
+      <node ref="U1" pin="L13" pinfunction="VCCINT" pintype="power_in"/>
+      <node ref="U1" pin="M12" pinfunction="VCCINT" pintype="power_in"/>
+      <node ref="U1" pin="N13" pinfunction="VCCINT" pintype="power_in"/>
+      <node ref="U1" pin="P12" pinfunction="VCCINT" pintype="power_in"/>
+      <node ref="U1" pin="R13" pinfunction="VCCINT" pintype="power_in"/>
+    </net>
+    <net code="3" name="+1V0_PS" class="Default">
+      <node ref="C113" pin="1" pintype="passive"/>
+      <node ref="C114" pin="1" pintype="passive"/>
+      <node ref="C115" pin="1" pintype="passive"/>
+      <node ref="C116" pin="1" pintype="passive"/>
+      <node ref="C117" pin="1" pintype="passive"/>
+      <node ref="U1" pin="G7" pinfunction="VCCPINT" pintype="power_in"/>
+      <node ref="U1" pin="J7" pinfunction="VCCPINT" pintype="power_in"/>
+      <node ref="U1" pin="L7" pinfunction="VCCPINT" pintype="power_in"/>
+      <node ref="U1" pin="N7" pinfunction="VCCPINT" pintype="power_in"/>
+      <node ref="U1" pin="P8" pinfunction="VCCPINT" pintype="power_in"/>
+      <node ref="U1" pin="R7" pinfunction="VCCPINT" pintype="power_in"/>
+    </net>
+    <net code="4" name="+1V8_AUX" class="Default">
+      <node ref="C110" pin="1" pintype="passive"/>
+      <node ref="C111" pin="1" pintype="passive"/>
+      <node ref="C112" pin="1" pintype="passive"/>
+      <node ref="C118" pin="1" pintype="passive"/>
+      <node ref="C119" pin="1" pintype="passive"/>
+      <node ref="C120" pin="1" pintype="passive"/>
+      <node ref="FB1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="F8" pinfunction="VCCPAUX" pintype="power_in"/>
+      <node ref="U1" pin="G9" pinfunction="VCCPAUX" pintype="power_in"/>
+      <node ref="U1" pin="H8" pinfunction="VCCPAUX" pintype="power_in"/>
+      <node ref="U1" pin="J11" pinfunction="VCCAUX" pintype="power_in"/>
+      <node ref="U1" pin="K8" pinfunction="VCCPAUX" pintype="power_in"/>
+      <node ref="U1" pin="L11" pinfunction="VCCAUX" pintype="power_in"/>
+      <node ref="U1" pin="M8" pinfunction="VCCPAUX" pintype="power_in"/>
+      <node ref="U1" pin="N11" pinfunction="VCCAUX" pintype="power_in"/>
+      <node ref="U1" pin="N9" pinfunction="VCCAUX" pintype="power_in"/>
+      <node ref="U1" pin="P10" pinfunction="VCCAUX" pintype="power_in"/>
+      <node ref="U1" pin="R9" pinfunction="VCCAUX" pintype="power_in"/>
+    </net>
+    <net code="5" name="+1V8_PLL_FILTERED" class="Default">
+      <node ref="C200" pin="1" pintype="passive"/>
+      <node ref="C201" pin="1" pintype="passive"/>
+      <node ref="FB1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="G8" pinfunction="VCCPLL" pintype="power_in"/>
+    </net>
+    <net code="6" name="+1V8_PL_IO" class="Default">
+      <node ref="C133" pin="1" pintype="passive"/>
+      <node ref="C134" pin="1" pintype="passive"/>
+      <node ref="C135" pin="1" pintype="passive"/>
+      <node ref="C136" pin="1" pintype="passive"/>
+      <node ref="C137" pin="1" pintype="passive"/>
+      <node ref="C138" pin="1" pintype="passive"/>
+      <node ref="C139" pin="1" pintype="passive"/>
+      <node ref="C140" pin="1" pintype="passive"/>
+      <node ref="C141" pin="1" pintype="passive"/>
+      <node ref="C142" pin="1" pintype="passive"/>
+      <node ref="C143" pin="1" pintype="passive"/>
+      <node ref="C144" pin="1" pintype="passive"/>
+      <node ref="C145" pin="1" pintype="passive"/>
+      <node ref="C146" pin="1" pintype="passive"/>
+      <node ref="C147" pin="1" pintype="passive"/>
+      <node ref="C148" pin="1" pintype="passive"/>
+      <node ref="C149" pin="1" pintype="passive"/>
+      <node ref="C150" pin="1" pintype="passive"/>
+      <node ref="C151" pin="1" pintype="passive"/>
+      <node ref="U1" pin="C19" pinfunction="VCCO_35" pintype="power_in"/>
+      <node ref="U1" pin="F18" pinfunction="VCCO_35" pintype="power_in"/>
+      <node ref="U1" pin="H14" pinfunction="VCCO_35" pintype="power_in"/>
+      <node ref="U1" pin="J17" pinfunction="VCCO_35" pintype="power_in"/>
+      <node ref="U1" pin="K20" pinfunction="VCCO_35" pintype="power_in"/>
+      <node ref="U1" pin="M16" pinfunction="VCCO_35" pintype="power_in"/>
+      <node ref="U1" pin="N19" pinfunction="VCCO_34" pintype="power_in"/>
+      <node ref="U1" pin="R15" pinfunction="VCCO_34" pintype="power_in"/>
+      <node ref="U1" pin="T18" pinfunction="VCCO_34" pintype="power_in"/>
+      <node ref="U1" pin="T8" pinfunction="VCCO_13" pintype="power_in"/>
+      <node ref="U1" pin="U11" pinfunction="VCCO_13" pintype="power_in"/>
+      <node ref="U1" pin="V14" pinfunction="VCCO_34" pintype="power_in"/>
+      <node ref="U1" pin="W17" pinfunction="VCCO_34" pintype="power_in"/>
+      <node ref="U1" pin="W7" pinfunction="VCCO_13" pintype="power_in"/>
+      <node ref="U1" pin="Y10" pinfunction="VCCO_13" pintype="power_in"/>
+      <node ref="U1" pin="Y20" pinfunction="VCCO_34" pintype="power_in"/>
+    </net>
+    <net code="7" name="+1V35_DDR" class="Default">
+      <node ref="C121" pin="1" pintype="passive"/>
+      <node ref="C122" pin="1" pintype="passive"/>
+      <node ref="C123" pin="1" pintype="passive"/>
+      <node ref="C124" pin="1" pintype="passive"/>
+      <node ref="C125" pin="1" pintype="passive"/>
+      <node ref="C126" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="A3" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="D2" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="E5" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="G1" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="H4" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="L3" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="P2" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="R5" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="U1" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U1" pin="V4" pinfunction="VCCO_DDR_502" pintype="power_in"/>
+      <node ref="U2" pin="A1" pinfunction="V_{DDQ}" pintype="power_in"/>
+      <node ref="U2" pin="A8" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U2" pin="B2" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U2" pin="C1" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U2" pin="C9" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U2" pin="D2" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U2" pin="D9" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U2" pin="E9" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U2" pin="F1" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U2" pin="G7" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U2" pin="H2" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U2" pin="H9" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U2" pin="K2" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U2" pin="K8" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U2" pin="N1" pinfunction="V_{DD}" pintype="power_in"/>
+      <node ref="U2" pin="N9" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U2" pin="R1" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U2" pin="R9" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U3" pin="A1" pinfunction="V_{DDQ}" pintype="power_in"/>
+      <node ref="U3" pin="A8" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U3" pin="B2" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U3" pin="C1" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U3" pin="C9" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U3" pin="D2" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U3" pin="D9" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U3" pin="E9" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U3" pin="F1" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U3" pin="G7" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U3" pin="H2" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U3" pin="H9" pinfunction="V_{DDQ}" pintype="passive"/>
+      <node ref="U3" pin="K2" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U3" pin="K8" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U3" pin="N1" pinfunction="V_{DD}" pintype="power_in"/>
+      <node ref="U3" pin="N9" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U3" pin="R1" pinfunction="V_{DD}" pintype="passive"/>
+      <node ref="U3" pin="R9" pinfunction="V_{DD}" pintype="passive"/>
+    </net>
+    <net code="8" name="+3V3_CONFIG" class="Default">
+      <node ref="C152" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="U1" pin="K6" pinfunction="VCCO_0" pintype="power_in"/>
+      <node ref="U1" pin="M6" pinfunction="CFGBVS_0" pintype="input"/>
+      <node ref="U1" pin="N6" pinfunction="RSVDVCC3" pintype="power_in"/>
+      <node ref="U1" pin="R6" pinfunction="RSVDVCC2" pintype="power_in"/>
+      <node ref="U1" pin="T6" pinfunction="RSVDVCC1" pintype="power_in"/>
+    </net>
+    <net code="9" name="+3V3_MIO" class="Default">
+      <node ref="C127" pin="1" pintype="passive"/>
+      <node ref="C128" pin="1" pintype="passive"/>
+      <node ref="C129" pin="1" pintype="passive"/>
+      <node ref="C130" pin="1" pintype="passive"/>
+      <node ref="C131" pin="1" pintype="passive"/>
+      <node ref="C132" pin="1" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="A" pintype="passive"/>
+      <node ref="U1" pin="A13" pinfunction="VCCO_MIO1_501" pintype="power_in"/>
+      <node ref="U1" pin="B16" pinfunction="VCCO_MIO1_501" pintype="power_in"/>
+      <node ref="U1" pin="B6" pinfunction="VCCO_MIO0_500" pintype="power_in"/>
+      <node ref="U1" pin="D12" pinfunction="VCCO_MIO1_501" pintype="power_in"/>
+      <node ref="U1" pin="D7" pinfunction="VCCO_MIO0_500" pintype="power_in"/>
+      <node ref="U1" pin="E15" pinfunction="VCCO_MIO1_501" pintype="power_in"/>
+    </net>
+    <net code="52" name="BOOT5_BIAS" class="Default">
+      <node ref="JP1" pin="2" pinfunction="C" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+    </net>
+    <net code="53" name="BOOT_VMODE0" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D8" pinfunction="PS_MIO7_500" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="BOOT_VMODE1" class="Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D5" pinfunction="PS_MIO8_500" pintype="bidirectional"/>
+    </net>
+    <net code="55" name="DDR_A[0]" class="Default">
+      <node ref="U1" pin="N2" pinfunction="PS_DDR_A0_502" pintype="output"/>
+      <node ref="U2" pin="N3" pinfunction="A0" pintype="input"/>
+      <node ref="U3" pin="N3" pinfunction="A0" pintype="input"/>
+    </net>
+    <net code="56" name="DDR_A[1]" class="Default">
+      <node ref="U1" pin="K2" pinfunction="PS_DDR_A1_502" pintype="output"/>
+      <node ref="U2" pin="P7" pinfunction="A1" pintype="input"/>
+      <node ref="U3" pin="P7" pinfunction="A1" pintype="input"/>
+    </net>
+    <net code="57" name="DDR_A[2]" class="Default">
+      <node ref="U1" pin="M3" pinfunction="PS_DDR_A2_502" pintype="output"/>
+      <node ref="U2" pin="P3" pinfunction="A2" pintype="input"/>
+      <node ref="U3" pin="P3" pinfunction="A2" pintype="input"/>
+    </net>
+    <net code="58" name="DDR_A[3]" class="Default">
+      <node ref="U1" pin="K3" pinfunction="PS_DDR_A3_502" pintype="output"/>
+      <node ref="U2" pin="N2" pinfunction="A3" pintype="input"/>
+      <node ref="U3" pin="N2" pinfunction="A3" pintype="input"/>
+    </net>
+    <net code="59" name="DDR_A[4]" class="Default">
+      <node ref="U1" pin="M4" pinfunction="PS_DDR_A4_502" pintype="output"/>
+      <node ref="U2" pin="P8" pinfunction="A4" pintype="input"/>
+      <node ref="U3" pin="P8" pinfunction="A4" pintype="input"/>
+    </net>
+    <net code="60" name="DDR_A[5]" class="Default">
+      <node ref="U1" pin="L1" pinfunction="PS_DDR_A5_502" pintype="output"/>
+      <node ref="U2" pin="P2" pinfunction="A5" pintype="input"/>
+      <node ref="U3" pin="P2" pinfunction="A5" pintype="input"/>
+    </net>
+    <net code="61" name="DDR_A[6]" class="Default">
+      <node ref="U1" pin="L4" pinfunction="PS_DDR_A6_502" pintype="output"/>
+      <node ref="U2" pin="R8" pinfunction="A6" pintype="input"/>
+      <node ref="U3" pin="R8" pinfunction="A6" pintype="input"/>
+    </net>
+    <net code="62" name="DDR_A[7]" class="Default">
+      <node ref="U1" pin="K4" pinfunction="PS_DDR_A7_502" pintype="output"/>
+      <node ref="U2" pin="R2" pinfunction="A7" pintype="input"/>
+      <node ref="U3" pin="R2" pinfunction="A7" pintype="input"/>
+    </net>
+    <net code="63" name="DDR_A[8]" class="Default">
+      <node ref="U1" pin="K1" pinfunction="PS_DDR_A8_502" pintype="output"/>
+      <node ref="U2" pin="T8" pinfunction="A8" pintype="input"/>
+      <node ref="U3" pin="T8" pinfunction="A8" pintype="input"/>
+    </net>
+    <net code="64" name="DDR_A[9]" class="Default">
+      <node ref="U1" pin="J4" pinfunction="PS_DDR_A9_502" pintype="output"/>
+      <node ref="U2" pin="R3" pinfunction="A9" pintype="input"/>
+      <node ref="U3" pin="R3" pinfunction="A9" pintype="input"/>
+    </net>
+    <net code="65" name="DDR_A[10]" class="Default">
+      <node ref="U1" pin="F5" pinfunction="PS_DDR_A10_502" pintype="output"/>
+      <node ref="U2" pin="L7" pinfunction="A10/AP" pintype="input"/>
+      <node ref="U3" pin="L7" pinfunction="A10/AP" pintype="input"/>
+    </net>
+    <net code="66" name="DDR_A[11]" class="Default">
+      <node ref="U1" pin="G4" pinfunction="PS_DDR_A11_502" pintype="output"/>
+      <node ref="U2" pin="R7" pinfunction="A11" pintype="input"/>
+      <node ref="U3" pin="R7" pinfunction="A11" pintype="input"/>
+    </net>
+    <net code="67" name="DDR_A[12]" class="Default">
+      <node ref="U1" pin="E4" pinfunction="PS_DDR_A12_502" pintype="output"/>
+      <node ref="U2" pin="N7" pinfunction="A12/~{BC}" pintype="input"/>
+      <node ref="U3" pin="N7" pinfunction="A12/~{BC}" pintype="input"/>
+    </net>
+    <net code="68" name="DDR_A[13]" class="Default">
+      <node ref="U1" pin="D4" pinfunction="PS_DDR_A13_502" pintype="output"/>
+      <node ref="U2" pin="T3" pinfunction="A13" pintype="input"/>
+      <node ref="U3" pin="T3" pinfunction="A13" pintype="input"/>
+    </net>
+    <net code="69" name="DDR_A[14]" class="Default">
+      <node ref="U1" pin="F4" pinfunction="PS_DDR_A14_502" pintype="output"/>
+      <node ref="U2" pin="T7" pinfunction="A14" pintype="input"/>
+      <node ref="U3" pin="T7" pinfunction="A14" pintype="input"/>
+    </net>
+    <net code="70" name="DDR_BA[0]" class="Default">
+      <node ref="U1" pin="L5" pinfunction="PS_DDR_BA0_502" pintype="output"/>
+      <node ref="U2" pin="M2" pinfunction="BA0" pintype="input"/>
+      <node ref="U3" pin="M2" pinfunction="BA0" pintype="input"/>
+    </net>
+    <net code="71" name="DDR_BA[1]" class="Default">
+      <node ref="U1" pin="R4" pinfunction="PS_DDR_BA1_502" pintype="output"/>
+      <node ref="U2" pin="N8" pinfunction="BA1" pintype="input"/>
+      <node ref="U3" pin="N8" pinfunction="BA1" pintype="input"/>
+    </net>
+    <net code="72" name="DDR_BA[2]" class="Default">
+      <node ref="U1" pin="J5" pinfunction="PS_DDR_BA2_502" pintype="output"/>
+      <node ref="U2" pin="M3" pinfunction="BA2" pintype="input"/>
+      <node ref="U3" pin="M3" pinfunction="BA2" pintype="input"/>
+    </net>
+    <net code="73" name="DDR_CAS_B" class="Default">
+      <node ref="U1" pin="P5" pinfunction="PS_DDR_CAS_B_502" pintype="output"/>
+      <node ref="U2" pin="K3" pinfunction="~{CAS}" pintype="input"/>
+      <node ref="U3" pin="K3" pinfunction="~{CAS}" pintype="input"/>
+    </net>
+    <net code="74" name="DDR_CKE" class="Default">
+      <node ref="U1" pin="N3" pinfunction="PS_DDR_CKE_502" pintype="output"/>
+      <node ref="U2" pin="K9" pinfunction="CKE" pintype="input"/>
+      <node ref="U3" pin="K9" pinfunction="CKE" pintype="input"/>
+    </net>
+    <net code="75" name="DDR_CK_N" class="Default">
+      <node ref="U1" pin="M2" pinfunction="PS_DDR_CKN_502" pintype="output"/>
+      <node ref="U2" pin="K7" pinfunction="~{CK}" pintype="input"/>
+      <node ref="U3" pin="K7" pinfunction="~{CK}" pintype="input"/>
+    </net>
+    <net code="76" name="DDR_CK_P" class="Default">
+      <node ref="U1" pin="L2" pinfunction="PS_DDR_CKP_502" pintype="output"/>
+      <node ref="U2" pin="J7" pinfunction="CK" pintype="input"/>
+      <node ref="U3" pin="J7" pinfunction="CK" pintype="input"/>
+    </net>
+    <net code="77" name="DDR_CS_B" class="Default">
+      <node ref="U1" pin="N1" pinfunction="PS_DDR_CS_B_502" pintype="output"/>
+      <node ref="U2" pin="L2" pinfunction="~{CS}" pintype="input"/>
+      <node ref="U3" pin="L2" pinfunction="~{CS}" pintype="input"/>
+    </net>
+    <net code="78" name="DDR_DM[0]" class="Default">
+      <node ref="U1" pin="A1" pinfunction="PS_DDR_DM0_502" pintype="output"/>
+      <node ref="U2" pin="E7" pinfunction="LDM" pintype="input"/>
+    </net>
+    <net code="79" name="DDR_DM[1]" class="Default">
+      <node ref="U1" pin="F1" pinfunction="PS_DDR_DM1_502" pintype="output"/>
+      <node ref="U2" pin="D3" pinfunction="UDM" pintype="input"/>
+    </net>
+    <net code="80" name="DDR_DM[2]" class="Default">
+      <node ref="U1" pin="T1" pinfunction="PS_DDR_DM2_502" pintype="output"/>
+      <node ref="U3" pin="E7" pinfunction="LDM" pintype="input"/>
+    </net>
+    <net code="81" name="DDR_DM[3]" class="Default">
+      <node ref="U1" pin="Y1" pinfunction="PS_DDR_DM3_502" pintype="output"/>
+      <node ref="U3" pin="D3" pinfunction="UDM" pintype="input"/>
+    </net>
+    <net code="82" name="DDR_DQS_N[0]" class="Default">
+      <node ref="U1" pin="B2" pinfunction="PS_DDR_DQS_N0_502" pintype="bidirectional"/>
+      <node ref="U2" pin="G3" pinfunction="~{LDQS}" pintype="bidirectional"/>
+    </net>
+    <net code="83" name="DDR_DQS_N[1]" class="Default">
+      <node ref="U1" pin="F2" pinfunction="PS_DDR_DQS_N1_502" pintype="bidirectional"/>
+      <node ref="U2" pin="B7" pinfunction="~{UDQS}" pintype="bidirectional"/>
+    </net>
+    <net code="84" name="DDR_DQS_N[2]" class="Default">
+      <node ref="U1" pin="T2" pinfunction="PS_DDR_DQS_N2_502" pintype="bidirectional"/>
+      <node ref="U3" pin="G3" pinfunction="~{LDQS}" pintype="bidirectional"/>
+    </net>
+    <net code="85" name="DDR_DQS_N[3]" class="Default">
+      <node ref="U1" pin="W4" pinfunction="PS_DDR_DQS_N3_502" pintype="bidirectional"/>
+      <node ref="U3" pin="B7" pinfunction="~{UDQS}" pintype="bidirectional"/>
+    </net>
+    <net code="86" name="DDR_DQS_P[0]" class="Default">
+      <node ref="U1" pin="C2" pinfunction="PS_DDR_DQS_P0_502" pintype="bidirectional"/>
+      <node ref="U2" pin="F3" pinfunction="LDQS" pintype="bidirectional"/>
+    </net>
+    <net code="87" name="DDR_DQS_P[1]" class="Default">
+      <node ref="U1" pin="G2" pinfunction="PS_DDR_DQS_P1_502" pintype="bidirectional"/>
+      <node ref="U2" pin="C7" pinfunction="UDQS" pintype="bidirectional"/>
+    </net>
+    <net code="88" name="DDR_DQS_P[2]" class="Default">
+      <node ref="U1" pin="R2" pinfunction="PS_DDR_DQS_P2_502" pintype="bidirectional"/>
+      <node ref="U3" pin="F3" pinfunction="LDQS" pintype="bidirectional"/>
+    </net>
+    <net code="89" name="DDR_DQS_P[3]" class="Default">
+      <node ref="U1" pin="W5" pinfunction="PS_DDR_DQS_P3_502" pintype="bidirectional"/>
+      <node ref="U3" pin="C7" pinfunction="UDQS" pintype="bidirectional"/>
+    </net>
+    <net code="90" name="DDR_DQ[0]" class="Default">
+      <node ref="U1" pin="C3" pinfunction="PS_DDR_DQ0_502" pintype="bidirectional"/>
+      <node ref="U2" pin="E3" pinfunction="DQ0" pintype="bidirectional"/>
+    </net>
+    <net code="91" name="DDR_DQ[1]" class="Default">
+      <node ref="U1" pin="B3" pinfunction="PS_DDR_DQ1_502" pintype="bidirectional"/>
+      <node ref="U2" pin="F7" pinfunction="DQ1" pintype="bidirectional"/>
+    </net>
+    <net code="92" name="DDR_DQ[2]" class="Default">
+      <node ref="U1" pin="A2" pinfunction="PS_DDR_DQ2_502" pintype="bidirectional"/>
+      <node ref="U2" pin="F2" pinfunction="DQ2" pintype="bidirectional"/>
+    </net>
+    <net code="93" name="DDR_DQ[3]" class="Default">
+      <node ref="U1" pin="A4" pinfunction="PS_DDR_DQ3_502" pintype="bidirectional"/>
+      <node ref="U2" pin="F8" pinfunction="DQ3" pintype="bidirectional"/>
+    </net>
+    <net code="94" name="DDR_DQ[4]" class="Default">
+      <node ref="U1" pin="D3" pinfunction="PS_DDR_DQ4_502" pintype="bidirectional"/>
+      <node ref="U2" pin="H3" pinfunction="DQ4" pintype="bidirectional"/>
+    </net>
+    <net code="95" name="DDR_DQ[5]" class="Default">
+      <node ref="U1" pin="D1" pinfunction="PS_DDR_DQ5_502" pintype="bidirectional"/>
+      <node ref="U2" pin="H8" pinfunction="DQ5" pintype="bidirectional"/>
+    </net>
+    <net code="96" name="DDR_DQ[6]" class="Default">
+      <node ref="U1" pin="C1" pinfunction="PS_DDR_DQ6_502" pintype="bidirectional"/>
+      <node ref="U2" pin="G2" pinfunction="DQ6" pintype="bidirectional"/>
+    </net>
+    <net code="97" name="DDR_DQ[7]" class="Default">
+      <node ref="U1" pin="E1" pinfunction="PS_DDR_DQ7_502" pintype="bidirectional"/>
+      <node ref="U2" pin="H7" pinfunction="DQ7" pintype="bidirectional"/>
+    </net>
+    <net code="98" name="DDR_DQ[8]" class="Default">
+      <node ref="U1" pin="E2" pinfunction="PS_DDR_DQ8_502" pintype="bidirectional"/>
+      <node ref="U2" pin="D7" pinfunction="DQ8" pintype="bidirectional"/>
+    </net>
+    <net code="99" name="DDR_DQ[9]" class="Default">
+      <node ref="U1" pin="E3" pinfunction="PS_DDR_DQ9_502" pintype="bidirectional"/>
+      <node ref="U2" pin="C3" pinfunction="DQ9" pintype="bidirectional"/>
+    </net>
+    <net code="100" name="DDR_DQ[10]" class="Default">
+      <node ref="U1" pin="G3" pinfunction="PS_DDR_DQ10_502" pintype="bidirectional"/>
+      <node ref="U2" pin="C8" pinfunction="DQ10" pintype="bidirectional"/>
+    </net>
+    <net code="101" name="DDR_DQ[11]" class="Default">
+      <node ref="U1" pin="H3" pinfunction="PS_DDR_DQ11_502" pintype="bidirectional"/>
+      <node ref="U2" pin="C2" pinfunction="DQ11" pintype="bidirectional"/>
+    </net>
+    <net code="102" name="DDR_DQ[12]" class="Default">
+      <node ref="U1" pin="J3" pinfunction="PS_DDR_DQ12_502" pintype="bidirectional"/>
+      <node ref="U2" pin="A7" pinfunction="DQ12" pintype="bidirectional"/>
+    </net>
+    <net code="103" name="DDR_DQ[13]" class="Default">
+      <node ref="U1" pin="H2" pinfunction="PS_DDR_DQ13_502" pintype="bidirectional"/>
+      <node ref="U2" pin="A2" pinfunction="DQ13" pintype="bidirectional"/>
+    </net>
+    <net code="104" name="DDR_DQ[14]" class="Default">
+      <node ref="U1" pin="H1" pinfunction="PS_DDR_DQ14_502" pintype="bidirectional"/>
+      <node ref="U2" pin="B8" pinfunction="DQ14" pintype="bidirectional"/>
+    </net>
+    <net code="105" name="DDR_DQ[15]" class="Default">
+      <node ref="U1" pin="J1" pinfunction="PS_DDR_DQ15_502" pintype="bidirectional"/>
+      <node ref="U2" pin="A3" pinfunction="DQ15" pintype="bidirectional"/>
+    </net>
+    <net code="106" name="DDR_DQ[16]" class="Default">
+      <node ref="U1" pin="P1" pinfunction="PS_DDR_DQ16_502" pintype="bidirectional"/>
+      <node ref="U3" pin="E3" pinfunction="DQ0" pintype="bidirectional"/>
+    </net>
+    <net code="107" name="DDR_DQ[17]" class="Default">
+      <node ref="U1" pin="P3" pinfunction="PS_DDR_DQ17_502" pintype="bidirectional"/>
+      <node ref="U3" pin="F7" pinfunction="DQ1" pintype="bidirectional"/>
+    </net>
+    <net code="108" name="DDR_DQ[18]" class="Default">
+      <node ref="U1" pin="R3" pinfunction="PS_DDR_DQ18_502" pintype="bidirectional"/>
+      <node ref="U3" pin="F2" pinfunction="DQ2" pintype="bidirectional"/>
+    </net>
+    <net code="109" name="DDR_DQ[19]" class="Default">
+      <node ref="U1" pin="R1" pinfunction="PS_DDR_DQ19_502" pintype="bidirectional"/>
+      <node ref="U3" pin="F8" pinfunction="DQ3" pintype="bidirectional"/>
+    </net>
+    <net code="110" name="DDR_DQ[20]" class="Default">
+      <node ref="U1" pin="T4" pinfunction="PS_DDR_DQ20_502" pintype="bidirectional"/>
+      <node ref="U3" pin="H3" pinfunction="DQ4" pintype="bidirectional"/>
+    </net>
+    <net code="111" name="DDR_DQ[21]" class="Default">
+      <node ref="U1" pin="U4" pinfunction="PS_DDR_DQ21_502" pintype="bidirectional"/>
+      <node ref="U3" pin="H8" pinfunction="DQ5" pintype="bidirectional"/>
+    </net>
+    <net code="112" name="DDR_DQ[22]" class="Default">
+      <node ref="U1" pin="U2" pinfunction="PS_DDR_DQ22_502" pintype="bidirectional"/>
+      <node ref="U3" pin="G2" pinfunction="DQ6" pintype="bidirectional"/>
+    </net>
+    <net code="113" name="DDR_DQ[23]" class="Default">
+      <node ref="U1" pin="U3" pinfunction="PS_DDR_DQ23_502" pintype="bidirectional"/>
+      <node ref="U3" pin="H7" pinfunction="DQ7" pintype="bidirectional"/>
+    </net>
+    <net code="114" name="DDR_DQ[24]" class="Default">
+      <node ref="U1" pin="V1" pinfunction="PS_DDR_DQ24_502" pintype="bidirectional"/>
+      <node ref="U3" pin="D7" pinfunction="DQ8" pintype="bidirectional"/>
+    </net>
+    <net code="115" name="DDR_DQ[25]" class="Default">
+      <node ref="U1" pin="Y3" pinfunction="PS_DDR_DQ25_502" pintype="bidirectional"/>
+      <node ref="U3" pin="C3" pinfunction="DQ9" pintype="bidirectional"/>
+    </net>
+    <net code="116" name="DDR_DQ[26]" class="Default">
+      <node ref="U1" pin="W1" pinfunction="PS_DDR_DQ26_502" pintype="bidirectional"/>
+      <node ref="U3" pin="C8" pinfunction="DQ10" pintype="bidirectional"/>
+    </net>
+    <net code="117" name="DDR_DQ[27]" class="Default">
+      <node ref="U1" pin="Y4" pinfunction="PS_DDR_DQ27_502" pintype="bidirectional"/>
+      <node ref="U3" pin="C2" pinfunction="DQ11" pintype="bidirectional"/>
+    </net>
+    <net code="118" name="DDR_DQ[28]" class="Default">
+      <node ref="U1" pin="Y2" pinfunction="PS_DDR_DQ28_502" pintype="bidirectional"/>
+      <node ref="U3" pin="A7" pinfunction="DQ12" pintype="bidirectional"/>
+    </net>
+    <net code="119" name="DDR_DQ[29]" class="Default">
+      <node ref="U1" pin="W3" pinfunction="PS_DDR_DQ29_502" pintype="bidirectional"/>
+      <node ref="U3" pin="A2" pinfunction="DQ13" pintype="bidirectional"/>
+    </net>
+    <net code="120" name="DDR_DQ[30]" class="Default">
+      <node ref="U1" pin="V2" pinfunction="PS_DDR_DQ30_502" pintype="bidirectional"/>
+      <node ref="U3" pin="B8" pinfunction="DQ14" pintype="bidirectional"/>
+    </net>
+    <net code="121" name="DDR_DQ[31]" class="Default">
+      <node ref="U1" pin="V3" pinfunction="PS_DDR_DQ31_502" pintype="bidirectional"/>
+      <node ref="U3" pin="A3" pinfunction="DQ15" pintype="bidirectional"/>
+    </net>
+    <net code="122" name="DDR_ODT" class="Default">
+      <node ref="U1" pin="N5" pinfunction="PS_DDR_ODT_502" pintype="output"/>
+      <node ref="U2" pin="K1" pinfunction="ODT" pintype="input"/>
+      <node ref="U3" pin="K1" pinfunction="ODT" pintype="input"/>
+    </net>
+    <net code="123" name="DDR_RAS_B" class="Default">
+      <node ref="U1" pin="P4" pinfunction="PS_DDR_RAS_B_502" pintype="output"/>
+      <node ref="U2" pin="J3" pinfunction="~{RAS}" pintype="input"/>
+      <node ref="U3" pin="J3" pinfunction="~{RAS}" pintype="input"/>
+    </net>
+    <net code="124" name="DDR_RESET_B" class="Default">
+      <node ref="U1" pin="B4" pinfunction="PS_DDR_DRST_B_502" pintype="output"/>
+      <node ref="U2" pin="T2" pinfunction="~{RESET}" pintype="input"/>
+      <node ref="U3" pin="T2" pinfunction="~{RESET}" pintype="input"/>
+    </net>
+    <net code="125" name="DDR_VREF" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="H6" pinfunction="PS_DDR_VREF0_502" pintype="input"/>
+      <node ref="U1" pin="P6" pinfunction="PS_DDR_VREF1_502" pintype="input"/>
+      <node ref="U2" pin="H1" pinfunction="V_{REFDQ}" pintype="passive"/>
+      <node ref="U2" pin="M8" pinfunction="V_{REFCA}" pintype="passive"/>
+      <node ref="U3" pin="H1" pinfunction="V_{REFDQ}" pintype="passive"/>
+      <node ref="U3" pin="M8" pinfunction="V_{REFCA}" pintype="passive"/>
+    </net>
+    <net code="126" name="DDR_VRN" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="G5" pinfunction="PS_DDR_VRN_502" pintype="input"/>
+    </net>
+    <net code="127" name="DDR_VRP" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="H5" pinfunction="PS_DDR_VRP_502" pintype="input"/>
+    </net>
+    <net code="128" name="DDR_WE_B" class="Default">
+      <node ref="U1" pin="M5" pinfunction="PS_DDR_WE_B_502" pintype="output"/>
+      <node ref="U2" pin="L3" pinfunction="~{WE}" pintype="input"/>
+      <node ref="U3" pin="L3" pinfunction="~{WE}" pintype="input"/>
+    </net>
+    <net code="129" name="FPGA_DONE" class="Default">
+      <node ref="U1" pin="R11" pinfunction="DONE_0" pintype="bidirectional"/>
+    </net>
+    <net code="130" name="FPGA_INIT_B" class="Default">
+      <node ref="U1" pin="R10" pinfunction="INIT_B_0" pintype="open_collector"/>
+    </net>
+    <net code="131" name="FPGA_PROGRAM_B" class="Default">
+      <node ref="U1" pin="L6" pinfunction="PROGRAM_B_0" pintype="input"/>
+    </net>
+    <net code="132" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C100" pin="2" pintype="passive"/>
+      <node ref="C101" pin="2" pintype="passive"/>
+      <node ref="C102" pin="2" pintype="passive"/>
+      <node ref="C103" pin="2" pintype="passive"/>
+      <node ref="C104" pin="2" pintype="passive"/>
+      <node ref="C105" pin="2" pintype="passive"/>
+      <node ref="C106" pin="2" pintype="passive"/>
+      <node ref="C107" pin="2" pintype="passive"/>
+      <node ref="C108" pin="2" pintype="passive"/>
+      <node ref="C109" pin="2" pintype="passive"/>
+      <node ref="C110" pin="2" pintype="passive"/>
+      <node ref="C111" pin="2" pintype="passive"/>
+      <node ref="C112" pin="2" pintype="passive"/>
+      <node ref="C113" pin="2" pintype="passive"/>
+      <node ref="C114" pin="2" pintype="passive"/>
+      <node ref="C115" pin="2" pintype="passive"/>
+      <node ref="C116" pin="2" pintype="passive"/>
+      <node ref="C117" pin="2" pintype="passive"/>
+      <node ref="C118" pin="2" pintype="passive"/>
+      <node ref="C119" pin="2" pintype="passive"/>
+      <node ref="C120" pin="2" pintype="passive"/>
+      <node ref="C121" pin="2" pintype="passive"/>
+      <node ref="C122" pin="2" pintype="passive"/>
+      <node ref="C123" pin="2" pintype="passive"/>
+      <node ref="C124" pin="2" pintype="passive"/>
+      <node ref="C125" pin="2" pintype="passive"/>
+      <node ref="C126" pin="2" pintype="passive"/>
+      <node ref="C127" pin="2" pintype="passive"/>
+      <node ref="C128" pin="2" pintype="passive"/>
+      <node ref="C129" pin="2" pintype="passive"/>
+      <node ref="C130" pin="2" pintype="passive"/>
+      <node ref="C131" pin="2" pintype="passive"/>
+      <node ref="C132" pin="2" pintype="passive"/>
+      <node ref="C133" pin="2" pintype="passive"/>
+      <node ref="C134" pin="2" pintype="passive"/>
+      <node ref="C135" pin="2" pintype="passive"/>
+      <node ref="C136" pin="2" pintype="passive"/>
+      <node ref="C137" pin="2" pintype="passive"/>
+      <node ref="C138" pin="2" pintype="passive"/>
+      <node ref="C139" pin="2" pintype="passive"/>
+      <node ref="C140" pin="2" pintype="passive"/>
+      <node ref="C141" pin="2" pintype="passive"/>
+      <node ref="C142" pin="2" pintype="passive"/>
+      <node ref="C143" pin="2" pintype="passive"/>
+      <node ref="C144" pin="2" pintype="passive"/>
+      <node ref="C145" pin="2" pintype="passive"/>
+      <node ref="C146" pin="2" pintype="passive"/>
+      <node ref="C147" pin="2" pintype="passive"/>
+      <node ref="C148" pin="2" pintype="passive"/>
+      <node ref="C149" pin="2" pintype="passive"/>
+      <node ref="C150" pin="2" pintype="passive"/>
+      <node ref="C151" pin="2" pintype="passive"/>
+      <node ref="C152" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C200" pin="2" pintype="passive"/>
+      <node ref="C201" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="JP1" pin="3" pinfunction="B" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="A18" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="A8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="B1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="B11" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="C14" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="C4" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="C9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="D17" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="E10" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="E20" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="F11" pinfunction="VCCBATT_0" pintype="power_in"/>
+      <node ref="U1" pin="F3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="F7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="G10" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="G12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="G16" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="H11" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="H13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="H19" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="H7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="H9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="J10" pinfunction="GNDADC_0" pintype="power_in"/>
+      <node ref="U1" pin="J12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="J2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="J8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="K11" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="K13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="K15" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="K5" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="K7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="L12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="L18" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="L8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="M1" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="M11" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="M13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="M7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="N10" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="N12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="N14" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="N4" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="N8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="P11" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="P13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="P17" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="P7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="P9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="R12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="R20" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="R8" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="T13" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="T3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="T7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="U13" pinfunction="IO_L3P_T0_DQS_PUDC_B_34" pintype="bidirectional"/>
+      <node ref="U1" pin="U16" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="U6" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="V19" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="V9" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="W12" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="W2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="Y15" pinfunction="GND" pintype="power_in"/>
+      <node ref="U1" pin="Y5" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="A9" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="B1" pinfunction="V_{SSQ}" pintype="power_in"/>
+      <node ref="U2" pin="B3" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="B9" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U2" pin="D1" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U2" pin="D8" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U2" pin="E1" pinfunction="V_{SS}" pintype="power_in"/>
+      <node ref="U2" pin="E2" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U2" pin="E8" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U2" pin="F9" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U2" pin="G1" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U2" pin="G8" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="G9" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U2" pin="J2" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="J8" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="M1" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="M9" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="P1" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="P9" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="T1" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U2" pin="T9" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="A9" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="B1" pinfunction="V_{SSQ}" pintype="power_in"/>
+      <node ref="U3" pin="B3" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="B9" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U3" pin="D1" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U3" pin="D8" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U3" pin="E1" pinfunction="V_{SS}" pintype="power_in"/>
+      <node ref="U3" pin="E2" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U3" pin="E8" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U3" pin="F9" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U3" pin="G1" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U3" pin="G8" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="G9" pinfunction="V_{SSQ}" pintype="passive"/>
+      <node ref="U3" pin="J2" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="J8" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="M1" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="M9" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="P1" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="P9" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="T1" pinfunction="V_{SS}" pintype="passive"/>
+      <node ref="U3" pin="T9" pinfunction="V_{SS}" pintype="passive"/>
+    </net>
+    <net code="133" name="JTAG_TCK" class="Default">
+      <node ref="J1" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U1" pin="F9" pinfunction="TCK_0" pintype="input"/>
+    </net>
+    <net code="134" name="JTAG_TDI" class="Default">
+      <node ref="J1" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="U1" pin="G6" pinfunction="TDI_0" pintype="input"/>
+    </net>
+    <net code="135" name="JTAG_TDO" class="Default">
+      <node ref="J1" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="U1" pin="F6" pinfunction="TDO_0" pintype="output"/>
+    </net>
+    <net code="136" name="JTAG_TMS" class="Default">
+      <node ref="J1" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U1" pin="J6" pinfunction="TMS_0" pintype="input"/>
+    </net>
+    <net code="137" name="LED_STATUS" class="Default">
+      <node ref="U1" pin="V15" pinfunction="IO_L10P_T1_34" pintype="bidirectional"/>
+    </net>
+    <net code="138" name="PPS_IN" class="Default">
+      <node ref="U1" pin="R14" pinfunction="IO_L6N_T0_VREF_34" pintype="bidirectional"/>
+    </net>
+    <net code="139" name="PPS_OUT" class="Default">
+      <node ref="U1" pin="W14" pinfunction="IO_L8P_T1_34" pintype="bidirectional"/>
+    </net>
+    <net code="140" name="PS_CLK" class="Default">
+      <node ref="U1" pin="E7" pinfunction="PS_CLK_500" pintype="input"/>
+    </net>
+    <net code="141" name="PS_POR_B" class="Default">
+      <node ref="U1" pin="C7" pinfunction="PS_POR_B_500" pintype="input"/>
+    </net>
+    <net code="142" name="PS_SRST_B" class="Default">
+      <node ref="U1" pin="B10" pinfunction="PS_SRST_B_501" pintype="input"/>
+    </net>
+    <net code="143" name="QSPI_CS_B" class="Default">
+      <node ref="U1" pin="A7" pinfunction="PS_MIO1_500" pintype="bidirectional"/>
+    </net>
+    <net code="144" name="QSPI_DQ[0]" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="B8" pinfunction="PS_MIO2_500" pintype="bidirectional"/>
+    </net>
+    <net code="145" name="QSPI_DQ[1]" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="D6" pinfunction="PS_MIO3_500" pintype="bidirectional"/>
+    </net>
+    <net code="146" name="QSPI_DQ[2]" class="Default">
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="B7" pinfunction="PS_MIO4_500" pintype="bidirectional"/>
+    </net>
+    <net code="147" name="QSPI_DQ[3]" class="Default">
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="A6" pinfunction="PS_MIO5_500" pintype="bidirectional"/>
+    </net>
+    <net code="148" name="QSPI_SCK" class="Default">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="A5" pinfunction="PS_MIO6_500" pintype="bidirectional"/>
+    </net>
+    <net code="149" name="REF_SELECT" class="Default">
+      <node ref="U1" pin="Y14" pinfunction="IO_L8N_T1_34" pintype="bidirectional"/>
+    </net>
+    <net code="150" name="RF_DATA_CLK" class="Default">
+      <node ref="U1" pin="K17" pinfunction="IO_L12P_T1_MRCC_35" pintype="bidirectional"/>
+    </net>
+    <net code="151" name="RF_ENABLE" class="Default">
+      <node ref="U1" pin="W13" pinfunction="IO_L4N_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="152" name="RF_EN_AGC" class="Default">
+      <node ref="U1" pin="T15" pinfunction="IO_L5N_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="153" name="RF_FB_CLK" class="Default">
+      <node ref="U1" pin="H16" pinfunction="IO_L13P_T2_MRCC_35" pintype="bidirectional"/>
+    </net>
+    <net code="154" name="RF_RESET_B" class="Default">
+      <node ref="U1" pin="V12" pinfunction="IO_L4P_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="155" name="RF_RX_DATA[0]" class="Default">
+      <node ref="U1" pin="C20" pinfunction="IO_L1P_T0_AD0P_35" pintype="bidirectional"/>
+    </net>
+    <net code="156" name="RF_RX_DATA[1]" class="Default">
+      <node ref="U1" pin="B20" pinfunction="IO_L1N_T0_AD0N_35" pintype="bidirectional"/>
+    </net>
+    <net code="157" name="RF_RX_DATA[2]" class="Default">
+      <node ref="U1" pin="B19" pinfunction="IO_L2P_T0_AD8P_35" pintype="bidirectional"/>
+    </net>
+    <net code="158" name="RF_RX_DATA[3]" class="Default">
+      <node ref="U1" pin="A20" pinfunction="IO_L2N_T0_AD8N_35" pintype="bidirectional"/>
+    </net>
+    <net code="159" name="RF_RX_DATA[4]" class="Default">
+      <node ref="U1" pin="E17" pinfunction="IO_L3P_T0_DQS_AD1P_35" pintype="bidirectional"/>
+    </net>
+    <net code="160" name="RF_RX_DATA[5]" class="Default">
+      <node ref="U1" pin="D18" pinfunction="IO_L3N_T0_DQS_AD1N_35" pintype="bidirectional"/>
+    </net>
+    <net code="161" name="RF_RX_DATA[6]" class="Default">
+      <node ref="U1" pin="D19" pinfunction="IO_L4P_T0_35" pintype="bidirectional"/>
+    </net>
+    <net code="162" name="RF_RX_DATA[7]" class="Default">
+      <node ref="U1" pin="D20" pinfunction="IO_L4N_T0_35" pintype="bidirectional"/>
+    </net>
+    <net code="163" name="RF_RX_DATA[8]" class="Default">
+      <node ref="U1" pin="E18" pinfunction="IO_L5P_T0_AD9P_35" pintype="bidirectional"/>
+    </net>
+    <net code="164" name="RF_RX_DATA[9]" class="Default">
+      <node ref="U1" pin="E19" pinfunction="IO_L5N_T0_AD9N_35" pintype="bidirectional"/>
+    </net>
+    <net code="165" name="RF_RX_DATA[10]" class="Default">
+      <node ref="U1" pin="F16" pinfunction="IO_L6P_T0_35" pintype="bidirectional"/>
+    </net>
+    <net code="166" name="RF_RX_DATA[11]" class="Default">
+      <node ref="U1" pin="F17" pinfunction="IO_L6N_T0_VREF_35" pintype="bidirectional"/>
+    </net>
+    <net code="167" name="RF_RX_FRAME" class="Default">
+      <node ref="U1" pin="L16" pinfunction="IO_L11P_T1_SRCC_35" pintype="bidirectional"/>
+    </net>
+    <net code="168" name="RF_SPI_CS_B" class="Default">
+      <node ref="U1" pin="U12" pinfunction="IO_L2N_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="169" name="RF_SPI_MISO" class="Default">
+      <node ref="U1" pin="T12" pinfunction="IO_L2P_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="170" name="RF_SPI_MOSI" class="Default">
+      <node ref="U1" pin="T10" pinfunction="IO_L1N_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="171" name="RF_SPI_SCK" class="Default">
+      <node ref="U1" pin="T11" pinfunction="IO_L1P_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="172" name="RF_STATUS0" class="Default">
+      <node ref="U1" pin="T16" pinfunction="IO_L9P_T1_DQS_34" pintype="bidirectional"/>
+    </net>
+    <net code="173" name="RF_STATUS1" class="Default">
+      <node ref="U1" pin="U17" pinfunction="IO_L9N_T1_DQS_34" pintype="bidirectional"/>
+    </net>
+    <net code="174" name="RF_SYNC_IN" class="Default">
+      <node ref="U1" pin="P14" pinfunction="IO_L6P_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="175" name="RF_TXNRX" class="Default">
+      <node ref="U1" pin="T14" pinfunction="IO_L5P_T0_34" pintype="bidirectional"/>
+    </net>
+    <net code="176" name="RF_TX_DATA[0]" class="Default">
+      <node ref="U1" pin="M19" pinfunction="IO_L7P_T1_AD2P_35" pintype="bidirectional"/>
+    </net>
+    <net code="177" name="RF_TX_DATA[1]" class="Default">
+      <node ref="U1" pin="M20" pinfunction="IO_L7N_T1_AD2N_35" pintype="bidirectional"/>
+    </net>
+    <net code="178" name="RF_TX_DATA[2]" class="Default">
+      <node ref="U1" pin="M17" pinfunction="IO_L8P_T1_AD10P_35" pintype="bidirectional"/>
+    </net>
+    <net code="179" name="RF_TX_DATA[3]" class="Default">
+      <node ref="U1" pin="M18" pinfunction="IO_L8N_T1_AD10N_35" pintype="bidirectional"/>
+    </net>
+    <net code="180" name="RF_TX_DATA[4]" class="Default">
+      <node ref="U1" pin="L19" pinfunction="IO_L9P_T1_DQS_AD3P_35" pintype="bidirectional"/>
+    </net>
+    <net code="181" name="RF_TX_DATA[5]" class="Default">
+      <node ref="U1" pin="L20" pinfunction="IO_L9N_T1_DQS_AD3N_35" pintype="bidirectional"/>
+    </net>
+    <net code="182" name="RF_TX_DATA[6]" class="Default">
+      <node ref="U1" pin="K19" pinfunction="IO_L10P_T1_AD11P_35" pintype="bidirectional"/>
+    </net>
+    <net code="183" name="RF_TX_DATA[7]" class="Default">
+      <node ref="U1" pin="J19" pinfunction="IO_L10N_T1_AD11N_35" pintype="bidirectional"/>
+    </net>
+    <net code="184" name="RF_TX_DATA[8]" class="Default">
+      <node ref="U1" pin="F19" pinfunction="IO_L15P_T2_DQS_AD12P_35" pintype="bidirectional"/>
+    </net>
+    <net code="185" name="RF_TX_DATA[9]" class="Default">
+      <node ref="U1" pin="F20" pinfunction="IO_L15N_T2_DQS_AD12N_35" pintype="bidirectional"/>
+    </net>
+    <net code="186" name="RF_TX_DATA[10]" class="Default">
+      <node ref="U1" pin="G17" pinfunction="IO_L16P_T2_35" pintype="bidirectional"/>
+    </net>
+    <net code="187" name="RF_TX_DATA[11]" class="Default">
+      <node ref="U1" pin="G18" pinfunction="IO_L16N_T2_35" pintype="bidirectional"/>
+    </net>
+    <net code="188" name="RF_TX_FRAME" class="Default">
+      <node ref="U1" pin="J18" pinfunction="IO_L14P_T2_AD4P_SRCC_35" pintype="bidirectional"/>
+    </net>
+    <net code="189" name="SD0_CLK" class="Default">
+      <node ref="U1" pin="D14" pinfunction="PS_MIO40_501" pintype="bidirectional"/>
+    </net>
+    <net code="190" name="SD0_CMD" class="Default">
+      <node ref="U1" pin="C17" pinfunction="PS_MIO41_501" pintype="bidirectional"/>
+    </net>
+    <net code="191" name="SD0_D[0]" class="Default">
+      <node ref="U1" pin="E12" pinfunction="PS_MIO42_501" pintype="bidirectional"/>
+    </net>
+    <net code="192" name="SD0_D[1]" class="Default">
+      <node ref="U1" pin="A9" pinfunction="PS_MIO43_501" pintype="bidirectional"/>
+    </net>
+    <net code="193" name="SD0_D[2]" class="Default">
+      <node ref="U1" pin="F13" pinfunction="PS_MIO44_501" pintype="bidirectional"/>
+    </net>
+    <net code="194" name="SD0_D[3]" class="Default">
+      <node ref="U1" pin="B15" pinfunction="PS_MIO45_501" pintype="bidirectional"/>
+    </net>
+    <net code="195" name="TRIGGER_IN" class="Default">
+      <node ref="U1" pin="Y16" pinfunction="IO_L7P_T1_34" pintype="bidirectional"/>
+    </net>
+    <net code="196" name="TRIGGER_OUT" class="Default">
+      <node ref="U1" pin="Y17" pinfunction="IO_L7N_T1_34" pintype="bidirectional"/>
+    </net>
+    <net code="197" name="U2_ZQ" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U2" pin="L8" pinfunction="ZQ" pintype="passive"/>
+    </net>
+    <net code="198" name="U3_ZQ" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U3" pin="L8" pinfunction="ZQ" pintype="passive"/>
+    </net>
+    <net code="199" name="UART_RX" class="Default">
+      <node ref="J2" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U1" pin="C12" pinfunction="PS_MIO49_501" pintype="bidirectional"/>
+    </net>
+    <net code="200" name="UART_TX" class="Default">
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="U1" pin="B12" pinfunction="PS_MIO48_501" pintype="bidirectional"/>
+    </net>
+    <net code="201" name="USB_PHY_RESET_B" class="Default">
+      <node ref="U1" pin="C10" pinfunction="PS_MIO52_501" pintype="bidirectional"/>
+    </net>
+    <net code="202" name="USB_ULPI_CLK" class="Default">
+      <node ref="U1" pin="A11" pinfunction="PS_MIO36_501" pintype="bidirectional"/>
+    </net>
+    <net code="203" name="USB_ULPI_DIR" class="Default">
+      <node ref="U1" pin="C13" pinfunction="PS_MIO29_501" pintype="bidirectional"/>
+    </net>
+    <net code="204" name="USB_ULPI_D[0]" class="Default">
+      <node ref="U1" pin="A14" pinfunction="PS_MIO32_501" pintype="bidirectional"/>
+    </net>
+    <net code="205" name="USB_ULPI_D[1]" class="Default">
+      <node ref="U1" pin="D15" pinfunction="PS_MIO33_501" pintype="bidirectional"/>
+    </net>
+    <net code="206" name="USB_ULPI_D[2]" class="Default">
+      <node ref="U1" pin="A12" pinfunction="PS_MIO34_501" pintype="bidirectional"/>
+    </net>
+    <net code="207" name="USB_ULPI_D[3]" class="Default">
+      <node ref="U1" pin="F12" pinfunction="PS_MIO35_501" pintype="bidirectional"/>
+    </net>
+    <net code="208" name="USB_ULPI_D[4]" class="Default">
+      <node ref="U1" pin="C16" pinfunction="PS_MIO28_501" pintype="bidirectional"/>
+    </net>
+    <net code="209" name="USB_ULPI_D[5]" class="Default">
+      <node ref="U1" pin="A10" pinfunction="PS_MIO37_501" pintype="bidirectional"/>
+    </net>
+    <net code="210" name="USB_ULPI_D[6]" class="Default">
+      <node ref="U1" pin="E13" pinfunction="PS_MIO38_501" pintype="bidirectional"/>
+    </net>
+    <net code="211" name="USB_ULPI_D[7]" class="Default">
+      <node ref="U1" pin="C18" pinfunction="PS_MIO39_501" pintype="bidirectional"/>
+    </net>
+    <net code="212" name="USB_ULPI_NXT" class="Default">
+      <node ref="U1" pin="E16" pinfunction="PS_MIO31_501" pintype="bidirectional"/>
+    </net>
+    <net code="213" name="USB_ULPI_STP" class="Default">
+      <node ref="U1" pin="C15" pinfunction="PS_MIO30_501" pintype="bidirectional"/>
+    </net>
+    <net code="214" name="unconnected-(U1A-PS_MIO0_500-PadE6)" class="Default">
+      <node ref="U1" pin="E6" pinfunction="PS_MIO0_500" pintype="bidirectional"/>
+    </net>
+    <net code="215" name="unconnected-(U1A-PS_MIO9_500-PadB5)" class="Default">
+      <node ref="U1" pin="B5" pinfunction="PS_MIO9_500" pintype="bidirectional"/>
+    </net>
+    <net code="216" name="unconnected-(U1A-PS_MIO10_500-PadE9)" class="Default">
+      <node ref="U1" pin="E9" pinfunction="PS_MIO10_500" pintype="bidirectional"/>
+    </net>
+    <net code="217" name="unconnected-(U1A-PS_MIO11_500-PadC6)" class="Default">
+      <node ref="U1" pin="C6" pinfunction="PS_MIO11_500" pintype="bidirectional"/>
+    </net>
+    <net code="218" name="unconnected-(U1A-PS_MIO12_500-PadD9)" class="Default">
+      <node ref="U1" pin="D9" pinfunction="PS_MIO12_500" pintype="bidirectional"/>
+    </net>
+    <net code="219" name="unconnected-(U1A-PS_MIO13_500-PadE8)" class="Default">
+      <node ref="U1" pin="E8" pinfunction="PS_MIO13_500" pintype="bidirectional"/>
+    </net>
+    <net code="220" name="unconnected-(U1A-PS_MIO14_500-PadC5)" class="Default">
+      <node ref="U1" pin="C5" pinfunction="PS_MIO14_500" pintype="bidirectional"/>
+    </net>
+    <net code="221" name="unconnected-(U1A-PS_MIO15_500-PadC8)" class="Default">
+      <node ref="U1" pin="C8" pinfunction="PS_MIO15_500" pintype="bidirectional"/>
+    </net>
+    <net code="222" name="unconnected-(U1B-PS_MIO16_501-PadA19)" class="Default">
+      <node ref="U1" pin="A19" pinfunction="PS_MIO16_501" pintype="bidirectional"/>
+    </net>
+    <net code="223" name="unconnected-(U1B-PS_MIO17_501-PadE14)" class="Default">
+      <node ref="U1" pin="E14" pinfunction="PS_MIO17_501" pintype="bidirectional"/>
+    </net>
+    <net code="224" name="unconnected-(U1B-PS_MIO18_501-PadB18)" class="Default">
+      <node ref="U1" pin="B18" pinfunction="PS_MIO18_501" pintype="bidirectional"/>
+    </net>
+    <net code="225" name="unconnected-(U1B-PS_MIO19_501-PadD10)" class="Default">
+      <node ref="U1" pin="D10" pinfunction="PS_MIO19_501" pintype="bidirectional"/>
+    </net>
+    <net code="226" name="unconnected-(U1B-PS_MIO20_501-PadA17)" class="Default">
+      <node ref="U1" pin="A17" pinfunction="PS_MIO20_501" pintype="bidirectional"/>
+    </net>
+    <net code="227" name="unconnected-(U1B-PS_MIO21_501-PadF14)" class="Default">
+      <node ref="U1" pin="F14" pinfunction="PS_MIO21_501" pintype="bidirectional"/>
+    </net>
+    <net code="228" name="unconnected-(U1B-PS_MIO22_501-PadB17)" class="Default">
+      <node ref="U1" pin="B17" pinfunction="PS_MIO22_501" pintype="bidirectional"/>
+    </net>
+    <net code="229" name="unconnected-(U1B-PS_MIO23_501-PadD11)" class="Default">
+      <node ref="U1" pin="D11" pinfunction="PS_MIO23_501" pintype="bidirectional"/>
+    </net>
+    <net code="230" name="unconnected-(U1B-PS_MIO24_501-PadA16)" class="Default">
+      <node ref="U1" pin="A16" pinfunction="PS_MIO24_501" pintype="bidirectional"/>
+    </net>
+    <net code="231" name="unconnected-(U1B-PS_MIO25_501-PadF15)" class="Default">
+      <node ref="U1" pin="F15" pinfunction="PS_MIO25_501" pintype="bidirectional"/>
+    </net>
+    <net code="232" name="unconnected-(U1B-PS_MIO26_501-PadA15)" class="Default">
+      <node ref="U1" pin="A15" pinfunction="PS_MIO26_501" pintype="bidirectional"/>
+    </net>
+    <net code="233" name="unconnected-(U1B-PS_MIO27_501-PadD13)" class="Default">
+      <node ref="U1" pin="D13" pinfunction="PS_MIO27_501" pintype="bidirectional"/>
+    </net>
+    <net code="234" name="unconnected-(U1B-PS_MIO46_501-PadD16)" class="Default">
+      <node ref="U1" pin="D16" pinfunction="PS_MIO46_501" pintype="bidirectional"/>
+    </net>
+    <net code="235" name="unconnected-(U1B-PS_MIO47_501-PadB14)" class="Default">
+      <node ref="U1" pin="B14" pinfunction="PS_MIO47_501" pintype="bidirectional"/>
+    </net>
+    <net code="236" name="unconnected-(U1B-PS_MIO50_501-PadB13)" class="Default">
+      <node ref="U1" pin="B13" pinfunction="PS_MIO50_501" pintype="bidirectional"/>
+    </net>
+    <net code="237" name="unconnected-(U1B-PS_MIO51_501-PadB9)" class="Default">
+      <node ref="U1" pin="B9" pinfunction="PS_MIO51_501" pintype="bidirectional"/>
+    </net>
+    <net code="238" name="unconnected-(U1B-PS_MIO53_501-PadC11)" class="Default">
+      <node ref="U1" pin="C11" pinfunction="PS_MIO53_501" pintype="bidirectional"/>
+    </net>
+    <net code="239" name="unconnected-(U1B-PS_MIO_VREF_501-PadE11)" class="Default">
+      <node ref="U1" pin="E11" pinfunction="PS_MIO_VREF_501" pintype="passive"/>
+    </net>
+    <net code="240" name="unconnected-(U1E-IO_0_34-PadR19)" class="Default">
+      <node ref="U1" pin="R19" pinfunction="IO_0_34" pintype="bidirectional"/>
+    </net>
+    <net code="241" name="unconnected-(U1E-IO_25_34-PadT19)" class="Default">
+      <node ref="U1" pin="T19" pinfunction="IO_25_34" pintype="bidirectional"/>
+    </net>
+    <net code="242" name="unconnected-(U1E-IO_L3N_T0_DQS_34-PadV13)" class="Default">
+      <node ref="U1" pin="V13" pinfunction="IO_L3N_T0_DQS_34" pintype="bidirectional"/>
+    </net>
+    <net code="243" name="unconnected-(U1E-IO_L10N_T1_34-PadW15)" class="Default">
+      <node ref="U1" pin="W15" pinfunction="IO_L10N_T1_34" pintype="bidirectional"/>
+    </net>
+    <net code="244" name="unconnected-(U1E-IO_L11N_T1_SRCC_34-PadU15)" class="Default">
+      <node ref="U1" pin="U15" pinfunction="IO_L11N_T1_SRCC_34" pintype="bidirectional"/>
+    </net>
+    <net code="245" name="unconnected-(U1E-IO_L11P_T1_SRCC_34-PadU14)" class="Default">
+      <node ref="U1" pin="U14" pinfunction="IO_L11P_T1_SRCC_34" pintype="bidirectional"/>
+    </net>
+    <net code="246" name="unconnected-(U1E-IO_L12N_T1_MRCC_34-PadU19)" class="Default">
+      <node ref="U1" pin="U19" pinfunction="IO_L12N_T1_MRCC_34" pintype="bidirectional"/>
+    </net>
+    <net code="247" name="unconnected-(U1E-IO_L12P_T1_MRCC_34-PadU18)" class="Default">
+      <node ref="U1" pin="U18" pinfunction="IO_L12P_T1_MRCC_34" pintype="bidirectional"/>
+    </net>
+    <net code="248" name="unconnected-(U1E-IO_L13N_T2_MRCC_34-PadP19)" class="Default">
+      <node ref="U1" pin="P19" pinfunction="IO_L13N_T2_MRCC_34" pintype="bidirectional"/>
+    </net>
+    <net code="249" name="unconnected-(U1E-IO_L13P_T2_MRCC_34-PadN18)" class="Default">
+      <node ref="U1" pin="N18" pinfunction="IO_L13P_T2_MRCC_34" pintype="bidirectional"/>
+    </net>
+    <net code="250" name="unconnected-(U1E-IO_L14N_T2_SRCC_34-PadP20)" class="Default">
+      <node ref="U1" pin="P20" pinfunction="IO_L14N_T2_SRCC_34" pintype="bidirectional"/>
+    </net>
+    <net code="251" name="unconnected-(U1E-IO_L14P_T2_SRCC_34-PadN20)" class="Default">
+      <node ref="U1" pin="N20" pinfunction="IO_L14P_T2_SRCC_34" pintype="bidirectional"/>
+    </net>
+    <net code="252" name="unconnected-(U1E-IO_L15N_T2_DQS_34-PadU20)" class="Default">
+      <node ref="U1" pin="U20" pinfunction="IO_L15N_T2_DQS_34" pintype="bidirectional"/>
+    </net>
+    <net code="253" name="unconnected-(U1E-IO_L15P_T2_DQS_34-PadT20)" class="Default">
+      <node ref="U1" pin="T20" pinfunction="IO_L15P_T2_DQS_34" pintype="bidirectional"/>
+    </net>
+    <net code="254" name="unconnected-(U1E-IO_L16N_T2_34-PadW20)" class="Default">
+      <node ref="U1" pin="W20" pinfunction="IO_L16N_T2_34" pintype="bidirectional"/>
+    </net>
+    <net code="255" name="unconnected-(U1E-IO_L16P_T2_34-PadV20)" class="Default">
+      <node ref="U1" pin="V20" pinfunction="IO_L16P_T2_34" pintype="bidirectional"/>
+    </net>
+    <net code="256" name="unconnected-(U1E-IO_L17N_T2_34-PadY19)" class="Default">
+      <node ref="U1" pin="Y19" pinfunction="IO_L17N_T2_34" pintype="bidirectional"/>
+    </net>
+    <net code="257" name="unconnected-(U1E-IO_L17P_T2_34-PadY18)" class="Default">
+      <node ref="U1" pin="Y18" pinfunction="IO_L17P_T2_34" pintype="bidirectional"/>
+    </net>
+    <net code="258" name="unconnected-(U1E-IO_L18N_T2_34-PadW16)" class="Default">
+      <node ref="U1" pin="W16" pinfunction="IO_L18N_T2_34" pintype="bidirectional"/>
+    </net>
+    <net code="259" name="unconnected-(U1E-IO_L18P_T2_34-PadV16)" class="Default">
+      <node ref="U1" pin="V16" pinfunction="IO_L18P_T2_34" pintype="bidirectional"/>
+    </net>
+    <net code="260" name="unconnected-(U1E-IO_L19N_T3_VREF_34-PadR17)" class="Default">
+      <node ref="U1" pin="R17" pinfunction="IO_L19N_T3_VREF_34" pintype="bidirectional"/>
+    </net>
+    <net code="261" name="unconnected-(U1E-IO_L19P_T3_34-PadR16)" class="Default">
+      <node ref="U1" pin="R16" pinfunction="IO_L19P_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="262" name="unconnected-(U1E-IO_L20N_T3_34-PadR18)" class="Default">
+      <node ref="U1" pin="R18" pinfunction="IO_L20N_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="263" name="unconnected-(U1E-IO_L20P_T3_34-PadT17)" class="Default">
+      <node ref="U1" pin="T17" pinfunction="IO_L20P_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="264" name="unconnected-(U1E-IO_L21N_T3_DQS_34-PadV18)" class="Default">
+      <node ref="U1" pin="V18" pinfunction="IO_L21N_T3_DQS_34" pintype="bidirectional"/>
+    </net>
+    <net code="265" name="unconnected-(U1E-IO_L21P_T3_DQS_34-PadV17)" class="Default">
+      <node ref="U1" pin="V17" pinfunction="IO_L21P_T3_DQS_34" pintype="bidirectional"/>
+    </net>
+    <net code="266" name="unconnected-(U1E-IO_L22N_T3_34-PadW19)" class="Default">
+      <node ref="U1" pin="W19" pinfunction="IO_L22N_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="267" name="unconnected-(U1E-IO_L22P_T3_34-PadW18)" class="Default">
+      <node ref="U1" pin="W18" pinfunction="IO_L22P_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="268" name="unconnected-(U1E-IO_L23N_T3_34-PadP18)" class="Default">
+      <node ref="U1" pin="P18" pinfunction="IO_L23N_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="269" name="unconnected-(U1E-IO_L23P_T3_34-PadN17)" class="Default">
+      <node ref="U1" pin="N17" pinfunction="IO_L23P_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="270" name="unconnected-(U1E-IO_L24N_T3_34-PadP16)" class="Default">
+      <node ref="U1" pin="P16" pinfunction="IO_L24N_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="271" name="unconnected-(U1E-IO_L24P_T3_34-PadP15)" class="Default">
+      <node ref="U1" pin="P15" pinfunction="IO_L24P_T3_34" pintype="bidirectional"/>
+    </net>
+    <net code="272" name="unconnected-(U1F-IO_0_35-PadG14)" class="Default">
+      <node ref="U1" pin="G14" pinfunction="IO_0_35" pintype="bidirectional"/>
+    </net>
+    <net code="273" name="unconnected-(U1F-IO_25_35-PadJ15)" class="Default">
+      <node ref="U1" pin="J15" pinfunction="IO_25_35" pintype="bidirectional"/>
+    </net>
+    <net code="274" name="unconnected-(U1F-IO_L11N_T1_SRCC_35-PadL17)" class="Default">
+      <node ref="U1" pin="L17" pinfunction="IO_L11N_T1_SRCC_35" pintype="bidirectional"/>
+    </net>
+    <net code="275" name="unconnected-(U1F-IO_L12N_T1_MRCC_35-PadK18)" class="Default">
+      <node ref="U1" pin="K18" pinfunction="IO_L12N_T1_MRCC_35" pintype="bidirectional"/>
+    </net>
+    <net code="276" name="unconnected-(U1F-IO_L13N_T2_MRCC_35-PadH17)" class="Default">
+      <node ref="U1" pin="H17" pinfunction="IO_L13N_T2_MRCC_35" pintype="bidirectional"/>
+    </net>
+    <net code="277" name="unconnected-(U1F-IO_L14N_T2_AD4N_SRCC_35-PadH18)" class="Default">
+      <node ref="U1" pin="H18" pinfunction="IO_L14N_T2_AD4N_SRCC_35" pintype="bidirectional"/>
+    </net>
+    <net code="278" name="unconnected-(U1F-IO_L17N_T2_AD5N_35-PadH20)" class="Default">
+      <node ref="U1" pin="H20" pinfunction="IO_L17N_T2_AD5N_35" pintype="bidirectional"/>
+    </net>
+    <net code="279" name="unconnected-(U1F-IO_L17P_T2_AD5P_35-PadJ20)" class="Default">
+      <node ref="U1" pin="J20" pinfunction="IO_L17P_T2_AD5P_35" pintype="bidirectional"/>
+    </net>
+    <net code="280" name="unconnected-(U1F-IO_L18N_T2_AD13N_35-PadG20)" class="Default">
+      <node ref="U1" pin="G20" pinfunction="IO_L18N_T2_AD13N_35" pintype="bidirectional"/>
+    </net>
+    <net code="281" name="unconnected-(U1F-IO_L18P_T2_AD13P_35-PadG19)" class="Default">
+      <node ref="U1" pin="G19" pinfunction="IO_L18P_T2_AD13P_35" pintype="bidirectional"/>
+    </net>
+    <net code="282" name="unconnected-(U1F-IO_L19N_T3_VREF_35-PadG15)" class="Default">
+      <node ref="U1" pin="G15" pinfunction="IO_L19N_T3_VREF_35" pintype="bidirectional"/>
+    </net>
+    <net code="283" name="unconnected-(U1F-IO_L19P_T3_35-PadH15)" class="Default">
+      <node ref="U1" pin="H15" pinfunction="IO_L19P_T3_35" pintype="bidirectional"/>
+    </net>
+    <net code="284" name="unconnected-(U1F-IO_L20N_T3_AD6N_35-PadJ14)" class="Default">
+      <node ref="U1" pin="J14" pinfunction="IO_L20N_T3_AD6N_35" pintype="bidirectional"/>
+    </net>
+    <net code="285" name="unconnected-(U1F-IO_L20P_T3_AD6P_35-PadK14)" class="Default">
+      <node ref="U1" pin="K14" pinfunction="IO_L20P_T3_AD6P_35" pintype="bidirectional"/>
+    </net>
+    <net code="286" name="unconnected-(U1F-IO_L21N_T3_DQS_AD14N_35-PadN16)" class="Default">
+      <node ref="U1" pin="N16" pinfunction="IO_L21N_T3_DQS_AD14N_35" pintype="bidirectional"/>
+    </net>
+    <net code="287" name="unconnected-(U1F-IO_L21P_T3_DQS_AD14P_35-PadN15)" class="Default">
+      <node ref="U1" pin="N15" pinfunction="IO_L21P_T3_DQS_AD14P_35" pintype="bidirectional"/>
+    </net>
+    <net code="288" name="unconnected-(U1F-IO_L22N_T3_AD7N_35-PadL15)" class="Default">
+      <node ref="U1" pin="L15" pinfunction="IO_L22N_T3_AD7N_35" pintype="bidirectional"/>
+    </net>
+    <net code="289" name="unconnected-(U1F-IO_L22P_T3_AD7P_35-PadL14)" class="Default">
+      <node ref="U1" pin="L14" pinfunction="IO_L22P_T3_AD7P_35" pintype="bidirectional"/>
+    </net>
+    <net code="290" name="unconnected-(U1F-IO_L23N_T3_35-PadM15)" class="Default">
+      <node ref="U1" pin="M15" pinfunction="IO_L23N_T3_35" pintype="bidirectional"/>
+    </net>
+    <net code="291" name="unconnected-(U1F-IO_L23P_T3_35-PadM14)" class="Default">
+      <node ref="U1" pin="M14" pinfunction="IO_L23P_T3_35" pintype="bidirectional"/>
+    </net>
+    <net code="292" name="unconnected-(U1F-IO_L24N_T3_AD15N_35-PadJ16)" class="Default">
+      <node ref="U1" pin="J16" pinfunction="IO_L24N_T3_AD15N_35" pintype="bidirectional"/>
+    </net>
+    <net code="293" name="unconnected-(U1F-IO_L24P_T3_AD15P_35-PadK16)" class="Default">
+      <node ref="U1" pin="K16" pinfunction="IO_L24P_T3_AD15P_35" pintype="bidirectional"/>
+    </net>
+    <net code="294" name="unconnected-(U1G-IO_L6N_T0_VREF_13-PadV5)" class="Default">
+      <node ref="U1" pin="V5" pinfunction="IO_L6N_T0_VREF_13" pintype="bidirectional"/>
+    </net>
+    <net code="295" name="unconnected-(U1G-IO_L11N_T1_SRCC_13-PadV7)" class="Default">
+      <node ref="U1" pin="V7" pinfunction="IO_L11N_T1_SRCC_13" pintype="bidirectional"/>
+    </net>
+    <net code="296" name="unconnected-(U1G-IO_L11P_T1_SRCC_13-PadU7)" class="Default">
+      <node ref="U1" pin="U7" pinfunction="IO_L11P_T1_SRCC_13" pintype="bidirectional"/>
+    </net>
+    <net code="297" name="unconnected-(U1G-IO_L12N_T1_MRCC_13-PadU10)" class="Default">
+      <node ref="U1" pin="U10" pinfunction="IO_L12N_T1_MRCC_13" pintype="bidirectional"/>
+    </net>
+    <net code="298" name="unconnected-(U1G-IO_L12P_T1_MRCC_13-PadT9)" class="Default">
+      <node ref="U1" pin="T9" pinfunction="IO_L12P_T1_MRCC_13" pintype="bidirectional"/>
+    </net>
+    <net code="299" name="unconnected-(U1G-IO_L13N_T2_MRCC_13-PadY6)" class="Default">
+      <node ref="U1" pin="Y6" pinfunction="IO_L13N_T2_MRCC_13" pintype="bidirectional"/>
+    </net>
+    <net code="300" name="unconnected-(U1G-IO_L13P_T2_MRCC_13-PadY7)" class="Default">
+      <node ref="U1" pin="Y7" pinfunction="IO_L13P_T2_MRCC_13" pintype="bidirectional"/>
+    </net>
+    <net code="301" name="unconnected-(U1G-IO_L14N_T2_SRCC_13-PadY8)" class="Default">
+      <node ref="U1" pin="Y8" pinfunction="IO_L14N_T2_SRCC_13" pintype="bidirectional"/>
+    </net>
+    <net code="302" name="unconnected-(U1G-IO_L14P_T2_SRCC_13-PadY9)" class="Default">
+      <node ref="U1" pin="Y9" pinfunction="IO_L14P_T2_SRCC_13" pintype="bidirectional"/>
+    </net>
+    <net code="303" name="unconnected-(U1G-IO_L15N_T2_DQS_13-PadW8)" class="Default">
+      <node ref="U1" pin="W8" pinfunction="IO_L15N_T2_DQS_13" pintype="bidirectional"/>
+    </net>
+    <net code="304" name="unconnected-(U1G-IO_L15P_T2_DQS_13-PadV8)" class="Default">
+      <node ref="U1" pin="V8" pinfunction="IO_L15P_T2_DQS_13" pintype="bidirectional"/>
+    </net>
+    <net code="305" name="unconnected-(U1G-IO_L16N_T2_13-PadW9)" class="Default">
+      <node ref="U1" pin="W9" pinfunction="IO_L16N_T2_13" pintype="bidirectional"/>
+    </net>
+    <net code="306" name="unconnected-(U1G-IO_L16P_T2_13-PadW10)" class="Default">
+      <node ref="U1" pin="W10" pinfunction="IO_L16P_T2_13" pintype="bidirectional"/>
+    </net>
+    <net code="307" name="unconnected-(U1G-IO_L17N_T2_13-PadU8)" class="Default">
+      <node ref="U1" pin="U8" pinfunction="IO_L17N_T2_13" pintype="bidirectional"/>
+    </net>
+    <net code="308" name="unconnected-(U1G-IO_L17P_T2_13-PadU9)" class="Default">
+      <node ref="U1" pin="U9" pinfunction="IO_L17P_T2_13" pintype="bidirectional"/>
+    </net>
+    <net code="309" name="unconnected-(U1G-IO_L18N_T2_13-PadY11)" class="Default">
+      <node ref="U1" pin="Y11" pinfunction="IO_L18N_T2_13" pintype="bidirectional"/>
+    </net>
+    <net code="310" name="unconnected-(U1G-IO_L18P_T2_13-PadW11)" class="Default">
+      <node ref="U1" pin="W11" pinfunction="IO_L18P_T2_13" pintype="bidirectional"/>
+    </net>
+    <net code="311" name="unconnected-(U1G-IO_L19N_T3_VREF_13-PadU5)" class="Default">
+      <node ref="U1" pin="U5" pinfunction="IO_L19N_T3_VREF_13" pintype="bidirectional"/>
+    </net>
+    <net code="312" name="unconnected-(U1G-IO_L19P_T3_13-PadT5)" class="Default">
+      <node ref="U1" pin="T5" pinfunction="IO_L19P_T3_13" pintype="bidirectional"/>
+    </net>
+    <net code="313" name="unconnected-(U1G-IO_L20N_T3_13-PadY13)" class="Default">
+      <node ref="U1" pin="Y13" pinfunction="IO_L20N_T3_13" pintype="bidirectional"/>
+    </net>
+    <net code="314" name="unconnected-(U1G-IO_L20P_T3_13-PadY12)" class="Default">
+      <node ref="U1" pin="Y12" pinfunction="IO_L20P_T3_13" pintype="bidirectional"/>
+    </net>
+    <net code="315" name="unconnected-(U1G-IO_L21N_T3_DQS_13-PadV10)" class="Default">
+      <node ref="U1" pin="V10" pinfunction="IO_L21N_T3_DQS_13" pintype="bidirectional"/>
+    </net>
+    <net code="316" name="unconnected-(U1G-IO_L21P_T3_DQS_13-PadV11)" class="Default">
+      <node ref="U1" pin="V11" pinfunction="IO_L21P_T3_DQS_13" pintype="bidirectional"/>
+    </net>
+    <net code="317" name="unconnected-(U1G-IO_L22N_T3_13-PadW6)" class="Default">
+      <node ref="U1" pin="W6" pinfunction="IO_L22N_T3_13" pintype="bidirectional"/>
+    </net>
+    <net code="318" name="unconnected-(U1G-IO_L22P_T3_13-PadV6)" class="Default">
+      <node ref="U1" pin="V6" pinfunction="IO_L22P_T3_13" pintype="bidirectional"/>
+    </net>
+    <net code="319" name="unconnected-(U1H-DXN_0-PadM10)" class="Default">
+      <node ref="U1" pin="M10" pinfunction="DXN_0" pintype="passive"/>
+    </net>
+    <net code="320" name="unconnected-(U1H-DXP_0-PadM9)" class="Default">
+      <node ref="U1" pin="M9" pinfunction="DXP_0" pintype="passive"/>
+    </net>
+    <net code="321" name="unconnected-(U1H-RSVDGND-PadF10)" class="Default">
+      <node ref="U1" pin="F10" pinfunction="RSVDGND" pintype="passive+no_connect"/>
+    </net>
+    <net code="322" name="unconnected-(U1H-VN_0-PadL10)" class="Default">
+      <node ref="U1" pin="L10" pinfunction="VN_0" pintype="passive"/>
+    </net>
+    <net code="323" name="unconnected-(U1H-VP_0-PadK9)" class="Default">
+      <node ref="U1" pin="K9" pinfunction="VP_0" pintype="passive"/>
+    </net>
+    <net code="324" name="unconnected-(U1H-VREFN_0-PadK10)" class="Default">
+      <node ref="U1" pin="K10" pinfunction="VREFN_0" pintype="passive"/>
+    </net>
+    <net code="325" name="unconnected-(U1H-VREFP_0-PadL9)" class="Default">
+      <node ref="U1" pin="L9" pinfunction="VREFP_0" pintype="passive"/>
+    </net>
+    <net code="326" name="unconnected-(U1I-VCCADC_0-PadJ9)" class="Default">
+      <node ref="U1" pin="J9" pinfunction="VCCADC_0" pintype="power_in"/>
+    </net>
+    <net code="327" name="unconnected-(U2-NC-PadJ1)" class="Default">
+      <node ref="U2" pin="J1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="328" name="unconnected-(U2-NC-PadJ9)" class="Default">
+      <node ref="U2" pin="J9" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="329" name="unconnected-(U2-NC-PadL1)" class="Default">
+      <node ref="U2" pin="L1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="330" name="unconnected-(U2-NC-PadL9)" class="Default">
+      <node ref="U2" pin="L9" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="331" name="unconnected-(U2-NC-PadM7)" class="Default">
+      <node ref="U2" pin="M7" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="332" name="unconnected-(U3-NC-PadJ1)" class="Default">
+      <node ref="U3" pin="J1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="333" name="unconnected-(U3-NC-PadJ9)" class="Default">
+      <node ref="U3" pin="J9" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="334" name="unconnected-(U3-NC-PadL1)" class="Default">
+      <node ref="U3" pin="L1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="335" name="unconnected-(U3-NC-PadL9)" class="Default">
+      <node ref="U3" pin="L9" pinfunction="NC" pintype="no_connect"/>
+    </net>
+    <net code="336" name="unconnected-(U3-NC-PadM7)" class="Default">
+      <node ref="U3" pin="M7" pinfunction="NC" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

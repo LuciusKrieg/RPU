@@ -1,0 +1,1370 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e6b620cb-c97b-4c13-89d1-a3c28506bbb9")
+	(paper "A2")
+	(title_block
+		(title "RPU-D1 / subsystem index")
+		(date "2026-12-07")
+		(rev "002-A")
+		(comment 1 "INTERFACE INTENT ONLY - NO COMPONENT CIRCUITS - NOT FOR FABRICATION")
+	)
+	(lib_symbols)
+	(text "Processing system, MIO and reset"
+		(exclude_from_sim no)
+		(at 214.63 78.74 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "05652f8b-c2de-4c86-ba57-eb5b529b3cfe")
+	)
+	(text "Ports are intentionally unconnected. Bus names are logical contracts, not package pin assignments."
+		(exclude_from_sim no)
+		(at 25.4 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0ade04eb-7712-4c97-abd7-d915aca36d16")
+	)
+	(text "Reference-derived matching, no circuits yet"
+		(exclude_from_sim no)
+		(at 29.21 215.9 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "3933d45b-330b-4096-99df-da46d46de6e1")
+	)
+	(text "System integration and operating modes"
+		(exclude_from_sim no)
+		(at 29.21 78.74 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "58aa89df-2c32-4b10-b084-e0f176111e41")
+	)
+	(text "RPU-D1: subsystem index and preliminary interface contracts"
+		(exclude_from_sim no)
+		(at 25.4 12.7 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "5dbf62be-a794-4f69-8110-2458a7056371")
+	)
+	(text "USB 2.0 ULPI PHY and Type-C UFP"
+		(exclude_from_sim no)
+		(at 29.21 284.48 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "80241938-a043-415d-94da-f9cb288fe7b9")
+	)
+	(text "Protected external 5 V and USB power policy"
+		(exclude_from_sim no)
+		(at 29.21 353.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "89df3cad-43f4-498c-a910-5e8870c03d38")
+	)
+	(text "Two x16 DDR3L devices, 1 GiB, PS x32"
+		(exclude_from_sim no)
+		(at 214.63 147.32 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "99ddaa2e-0fdc-42eb-9b4c-510c253a5f96")
+	)
+	(text "PS/PL domains and bank supplies"
+		(exclude_from_sim no)
+		(at 29.21 147.32 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "9d9d5628-806d-4fbc-b1c8-035e6efe4609")
+	)
+	(text "Filtered RF analog and digital power domains"
+		(exclude_from_sim no)
+		(at 214.63 215.9 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "b1c64123-f4be-48b1-960e-2c4e43db1504")
+	)
+	(text "256 Mbit QSPI and translated microSD"
+		(exclude_from_sim no)
+		(at 400.05 284.48 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "c3490d80-3c76-4f42-9b33-644ac340049b")
+	)
+	(text "CMOS DDR 1R1T, 1.8 V proposal"
+		(exclude_from_sim no)
+		(at 400.05 147.32 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "d228f568-c7e4-45dd-a220-b9ddcac06950")
+	)
+	(text "JTAG, UART and test access"
+		(exclude_from_sim no)
+		(at 214.63 353.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "d694df41-ce7b-4cb5-912e-2c246c5b7d04")
+	)
+	(text "Radio capture, DSP fabric and DMA boundary"
+		(exclude_from_sim no)
+		(at 400.05 78.74 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "db845cb2-ccc5-4982-9895-33cc2290ec35")
+	)
+	(text "PS, RF, PHY reference clock generation"
+		(exclude_from_sim no)
+		(at 400.05 215.9 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "e0494e4a-28c1-479a-8ae7-a8a019dbbf44")
+	)
+	(text "PPS/trigger protection, translation and timestamps"
+		(exclude_from_sim no)
+		(at 400.05 353.06 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "fe06bc96-cf67-47e3-8056-7363c1aac22a")
+	)
+	(sheet
+		(at 210.82 104.14)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "05f49768-0ab6-49b7-8acf-35d2f67178b7")
+		(property "Sheetname" "05_DDR3"
+			(at 210.82 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/05_DDR3.kicad_sch"
+			(at 210.82 156.21 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DDR_DQ[0..31]" bidirectional
+			(at 210.82 111.76 180)
+			(uuid "24b59fdd-67ee-455b-87ae-c4a8a382248c")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR_A[0..14]" input
+			(at 210.82 118.11 180)
+			(uuid "51065b71-c672-4002-a26b-bc087fc21863")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR_DQS_P[0..3]" bidirectional
+			(at 210.82 124.46 180)
+			(uuid "60f03892-9635-43ef-9a66-6d7d0fa0439f")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR_DQS_N[0..3]" bidirectional
+			(at 210.82 130.81 180)
+			(uuid "48a1cad0-5851-4ac4-a0cb-3274f53123a3")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR_CK_P" input
+			(at 210.82 137.16 180)
+			(uuid "c1761f3e-576a-419b-b708-f9b4c9749ffa")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDR_CK_N" input
+			(at 210.82 143.51 180)
+			(uuid "b02b19a4-d9bd-4227-a7d1-ccc41fd5894f")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 396.24 172.72)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1256ae4f-756a-4c18-90ea-f49af84e5869")
+		(property "Sheetname" "09_Clocking"
+			(at 396.24 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/09_Clocking.kicad_sch"
+			(at 396.24 224.79 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_REF_CLK" output
+			(at 396.24 180.34 180)
+			(uuid "6f12e097-af57-4b57-95cd-eec1ba75db45")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "PS_CLK" output
+			(at 396.24 186.69 180)
+			(uuid "ac8f1104-42d4-47e3-9db0-90906ea9ec05")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "EXT_REF_IN" input
+			(at 396.24 193.04 180)
+			(uuid "63d9fc6f-c657-40a1-8d72-3fe0258d7f7a")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "REF_SELECT" input
+			(at 396.24 199.39 180)
+			(uuid "913f42e6-3842-43e6-8c63-300b47d8397f")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 241.3)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "181ec8c3-9a71-40a4-a146-44f1042e6de3")
+		(property "Sheetname" "10_USB"
+			(at 25.4 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/10_USB.kicad_sch"
+			(at 25.4 293.37 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_ULPI_D[0..7]" bidirectional
+			(at 25.4 248.92 180)
+			(uuid "99427afc-d8dd-49ba-b7de-6a7b2fdfb3b2")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_ULPI_CLK" output
+			(at 25.4 255.27 180)
+			(uuid "7b8e2d36-625d-4f28-9716-05c3a6b6e804")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_ULPI_DIR" output
+			(at 25.4 261.62 180)
+			(uuid "b195f244-6c12-40a1-93a5-2edf9cf7554f")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_ULPI_NXT" output
+			(at 25.4 267.97 180)
+			(uuid "2e5568f8-2f65-4fdc-839f-85b9df17a797")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_ULPI_STP" input
+			(at 25.4 274.32 180)
+			(uuid "bd7db049-3b4b-4d75-971d-1b6e44c2b41d")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 396.24 104.14)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1ab7db25-8c50-46c5-825d-1027c88a2f21")
+		(property "Sheetname" "06_AD9364_Digital"
+			(at 396.24 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/06_AD9364_Digital.kicad_sch"
+			(at 396.24 156.21 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_RX_DATA[0..11]" output
+			(at 396.24 111.76 180)
+			(uuid "20f2e325-68bb-4fa4-8646-93a65d276444")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_TX_DATA[0..11]" input
+			(at 396.24 118.11 180)
+			(uuid "44de02cc-80f8-4a61-823b-89bc8848ad78")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_DATA_CLK" output
+			(at 396.24 124.46 180)
+			(uuid "9bebdc1c-1a99-4680-89ca-a103fdcc9f77")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_FB_CLK" input
+			(at 396.24 130.81 180)
+			(uuid "18be6891-9411-48b3-9434-af29dab1504a")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_RX_FRAME" output
+			(at 396.24 137.16 180)
+			(uuid "b6377ec5-870f-4efa-85c3-55629ad70aba")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_TX_FRAME" input
+			(at 396.24 143.51 180)
+			(uuid "37176455-9458-4d9b-9c61-ce52b356427f")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 35.56)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "450a62e4-84ed-422b-abdd-358f3e683495")
+		(property "Sheetname" "01_System"
+			(at 25.4 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/01_System.kicad_sch"
+			(at 25.4 87.63 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.82 309.88)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "5155bb83-04c8-4074-a68b-4c622bf7c666")
+		(property "Sheetname" "14_Debug"
+			(at 210.82 308.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/14_Debug.kicad_sch"
+			(at 210.82 361.95 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "JTAG_TCK" output
+			(at 210.82 317.5 180)
+			(uuid "093a61f8-1097-4b19-a72c-e9016e3c631d")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "JTAG_TMS" output
+			(at 210.82 323.85 180)
+			(uuid "97a68a39-4014-4085-a374-690acaca70e0")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "JTAG_TDI" output
+			(at 210.82 330.2 180)
+			(uuid "5441fb59-ed4f-4eaa-a06f-1c9db178e7e7")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "JTAG_TDO" input
+			(at 210.82 336.55 180)
+			(uuid "95fc49ba-916c-4ff5-a93f-eaeebedbfa7a")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_TX" input
+			(at 210.82 342.9 180)
+			(uuid "f6fd0108-2088-4aed-a62a-8c5855ff3c9d")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART_RX" output
+			(at 210.82 349.25 180)
+			(uuid "ef785109-3b9e-4515-99bb-acd8e439e9c4")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 396.24 35.56)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "521377c6-e91e-4e1f-91d1-98eab2f3f33e")
+		(property "Sheetname" "03_Zynq_PL"
+			(at 396.24 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/03_Zynq_PL.kicad_sch"
+			(at 396.24 87.63 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_RX_DATA[0..11]" input
+			(at 396.24 43.18 180)
+			(uuid "76cd44f8-b7e4-408f-b3b8-0d52e139fd9a")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_TX_DATA[0..11]" output
+			(at 396.24 49.53 180)
+			(uuid "44e22dc7-04d2-46d9-b72a-ef8de6812598")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_DATA_CLK" input
+			(at 396.24 55.88 180)
+			(uuid "c16b15e0-91d9-48e8-abd1-5aa9693b1de3")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_FB_CLK" output
+			(at 396.24 62.23 180)
+			(uuid "fffed4cd-bedd-42ae-abac-e41a7cdd5cef")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_RX_FRAME" input
+			(at 396.24 68.58 180)
+			(uuid "d5746c8a-9219-400e-818c-8d873274c81d")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_TX_FRAME" output
+			(at 396.24 74.93 180)
+			(uuid "c186ce7a-cf6f-42f0-a30f-dd55314f919e")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 104.14)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "74ffe2b4-f0f3-4739-883c-e29c4b327a42")
+		(property "Sheetname" "04_Zynq_Power"
+			(at 25.4 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/04_Zynq_Power.kicad_sch"
+			(at 25.4 156.21 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+1V0_PS" input
+			(at 25.4 111.76 180)
+			(uuid "6c58c6f7-6522-4375-933f-3b469781723a")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "+1V0_PL" input
+			(at 25.4 118.11 180)
+			(uuid "19adbd73-85b9-4d5a-ba4b-ac59a183f162")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "+1V8_AUX" input
+			(at 25.4 124.46 180)
+			(uuid "fe1a3939-30b0-4926-8562-251b5eba8e6c")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "PS_POR_B" output
+			(at 25.4 130.81 180)
+			(uuid "43cc2477-6d46-4fa1-bff2-6b8e2600fa56")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 172.72)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "76950c90-83fb-4320-b78b-91ef391ff320")
+		(property "Sheetname" "07_AD9364_RF"
+			(at 25.4 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/07_AD9364_RF.kicad_sch"
+			(at 25.4 224.79 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "RF_RX_P" output
+			(at 25.4 180.34 180)
+			(uuid "46b33ae8-54b5-4022-a0e9-0ce3d3016fc2")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_RX_N" output
+			(at 25.4 186.69 180)
+			(uuid "1a5c5487-f878-4072-b8f3-ca7e99b7547f")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_TX_P" input
+			(at 25.4 193.04 180)
+			(uuid "b25cb1a2-65b1-4f6a-aed0-3a374b56dd7a")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "RF_TX_N" input
+			(at 25.4 199.39 180)
+			(uuid "cd3c93b6-6dfa-4270-9508-7e9d251dd0f2")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.82 172.72)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "77449cd8-8f8f-42f4-8b21-55ae791b80cc")
+		(property "Sheetname" "08_AD9364_Power"
+			(at 210.82 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/08_AD9364_Power.kicad_sch"
+			(at 210.82 224.79 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+1V3_RF_A" input
+			(at 210.82 180.34 180)
+			(uuid "665e178c-3fd4-4a2f-b550-73bc6fa3895b")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "+1V3_RF_D" input
+			(at 210.82 186.69 180)
+			(uuid "84cba8cd-57cc-47a6-96b5-224a8cf5ef2e")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "+1V8_RF_IO" input
+			(at 210.82 193.04 180)
+			(uuid "99d25888-bd80-4ee4-aa0e-1a710ea8554d")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 309.88)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7f7c5192-206d-4308-abff-8092ab6a0cd4")
+		(property "Sheetname" "13_Power_Management"
+			(at 25.4 308.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/13_Power_Management.kicad_sch"
+			(at 25.4 361.95 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_VBUS" input
+			(at 25.4 323.85 180)
+			(uuid "2445b748-271d-4d91-a1d6-65c7216d88a4")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SYSTEM_PGOOD" output
+			(at 25.4 330.2 180)
+			(uuid "727453fc-e0b0-4ef3-9cdb-7a6f3c641653")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "POWER_ENABLE" input
+			(at 25.4 336.55 180)
+			(uuid "72618971-3cf3-47f9-8135-f0adf5fa0ccb")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 396.24 309.88)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a69c5e3e-eb93-429b-b2e4-c6edad49f7f6")
+		(property "Sheetname" "15_Synchronization"
+			(at 396.24 308.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/15_Synchronization.kicad_sch"
+			(at 396.24 361.95 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PPS_IN" input
+			(at 396.24 317.5 180)
+			(uuid "66907fd0-1674-4de0-a073-cdd84a648fe1")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "PPS_OUT" output
+			(at 396.24 323.85 180)
+			(uuid "3dee95c9-6b79-41bc-b1e7-586563ab77db")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "TRIGGER_IN" input
+			(at 396.24 330.2 180)
+			(uuid "7fab105b-4aba-40bc-a730-afa2b2403409")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "TRIGGER_OUT" output
+			(at 396.24 336.55 180)
+			(uuid "9aaf5956-5ff1-44bd-a004-57cf27023dbd")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 396.24 241.3)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ad61b8f3-1212-46ce-a9ef-059ca0dc6094")
+		(property "Sheetname" "12_Boot_Storage"
+			(at 396.24 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/12_Boot_Storage.kicad_sch"
+			(at 396.24 293.37 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "QSPI_DQ[0..3]" bidirectional
+			(at 396.24 248.92 180)
+			(uuid "3055b6ef-3d60-4e12-b05d-bb39e26e51ac")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "QSPI_SCK" input
+			(at 396.24 255.27 180)
+			(uuid "79257710-f987-46df-a43f-26265b0d4f47")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "QSPI_CS_B" input
+			(at 396.24 261.62 180)
+			(uuid "2ecec3bb-a0a1-4f6b-93ca-b30c1bba0039")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD0_D[0..3]" bidirectional
+			(at 396.24 267.97 180)
+			(uuid "4461ec4c-5ebe-4da2-a406-c7e8f5bf4451")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD0_CMD" bidirectional
+			(at 396.24 274.32 180)
+			(uuid "996295bf-ed67-4494-9a08-1854678c1c01")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "SD0_CLK" input
+			(at 396.24 280.67 180)
+			(uuid "d46f5561-945e-40e2-8934-dc2800bdd278")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.82 35.56)
+		(size 157.48 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "dafda55f-15b7-4fcd-a572-2d326f3ac4b7")
+		(property "Sheetname" "02_Zynq_PS"
+			(at 210.82 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "schematics/02_Zynq_PS.kicad_sch"
+			(at 210.82 87.63 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PS_CLK" input
+			(at 210.82 43.18 180)
+			(uuid "9fe72f74-4928-4671-b258-2cce84b29474")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "PS_POR_B" input
+			(at 210.82 49.53 180)
+			(uuid "c5600783-b092-4241-bd42-f84b98d5a105")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "PS_SRST_B" input
+			(at 210.82 55.88 180)
+			(uuid "1ac1de7c-0d18-4c2d-993f-b34f836bf69e")
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

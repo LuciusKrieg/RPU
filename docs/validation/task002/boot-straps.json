@@ -1,0 +1,51 @@
+[
+  {
+    "mio": 2,
+    "resistor": "R5",
+    "value_ohms": 20000,
+    "default_level": 0,
+    "net": "QSPI_DQ[0]"
+  },
+  {
+    "mio": 3,
+    "resistor": "R6",
+    "value_ohms": 20000,
+    "default_level": 0,
+    "net": "QSPI_DQ[1]"
+  },
+  {
+    "mio": 4,
+    "resistor": "R7",
+    "value_ohms": 20000,
+    "default_level": 0,
+    "net": "QSPI_DQ[2]"
+  },
+  {
+    "mio": 5,
+    "resistor": "R8",
+    "value_ohms": 20000,
+    "default_level": 1,
+    "net": "QSPI_DQ[3]"
+  },
+  {
+    "mio": 6,
+    "resistor": "R9",
+    "value_ohms": 20000,
+    "default_level": 0,
+    "net": "QSPI_SCK"
+  },
+  {
+    "mio": 7,
+    "resistor": "R10",
+    "value_ohms": 20000,
+    "default_level": 0,
+    "net": "BOOT_VMODE0"
+  },
+  {
+    "mio": 8,
+    "resistor": "R11",
+    "value_ohms": 20000,
+    "default_level": 0,
+    "net": "BOOT_VMODE1"
+  }
+]

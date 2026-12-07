@@ -1,0 +1,101 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "23cc6aaa-30ae-43be-83aa-f7dac25cc23a")
+	(paper "A4")
+	(title_block
+		(title "RPU-D1 / 09_Clocking")
+		(rev "002-A")
+		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
+	)
+	(lib_symbols)
+	(text "Task 002: verified Zynq endpoints only; incomplete circuits remain OPEN."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a0f7f85f-76cf-4a77-be9c-1a7312954462")
+	)
+	(text "PS, RF, PHY reference clock generation"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "a19e4587-df80-4082-b3da-210045a958a4")
+	)
+	(text "09_Clocking"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "ab369ada-4da5-43a7-bff7-a6e9b9bebfcb")
+	)
+	(text "See docs/architecture/INTERFACES.md and PIN-ALLOCATION.md before implementation."
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b93c9e1a-d787-4e79-97fe-78c87d41f745")
+	)
+	(hierarchical_label "EXT_REF_IN"
+		(shape input)
+		(at 45.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "478cd366-24d5-434c-b640-ccb1cb36e640")
+	)
+	(hierarchical_label "REF_SELECT"
+		(shape input)
+		(at 45.72 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85046c6a-452e-4938-aedf-81e40fb12fd0")
+	)
+	(hierarchical_label "PS_CLK"
+		(shape output)
+		(at 45.72 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "99e47aeb-0772-44a1-a1f7-5594016fedcc")
+	)
+	(hierarchical_label "RF_REF_CLK"
+		(shape output)
+		(at 45.72 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db7a7399-ca16-4240-9603-15fdd9e5b54d")
+	)
+)

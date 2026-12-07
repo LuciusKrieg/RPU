@@ -1,0 +1,3607 @@
+{
+  "status": "PASS_PIN_MAP_AND_PAD_GEOMETRY",
+  "source": "UG865 v1.9 Fig4-2 p78, Table A-1 p116; AMD package text 2012-09-18",
+  "pins": [
+    {
+      "ball": "A1",
+      "symbol_name": "PS_DDR_DM0_502",
+      "official_name": "PS_DDR_DM0_502",
+      "x_mm": -7.6,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A2",
+      "symbol_name": "PS_DDR_DQ2_502",
+      "official_name": "PS_DDR_DQ2_502",
+      "x_mm": -6.8,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A3",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -6.0,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A4",
+      "symbol_name": "PS_DDR_DQ3_502",
+      "official_name": "PS_DDR_DQ3_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A5",
+      "symbol_name": "PS_MIO6_500",
+      "official_name": "PS_MIO6_500",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A6",
+      "symbol_name": "PS_MIO5_500",
+      "official_name": "PS_MIO5_500",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A7",
+      "symbol_name": "PS_MIO1_500",
+      "official_name": "PS_MIO1_500",
+      "x_mm": -2.799999999999999,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A8",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A9",
+      "symbol_name": "PS_MIO43_501",
+      "official_name": "PS_MIO43_501",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A10",
+      "symbol_name": "PS_MIO37_501",
+      "official_name": "PS_MIO37_501",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A11",
+      "symbol_name": "PS_MIO36_501",
+      "official_name": "PS_MIO36_501",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A12",
+      "symbol_name": "PS_MIO34_501",
+      "official_name": "PS_MIO34_501",
+      "x_mm": 1.200000000000001,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A13",
+      "symbol_name": "VCCO_MIO1_501",
+      "official_name": "VCCO_MIO1_501",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A14",
+      "symbol_name": "PS_MIO32_501",
+      "official_name": "PS_MIO32_501",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A15",
+      "symbol_name": "PS_MIO26_501",
+      "official_name": "PS_MIO26_501",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A16",
+      "symbol_name": "PS_MIO24_501",
+      "official_name": "PS_MIO24_501",
+      "x_mm": 4.4,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A17",
+      "symbol_name": "PS_MIO20_501",
+      "official_name": "PS_MIO20_501",
+      "x_mm": 5.200000000000001,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A18",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 6.000000000000002,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A19",
+      "symbol_name": "PS_MIO16_501",
+      "official_name": "PS_MIO16_501",
+      "x_mm": 6.800000000000001,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "A20",
+      "symbol_name": "IO_L2N_T0_AD8N_35",
+      "official_name": "IO_L2N_T0_AD8N_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -7.6,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B1",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -7.6,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B2",
+      "symbol_name": "PS_DDR_DQS_N0_502",
+      "official_name": "PS_DDR_DQS_N0_502",
+      "x_mm": -6.8,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B3",
+      "symbol_name": "PS_DDR_DQ1_502",
+      "official_name": "PS_DDR_DQ1_502",
+      "x_mm": -6.0,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B4",
+      "symbol_name": "PS_DDR_DRST_B_502",
+      "official_name": "PS_DDR_DRST_B_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B5",
+      "symbol_name": "PS_MIO9_500",
+      "official_name": "PS_MIO9_500",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B6",
+      "symbol_name": "VCCO_MIO0_500",
+      "official_name": "VCCO_MIO0_500",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B7",
+      "symbol_name": "PS_MIO4_500",
+      "official_name": "PS_MIO4_500",
+      "x_mm": -2.799999999999999,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B8",
+      "symbol_name": "PS_MIO2_500",
+      "official_name": "PS_MIO2_500",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B9",
+      "symbol_name": "PS_MIO51_501",
+      "official_name": "PS_MIO51_501",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B10",
+      "symbol_name": "PS_SRST_B_501",
+      "official_name": "PS_SRST_B_501",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B11",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B12",
+      "symbol_name": "PS_MIO48_501",
+      "official_name": "PS_MIO48_501",
+      "x_mm": 1.200000000000001,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B13",
+      "symbol_name": "PS_MIO50_501",
+      "official_name": "PS_MIO50_501",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B14",
+      "symbol_name": "PS_MIO47_501",
+      "official_name": "PS_MIO47_501",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B15",
+      "symbol_name": "PS_MIO45_501",
+      "official_name": "PS_MIO45_501",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B16",
+      "symbol_name": "VCCO_MIO1_501",
+      "official_name": "VCCO_MIO1_501",
+      "x_mm": 4.4,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B17",
+      "symbol_name": "PS_MIO22_501",
+      "official_name": "PS_MIO22_501",
+      "x_mm": 5.200000000000001,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B18",
+      "symbol_name": "PS_MIO18_501",
+      "official_name": "PS_MIO18_501",
+      "x_mm": 6.000000000000002,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B19",
+      "symbol_name": "IO_L2P_T0_AD8P_35",
+      "official_name": "IO_L2P_T0_AD8P_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "B20",
+      "symbol_name": "IO_L1N_T0_AD0N_35",
+      "official_name": "IO_L1N_T0_AD0N_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -6.8,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C1",
+      "symbol_name": "PS_DDR_DQ6_502",
+      "official_name": "PS_DDR_DQ6_502",
+      "x_mm": -7.6,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C2",
+      "symbol_name": "PS_DDR_DQS_P0_502",
+      "official_name": "PS_DDR_DQS_P0_502",
+      "x_mm": -6.8,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C3",
+      "symbol_name": "PS_DDR_DQ0_502",
+      "official_name": "PS_DDR_DQ0_502",
+      "x_mm": -6.0,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C4",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -5.199999999999999,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C5",
+      "symbol_name": "PS_MIO14_500",
+      "official_name": "PS_MIO14_500",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C6",
+      "symbol_name": "PS_MIO11_500",
+      "official_name": "PS_MIO11_500",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C7",
+      "symbol_name": "PS_POR_B_500",
+      "official_name": "PS_POR_B_500",
+      "x_mm": -2.799999999999999,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C8",
+      "symbol_name": "PS_MIO15_500",
+      "official_name": "PS_MIO15_500",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C9",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C10",
+      "symbol_name": "PS_MIO52_501",
+      "official_name": "PS_MIO52_501",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C11",
+      "symbol_name": "PS_MIO53_501",
+      "official_name": "PS_MIO53_501",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C12",
+      "symbol_name": "PS_MIO49_501",
+      "official_name": "PS_MIO49_501",
+      "x_mm": 1.200000000000001,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C13",
+      "symbol_name": "PS_MIO29_501",
+      "official_name": "PS_MIO29_501",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C14",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C15",
+      "symbol_name": "PS_MIO30_501",
+      "official_name": "PS_MIO30_501",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C16",
+      "symbol_name": "PS_MIO28_501",
+      "official_name": "PS_MIO28_501",
+      "x_mm": 4.4,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C17",
+      "symbol_name": "PS_MIO41_501",
+      "official_name": "PS_MIO41_501",
+      "x_mm": 5.200000000000001,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C18",
+      "symbol_name": "PS_MIO39_501",
+      "official_name": "PS_MIO39_501",
+      "x_mm": 6.000000000000002,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C19",
+      "symbol_name": "VCCO_35",
+      "official_name": "VCCO_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "C20",
+      "symbol_name": "IO_L1P_T0_AD0P_35",
+      "official_name": "IO_L1P_T0_AD0P_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -6.0,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D1",
+      "symbol_name": "PS_DDR_DQ5_502",
+      "official_name": "PS_DDR_DQ5_502",
+      "x_mm": -7.6,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D2",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -6.8,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D3",
+      "symbol_name": "PS_DDR_DQ4_502",
+      "official_name": "PS_DDR_DQ4_502",
+      "x_mm": -6.0,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D4",
+      "symbol_name": "PS_DDR_A13_502",
+      "official_name": "PS_DDR_A13_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D5",
+      "symbol_name": "PS_MIO8_500",
+      "official_name": "PS_MIO8_500",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D6",
+      "symbol_name": "PS_MIO3_500",
+      "official_name": "PS_MIO3_500",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D7",
+      "symbol_name": "VCCO_MIO0_500",
+      "official_name": "VCCO_MIO0_500",
+      "x_mm": -2.799999999999999,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D8",
+      "symbol_name": "PS_MIO7_500",
+      "official_name": "PS_MIO7_500",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D9",
+      "symbol_name": "PS_MIO12_500",
+      "official_name": "PS_MIO12_500",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D10",
+      "symbol_name": "PS_MIO19_501",
+      "official_name": "PS_MIO19_501",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D11",
+      "symbol_name": "PS_MIO23_501",
+      "official_name": "PS_MIO23_501",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D12",
+      "symbol_name": "VCCO_MIO1_501",
+      "official_name": "VCCO_MIO1_501",
+      "x_mm": 1.200000000000001,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D13",
+      "symbol_name": "PS_MIO27_501",
+      "official_name": "PS_MIO27_501",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D14",
+      "symbol_name": "PS_MIO40_501",
+      "official_name": "PS_MIO40_501",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D15",
+      "symbol_name": "PS_MIO33_501",
+      "official_name": "PS_MIO33_501",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D16",
+      "symbol_name": "PS_MIO46_501",
+      "official_name": "PS_MIO46_501",
+      "x_mm": 4.4,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D17",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 5.200000000000001,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D18",
+      "symbol_name": "IO_L3N_T0_DQS_AD1N_35",
+      "official_name": "IO_L3N_T0_DQS_AD1N_35",
+      "x_mm": 6.000000000000002,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D19",
+      "symbol_name": "IO_L4P_T0_35",
+      "official_name": "IO_L4P_T0_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "D20",
+      "symbol_name": "IO_L4N_T0_35",
+      "official_name": "IO_L4N_T0_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -5.199999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E1",
+      "symbol_name": "PS_DDR_DQ7_502",
+      "official_name": "PS_DDR_DQ7_502",
+      "x_mm": -7.6,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E2",
+      "symbol_name": "PS_DDR_DQ8_502",
+      "official_name": "PS_DDR_DQ8_502",
+      "x_mm": -6.8,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E3",
+      "symbol_name": "PS_DDR_DQ9_502",
+      "official_name": "PS_DDR_DQ9_502",
+      "x_mm": -6.0,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E4",
+      "symbol_name": "PS_DDR_A12_502",
+      "official_name": "PS_DDR_A12_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E5",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E6",
+      "symbol_name": "PS_MIO0_500",
+      "official_name": "PS_MIO0_500",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E7",
+      "symbol_name": "PS_CLK_500",
+      "official_name": "PS_CLK_500",
+      "x_mm": -2.799999999999999,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E8",
+      "symbol_name": "PS_MIO13_500",
+      "official_name": "PS_MIO13_500",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E9",
+      "symbol_name": "PS_MIO10_500",
+      "official_name": "PS_MIO10_500",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E10",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E11",
+      "symbol_name": "PS_MIO_VREF_501",
+      "official_name": "PS_MIO_VREF_501",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E12",
+      "symbol_name": "PS_MIO42_501",
+      "official_name": "PS_MIO42_501",
+      "x_mm": 1.200000000000001,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E13",
+      "symbol_name": "PS_MIO38_501",
+      "official_name": "PS_MIO38_501",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E14",
+      "symbol_name": "PS_MIO17_501",
+      "official_name": "PS_MIO17_501",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E15",
+      "symbol_name": "VCCO_MIO1_501",
+      "official_name": "VCCO_MIO1_501",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E16",
+      "symbol_name": "PS_MIO31_501",
+      "official_name": "PS_MIO31_501",
+      "x_mm": 4.4,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E17",
+      "symbol_name": "IO_L3P_T0_DQS_AD1P_35",
+      "official_name": "IO_L3P_T0_DQS_AD1P_35",
+      "x_mm": 5.200000000000001,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E18",
+      "symbol_name": "IO_L5P_T0_AD9P_35",
+      "official_name": "IO_L5P_T0_AD9P_35",
+      "x_mm": 6.000000000000002,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E19",
+      "symbol_name": "IO_L5N_T0_AD9N_35",
+      "official_name": "IO_L5N_T0_AD9N_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "E20",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 7.600000000000001,
+      "y_mm": -4.3999999999999995,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F1",
+      "symbol_name": "PS_DDR_DM1_502",
+      "official_name": "PS_DDR_DM1_502",
+      "x_mm": -7.6,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F2",
+      "symbol_name": "PS_DDR_DQS_N1_502",
+      "official_name": "PS_DDR_DQS_N1_502",
+      "x_mm": -6.8,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F3",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -6.0,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F4",
+      "symbol_name": "PS_DDR_A14_502",
+      "official_name": "PS_DDR_A14_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F5",
+      "symbol_name": "PS_DDR_A10_502",
+      "official_name": "PS_DDR_A10_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F6",
+      "symbol_name": "TDO_0",
+      "official_name": "TDO_0",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F7",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -2.799999999999999,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F8",
+      "symbol_name": "VCCPAUX",
+      "official_name": "VCCPAUX",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F9",
+      "symbol_name": "TCK_0",
+      "official_name": "TCK_0",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F10",
+      "symbol_name": "RSVDGND",
+      "official_name": "RSVDGND",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F11",
+      "symbol_name": "VCCBATT_0",
+      "official_name": "VCCBATT_0",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F12",
+      "symbol_name": "PS_MIO35_501",
+      "official_name": "PS_MIO35_501",
+      "x_mm": 1.200000000000001,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F13",
+      "symbol_name": "PS_MIO44_501",
+      "official_name": "PS_MIO44_501",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F14",
+      "symbol_name": "PS_MIO21_501",
+      "official_name": "PS_MIO21_501",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F15",
+      "symbol_name": "PS_MIO25_501",
+      "official_name": "PS_MIO25_501",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F16",
+      "symbol_name": "IO_L6P_T0_35",
+      "official_name": "IO_L6P_T0_35",
+      "x_mm": 4.4,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F17",
+      "symbol_name": "IO_L6N_T0_VREF_35",
+      "official_name": "IO_L6N_T0_VREF_35",
+      "x_mm": 5.200000000000001,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F18",
+      "symbol_name": "VCCO_35",
+      "official_name": "VCCO_35",
+      "x_mm": 6.000000000000002,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F19",
+      "symbol_name": "IO_L15P_T2_DQS_AD12P_35",
+      "official_name": "IO_L15P_T2_DQS_AD12P_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "F20",
+      "symbol_name": "IO_L15N_T2_DQS_AD12N_35",
+      "official_name": "IO_L15N_T2_DQS_AD12N_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -3.5999999999999996,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G1",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -7.6,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G2",
+      "symbol_name": "PS_DDR_DQS_P1_502",
+      "official_name": "PS_DDR_DQS_P1_502",
+      "x_mm": -6.8,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G3",
+      "symbol_name": "PS_DDR_DQ10_502",
+      "official_name": "PS_DDR_DQ10_502",
+      "x_mm": -6.0,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G4",
+      "symbol_name": "PS_DDR_A11_502",
+      "official_name": "PS_DDR_A11_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G5",
+      "symbol_name": "PS_DDR_VRN_502",
+      "official_name": "PS_DDR_VRN_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G6",
+      "symbol_name": "TDI_0",
+      "official_name": "TDI_0",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G7",
+      "symbol_name": "VCCPINT",
+      "official_name": "VCCPINT",
+      "x_mm": -2.799999999999999,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G8",
+      "symbol_name": "VCCPLL",
+      "official_name": "VCCPLL",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G9",
+      "symbol_name": "VCCPAUX",
+      "official_name": "VCCPAUX",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G10",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G11",
+      "symbol_name": "VCCBRAM",
+      "official_name": "VCCBRAM",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G12",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 1.200000000000001,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G13",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G14",
+      "symbol_name": "IO_0_35",
+      "official_name": "IO_0_35",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G15",
+      "symbol_name": "IO_L19N_T3_VREF_35",
+      "official_name": "IO_L19N_T3_VREF_35",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G16",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 4.4,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G17",
+      "symbol_name": "IO_L16P_T2_35",
+      "official_name": "IO_L16P_T2_35",
+      "x_mm": 5.200000000000001,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G18",
+      "symbol_name": "IO_L16N_T2_35",
+      "official_name": "IO_L16N_T2_35",
+      "x_mm": 6.000000000000002,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G19",
+      "symbol_name": "IO_L18P_T2_AD13P_35",
+      "official_name": "IO_L18P_T2_AD13P_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "G20",
+      "symbol_name": "IO_L18N_T2_AD13N_35",
+      "official_name": "IO_L18N_T2_AD13N_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -2.799999999999999,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H1",
+      "symbol_name": "PS_DDR_DQ14_502",
+      "official_name": "PS_DDR_DQ14_502",
+      "x_mm": -7.6,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H2",
+      "symbol_name": "PS_DDR_DQ13_502",
+      "official_name": "PS_DDR_DQ13_502",
+      "x_mm": -6.8,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H3",
+      "symbol_name": "PS_DDR_DQ11_502",
+      "official_name": "PS_DDR_DQ11_502",
+      "x_mm": -6.0,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H4",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H5",
+      "symbol_name": "PS_DDR_VRP_502",
+      "official_name": "PS_DDR_VRP_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H6",
+      "symbol_name": "PS_DDR_VREF0_502",
+      "official_name": "PS_DDR_VREF0_502",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H7",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -2.799999999999999,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H8",
+      "symbol_name": "VCCPAUX",
+      "official_name": "VCCPAUX",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H9",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H10",
+      "symbol_name": "VCCBRAM",
+      "official_name": "VCCBRAM",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H11",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H12",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 1.200000000000001,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H13",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H14",
+      "symbol_name": "VCCO_35",
+      "official_name": "VCCO_35",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H15",
+      "symbol_name": "IO_L19P_T3_35",
+      "official_name": "IO_L19P_T3_35",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H16",
+      "symbol_name": "IO_L13P_T2_MRCC_35",
+      "official_name": "IO_L13P_T2_MRCC_35",
+      "x_mm": 4.4,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H17",
+      "symbol_name": "IO_L13N_T2_MRCC_35",
+      "official_name": "IO_L13N_T2_MRCC_35",
+      "x_mm": 5.200000000000001,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H18",
+      "symbol_name": "IO_L14N_T2_AD4N_SRCC_35",
+      "official_name": "IO_L14N_T2_AD4N_SRCC_35",
+      "x_mm": 6.000000000000002,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H19",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 6.800000000000001,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "H20",
+      "symbol_name": "IO_L17N_T2_AD5N_35",
+      "official_name": "IO_L17N_T2_AD5N_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -1.9999999999999991,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J1",
+      "symbol_name": "PS_DDR_DQ15_502",
+      "official_name": "PS_DDR_DQ15_502",
+      "x_mm": -7.6,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J2",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -6.8,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J3",
+      "symbol_name": "PS_DDR_DQ12_502",
+      "official_name": "PS_DDR_DQ12_502",
+      "x_mm": -6.0,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J4",
+      "symbol_name": "PS_DDR_A9_502",
+      "official_name": "PS_DDR_A9_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J5",
+      "symbol_name": "PS_DDR_BA2_502",
+      "official_name": "PS_DDR_BA2_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J6",
+      "symbol_name": "TMS_0",
+      "official_name": "TMS_0",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J7",
+      "symbol_name": "VCCPINT",
+      "official_name": "VCCPINT",
+      "x_mm": -2.799999999999999,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J8",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J9",
+      "symbol_name": "VCCADC_0",
+      "official_name": "VCCADC_0",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J10",
+      "symbol_name": "GNDADC_0",
+      "official_name": "GNDADC_0",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J11",
+      "symbol_name": "VCCAUX",
+      "official_name": "VCCAUX",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J12",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 1.200000000000001,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J13",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J14",
+      "symbol_name": "IO_L20N_T3_AD6N_35",
+      "official_name": "IO_L20N_T3_AD6N_35",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J15",
+      "symbol_name": "IO_25_35",
+      "official_name": "IO_25_35",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J16",
+      "symbol_name": "IO_L24N_T3_AD15N_35",
+      "official_name": "IO_L24N_T3_AD15N_35",
+      "x_mm": 4.4,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J17",
+      "symbol_name": "VCCO_35",
+      "official_name": "VCCO_35",
+      "x_mm": 5.200000000000001,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J18",
+      "symbol_name": "IO_L14P_T2_AD4P_SRCC_35",
+      "official_name": "IO_L14P_T2_AD4P_SRCC_35",
+      "x_mm": 6.000000000000002,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J19",
+      "symbol_name": "IO_L10N_T1_AD11N_35",
+      "official_name": "IO_L10N_T1_AD11N_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "J20",
+      "symbol_name": "IO_L17P_T2_AD5P_35",
+      "official_name": "IO_L17P_T2_AD5P_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -1.1999999999999993,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K1",
+      "symbol_name": "PS_DDR_A8_502",
+      "official_name": "PS_DDR_A8_502",
+      "x_mm": -7.6,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K2",
+      "symbol_name": "PS_DDR_A1_502",
+      "official_name": "PS_DDR_A1_502",
+      "x_mm": -6.8,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K3",
+      "symbol_name": "PS_DDR_A3_502",
+      "official_name": "PS_DDR_A3_502",
+      "x_mm": -6.0,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K4",
+      "symbol_name": "PS_DDR_A7_502",
+      "official_name": "PS_DDR_A7_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K5",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -4.3999999999999995,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K6",
+      "symbol_name": "VCCO_0",
+      "official_name": "VCCO_0",
+      "x_mm": -3.5999999999999996,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K7",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -2.799999999999999,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K8",
+      "symbol_name": "VCCPAUX",
+      "official_name": "VCCPAUX",
+      "x_mm": -1.9999999999999991,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K9",
+      "symbol_name": "VP_0",
+      "official_name": "VP_0",
+      "x_mm": -1.1999999999999993,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K10",
+      "symbol_name": "VREFN_0",
+      "official_name": "VREFN_0",
+      "x_mm": -0.39999999999999947,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K11",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 0.40000000000000036,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K12",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 1.200000000000001,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K13",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 2.0000000000000018,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K14",
+      "symbol_name": "IO_L20P_T3_AD6P_35",
+      "official_name": "IO_L20P_T3_AD6P_35",
+      "x_mm": 2.8000000000000007,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K15",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 3.6000000000000014,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K16",
+      "symbol_name": "IO_L24P_T3_AD15P_35",
+      "official_name": "IO_L24P_T3_AD15P_35",
+      "x_mm": 4.4,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K17",
+      "symbol_name": "IO_L12P_T1_MRCC_35",
+      "official_name": "IO_L12P_T1_MRCC_35",
+      "x_mm": 5.200000000000001,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K18",
+      "symbol_name": "IO_L12N_T1_MRCC_35",
+      "official_name": "IO_L12N_T1_MRCC_35",
+      "x_mm": 6.000000000000002,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K19",
+      "symbol_name": "IO_L10P_T1_AD11P_35",
+      "official_name": "IO_L10P_T1_AD11P_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "K20",
+      "symbol_name": "VCCO_35",
+      "official_name": "VCCO_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": -0.39999999999999947,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L1",
+      "symbol_name": "PS_DDR_A5_502",
+      "official_name": "PS_DDR_A5_502",
+      "x_mm": -7.6,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L2",
+      "symbol_name": "PS_DDR_CKP_502",
+      "official_name": "PS_DDR_CKP_502",
+      "x_mm": -6.8,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L3",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -6.0,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L4",
+      "symbol_name": "PS_DDR_A6_502",
+      "official_name": "PS_DDR_A6_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L5",
+      "symbol_name": "PS_DDR_BA0_502",
+      "official_name": "PS_DDR_BA0_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L6",
+      "symbol_name": "PROGRAM_B_0",
+      "official_name": "PROGRAM_B_0",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L7",
+      "symbol_name": "VCCPINT",
+      "official_name": "VCCPINT",
+      "x_mm": -2.799999999999999,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L8",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L9",
+      "symbol_name": "VREFP_0",
+      "official_name": "VREFP_0",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L10",
+      "symbol_name": "VN_0",
+      "official_name": "VN_0",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L11",
+      "symbol_name": "VCCAUX",
+      "official_name": "VCCAUX",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L12",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 1.200000000000001,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L13",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L14",
+      "symbol_name": "IO_L22P_T3_AD7P_35",
+      "official_name": "IO_L22P_T3_AD7P_35",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L15",
+      "symbol_name": "IO_L22N_T3_AD7N_35",
+      "official_name": "IO_L22N_T3_AD7N_35",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L16",
+      "symbol_name": "IO_L11P_T1_SRCC_35",
+      "official_name": "IO_L11P_T1_SRCC_35",
+      "x_mm": 4.4,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L17",
+      "symbol_name": "IO_L11N_T1_SRCC_35",
+      "official_name": "IO_L11N_T1_SRCC_35",
+      "x_mm": 5.200000000000001,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L18",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 6.000000000000002,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L19",
+      "symbol_name": "IO_L9P_T1_DQS_AD3P_35",
+      "official_name": "IO_L9P_T1_DQS_AD3P_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "L20",
+      "symbol_name": "IO_L9N_T1_DQS_AD3N_35",
+      "official_name": "IO_L9N_T1_DQS_AD3N_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": 0.40000000000000036,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M1",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -7.6,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M2",
+      "symbol_name": "PS_DDR_CKN_502",
+      "official_name": "PS_DDR_CKN_502",
+      "x_mm": -6.8,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M3",
+      "symbol_name": "PS_DDR_A2_502",
+      "official_name": "PS_DDR_A2_502",
+      "x_mm": -6.0,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M4",
+      "symbol_name": "PS_DDR_A4_502",
+      "official_name": "PS_DDR_A4_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M5",
+      "symbol_name": "PS_DDR_WE_B_502",
+      "official_name": "PS_DDR_WE_B_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M6",
+      "symbol_name": "CFGBVS_0",
+      "official_name": "CFGBVS_0",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M7",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -2.799999999999999,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M8",
+      "symbol_name": "VCCPAUX",
+      "official_name": "VCCPAUX",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M9",
+      "symbol_name": "DXP_0",
+      "official_name": "DXP_0",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M10",
+      "symbol_name": "DXN_0",
+      "official_name": "DXN_0",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M11",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M12",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 1.200000000000001,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M13",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M14",
+      "symbol_name": "IO_L23P_T3_35",
+      "official_name": "IO_L23P_T3_35",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M15",
+      "symbol_name": "IO_L23N_T3_35",
+      "official_name": "IO_L23N_T3_35",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M16",
+      "symbol_name": "VCCO_35",
+      "official_name": "VCCO_35",
+      "x_mm": 4.4,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M17",
+      "symbol_name": "IO_L8P_T1_AD10P_35",
+      "official_name": "IO_L8P_T1_AD10P_35",
+      "x_mm": 5.200000000000001,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M18",
+      "symbol_name": "IO_L8N_T1_AD10N_35",
+      "official_name": "IO_L8N_T1_AD10N_35",
+      "x_mm": 6.000000000000002,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M19",
+      "symbol_name": "IO_L7P_T1_AD2P_35",
+      "official_name": "IO_L7P_T1_AD2P_35",
+      "x_mm": 6.800000000000001,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "M20",
+      "symbol_name": "IO_L7N_T1_AD2N_35",
+      "official_name": "IO_L7N_T1_AD2N_35",
+      "x_mm": 7.600000000000001,
+      "y_mm": 1.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N1",
+      "symbol_name": "PS_DDR_CS_B_502",
+      "official_name": "PS_DDR_CS_B_502",
+      "x_mm": -7.6,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N2",
+      "symbol_name": "PS_DDR_A0_502",
+      "official_name": "PS_DDR_A0_502",
+      "x_mm": -6.8,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N3",
+      "symbol_name": "PS_DDR_CKE_502",
+      "official_name": "PS_DDR_CKE_502",
+      "x_mm": -6.0,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N4",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -5.199999999999999,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N5",
+      "symbol_name": "PS_DDR_ODT_502",
+      "official_name": "PS_DDR_ODT_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N6",
+      "symbol_name": "RSVDVCC3",
+      "official_name": "RSVDVCC3",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N7",
+      "symbol_name": "VCCPINT",
+      "official_name": "VCCPINT",
+      "x_mm": -2.799999999999999,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N8",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N9",
+      "symbol_name": "VCCAUX",
+      "official_name": "VCCAUX",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N10",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N11",
+      "symbol_name": "VCCAUX",
+      "official_name": "VCCAUX",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N12",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 1.200000000000001,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N13",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N14",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N15",
+      "symbol_name": "IO_L21P_T3_DQS_AD14P_35",
+      "official_name": "IO_L21P_T3_DQS_AD14P_35",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N16",
+      "symbol_name": "IO_L21N_T3_DQS_AD14N_35",
+      "official_name": "IO_L21N_T3_DQS_AD14N_35",
+      "x_mm": 4.4,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N17",
+      "symbol_name": "IO_L23P_T3_34",
+      "official_name": "IO_L23P_T3_34",
+      "x_mm": 5.200000000000001,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N18",
+      "symbol_name": "IO_L13P_T2_MRCC_34",
+      "official_name": "IO_L13P_T2_MRCC_34",
+      "x_mm": 6.000000000000002,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N19",
+      "symbol_name": "VCCO_34",
+      "official_name": "VCCO_34",
+      "x_mm": 6.800000000000001,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "N20",
+      "symbol_name": "IO_L14P_T2_SRCC_34",
+      "official_name": "IO_L14P_T2_SRCC_34",
+      "x_mm": 7.600000000000001,
+      "y_mm": 2.0000000000000018,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P1",
+      "symbol_name": "PS_DDR_DQ16_502",
+      "official_name": "PS_DDR_DQ16_502",
+      "x_mm": -7.6,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P2",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -6.8,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P3",
+      "symbol_name": "PS_DDR_DQ17_502",
+      "official_name": "PS_DDR_DQ17_502",
+      "x_mm": -6.0,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P4",
+      "symbol_name": "PS_DDR_RAS_B_502",
+      "official_name": "PS_DDR_RAS_B_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P5",
+      "symbol_name": "PS_DDR_CAS_B_502",
+      "official_name": "PS_DDR_CAS_B_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P6",
+      "symbol_name": "PS_DDR_VREF1_502",
+      "official_name": "PS_DDR_VREF1_502",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P7",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -2.799999999999999,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P8",
+      "symbol_name": "VCCPINT",
+      "official_name": "VCCPINT",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P9",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P10",
+      "symbol_name": "VCCAUX",
+      "official_name": "VCCAUX",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P11",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P12",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 1.200000000000001,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P13",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P14",
+      "symbol_name": "IO_L6P_T0_34",
+      "official_name": "IO_L6P_T0_34",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P15",
+      "symbol_name": "IO_L24P_T3_34",
+      "official_name": "IO_L24P_T3_34",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P16",
+      "symbol_name": "IO_L24N_T3_34",
+      "official_name": "IO_L24N_T3_34",
+      "x_mm": 4.4,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P17",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 5.200000000000001,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P18",
+      "symbol_name": "IO_L23N_T3_34",
+      "official_name": "IO_L23N_T3_34",
+      "x_mm": 6.000000000000002,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P19",
+      "symbol_name": "IO_L13N_T2_MRCC_34",
+      "official_name": "IO_L13N_T2_MRCC_34",
+      "x_mm": 6.800000000000001,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "P20",
+      "symbol_name": "IO_L14N_T2_SRCC_34",
+      "official_name": "IO_L14N_T2_SRCC_34",
+      "x_mm": 7.600000000000001,
+      "y_mm": 2.8000000000000007,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R1",
+      "symbol_name": "PS_DDR_DQ19_502",
+      "official_name": "PS_DDR_DQ19_502",
+      "x_mm": -7.6,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R2",
+      "symbol_name": "PS_DDR_DQS_P2_502",
+      "official_name": "PS_DDR_DQS_P2_502",
+      "x_mm": -6.8,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R3",
+      "symbol_name": "PS_DDR_DQ18_502",
+      "official_name": "PS_DDR_DQ18_502",
+      "x_mm": -6.0,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R4",
+      "symbol_name": "PS_DDR_BA1_502",
+      "official_name": "PS_DDR_BA1_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R5",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R6",
+      "symbol_name": "RSVDVCC2",
+      "official_name": "RSVDVCC2",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R7",
+      "symbol_name": "VCCPINT",
+      "official_name": "VCCPINT",
+      "x_mm": -2.799999999999999,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R8",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R9",
+      "symbol_name": "VCCAUX",
+      "official_name": "VCCAUX",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R10",
+      "symbol_name": "INIT_B_0",
+      "official_name": "INIT_B_0",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R11",
+      "symbol_name": "DONE_0",
+      "official_name": "DONE_0",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R12",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 1.200000000000001,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R13",
+      "symbol_name": "VCCINT",
+      "official_name": "VCCINT",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R14",
+      "symbol_name": "IO_L6N_T0_VREF_34",
+      "official_name": "IO_L6N_T0_VREF_34",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R15",
+      "symbol_name": "VCCO_34",
+      "official_name": "VCCO_34",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R16",
+      "symbol_name": "IO_L19P_T3_34",
+      "official_name": "IO_L19P_T3_34",
+      "x_mm": 4.4,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R17",
+      "symbol_name": "IO_L19N_T3_VREF_34",
+      "official_name": "IO_L19N_T3_VREF_34",
+      "x_mm": 5.200000000000001,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R18",
+      "symbol_name": "IO_L20N_T3_34",
+      "official_name": "IO_L20N_T3_34",
+      "x_mm": 6.000000000000002,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R19",
+      "symbol_name": "IO_0_34",
+      "official_name": "IO_0_34",
+      "x_mm": 6.800000000000001,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "R20",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 7.600000000000001,
+      "y_mm": 3.6000000000000014,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T1",
+      "symbol_name": "PS_DDR_DM2_502",
+      "official_name": "PS_DDR_DM2_502",
+      "x_mm": -7.6,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T2",
+      "symbol_name": "PS_DDR_DQS_N2_502",
+      "official_name": "PS_DDR_DQS_N2_502",
+      "x_mm": -6.8,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T3",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -6.0,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T4",
+      "symbol_name": "PS_DDR_DQ20_502",
+      "official_name": "PS_DDR_DQ20_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T5",
+      "symbol_name": "IO_L19P_T3_13",
+      "official_name": "IO_L19P_T3_13",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T6",
+      "symbol_name": "RSVDVCC1",
+      "official_name": "RSVDVCC1",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T7",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -2.799999999999999,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T8",
+      "symbol_name": "VCCO_13",
+      "official_name": "VCCO_13",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T9",
+      "symbol_name": "IO_L12P_T1_MRCC_13",
+      "official_name": "IO_L12P_T1_MRCC_13",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T10",
+      "symbol_name": "IO_L1N_T0_34",
+      "official_name": "IO_L1N_T0_34",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T11",
+      "symbol_name": "IO_L1P_T0_34",
+      "official_name": "IO_L1P_T0_34",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T12",
+      "symbol_name": "IO_L2P_T0_34",
+      "official_name": "IO_L2P_T0_34",
+      "x_mm": 1.200000000000001,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T13",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T14",
+      "symbol_name": "IO_L5P_T0_34",
+      "official_name": "IO_L5P_T0_34",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T15",
+      "symbol_name": "IO_L5N_T0_34",
+      "official_name": "IO_L5N_T0_34",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T16",
+      "symbol_name": "IO_L9P_T1_DQS_34",
+      "official_name": "IO_L9P_T1_DQS_34",
+      "x_mm": 4.4,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T17",
+      "symbol_name": "IO_L20P_T3_34",
+      "official_name": "IO_L20P_T3_34",
+      "x_mm": 5.200000000000001,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T18",
+      "symbol_name": "VCCO_34",
+      "official_name": "VCCO_34",
+      "x_mm": 6.000000000000002,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T19",
+      "symbol_name": "IO_25_34",
+      "official_name": "IO_25_34",
+      "x_mm": 6.800000000000001,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "T20",
+      "symbol_name": "IO_L15P_T2_DQS_34",
+      "official_name": "IO_L15P_T2_DQS_34",
+      "x_mm": 7.600000000000001,
+      "y_mm": 4.4,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U1",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -7.6,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U2",
+      "symbol_name": "PS_DDR_DQ22_502",
+      "official_name": "PS_DDR_DQ22_502",
+      "x_mm": -6.8,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U3",
+      "symbol_name": "PS_DDR_DQ23_502",
+      "official_name": "PS_DDR_DQ23_502",
+      "x_mm": -6.0,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U4",
+      "symbol_name": "PS_DDR_DQ21_502",
+      "official_name": "PS_DDR_DQ21_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U5",
+      "symbol_name": "IO_L19N_T3_VREF_13",
+      "official_name": "IO_L19N_T3_VREF_13",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U6",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U7",
+      "symbol_name": "IO_L11P_T1_SRCC_13",
+      "official_name": "IO_L11P_T1_SRCC_13",
+      "x_mm": -2.799999999999999,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U8",
+      "symbol_name": "IO_L17N_T2_13",
+      "official_name": "IO_L17N_T2_13",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U9",
+      "symbol_name": "IO_L17P_T2_13",
+      "official_name": "IO_L17P_T2_13",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U10",
+      "symbol_name": "IO_L12N_T1_MRCC_13",
+      "official_name": "IO_L12N_T1_MRCC_13",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U11",
+      "symbol_name": "VCCO_13",
+      "official_name": "VCCO_13",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U12",
+      "symbol_name": "IO_L2N_T0_34",
+      "official_name": "IO_L2N_T0_34",
+      "x_mm": 1.200000000000001,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U13",
+      "symbol_name": "IO_L3P_T0_DQS_PUDC_B_34",
+      "official_name": "IO_L3P_T0_DQS_PUDC_B_34",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U14",
+      "symbol_name": "IO_L11P_T1_SRCC_34",
+      "official_name": "IO_L11P_T1_SRCC_34",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U15",
+      "symbol_name": "IO_L11N_T1_SRCC_34",
+      "official_name": "IO_L11N_T1_SRCC_34",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U16",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 4.4,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U17",
+      "symbol_name": "IO_L9N_T1_DQS_34",
+      "official_name": "IO_L9N_T1_DQS_34",
+      "x_mm": 5.200000000000001,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U18",
+      "symbol_name": "IO_L12P_T1_MRCC_34",
+      "official_name": "IO_L12P_T1_MRCC_34",
+      "x_mm": 6.000000000000002,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U19",
+      "symbol_name": "IO_L12N_T1_MRCC_34",
+      "official_name": "IO_L12N_T1_MRCC_34",
+      "x_mm": 6.800000000000001,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "U20",
+      "symbol_name": "IO_L15N_T2_DQS_34",
+      "official_name": "IO_L15N_T2_DQS_34",
+      "x_mm": 7.600000000000001,
+      "y_mm": 5.200000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V1",
+      "symbol_name": "PS_DDR_DQ24_502",
+      "official_name": "PS_DDR_DQ24_502",
+      "x_mm": -7.6,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V2",
+      "symbol_name": "PS_DDR_DQ30_502",
+      "official_name": "PS_DDR_DQ30_502",
+      "x_mm": -6.8,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V3",
+      "symbol_name": "PS_DDR_DQ31_502",
+      "official_name": "PS_DDR_DQ31_502",
+      "x_mm": -6.0,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V4",
+      "symbol_name": "VCCO_DDR_502",
+      "official_name": "VCCO_DDR_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V5",
+      "symbol_name": "IO_L6N_T0_VREF_13",
+      "official_name": "IO_L6N_T0_VREF_13",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V6",
+      "symbol_name": "IO_L22P_T3_13",
+      "official_name": "IO_L22P_T3_13",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V7",
+      "symbol_name": "IO_L11N_T1_SRCC_13",
+      "official_name": "IO_L11N_T1_SRCC_13",
+      "x_mm": -2.799999999999999,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V8",
+      "symbol_name": "IO_L15P_T2_DQS_13",
+      "official_name": "IO_L15P_T2_DQS_13",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V9",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V10",
+      "symbol_name": "IO_L21N_T3_DQS_13",
+      "official_name": "IO_L21N_T3_DQS_13",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V11",
+      "symbol_name": "IO_L21P_T3_DQS_13",
+      "official_name": "IO_L21P_T3_DQS_13",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V12",
+      "symbol_name": "IO_L4P_T0_34",
+      "official_name": "IO_L4P_T0_34",
+      "x_mm": 1.200000000000001,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V13",
+      "symbol_name": "IO_L3N_T0_DQS_34",
+      "official_name": "IO_L3N_T0_DQS_34",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V14",
+      "symbol_name": "VCCO_34",
+      "official_name": "VCCO_34",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V15",
+      "symbol_name": "IO_L10P_T1_34",
+      "official_name": "IO_L10P_T1_34",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V16",
+      "symbol_name": "IO_L18P_T2_34",
+      "official_name": "IO_L18P_T2_34",
+      "x_mm": 4.4,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V17",
+      "symbol_name": "IO_L21P_T3_DQS_34",
+      "official_name": "IO_L21P_T3_DQS_34",
+      "x_mm": 5.200000000000001,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V18",
+      "symbol_name": "IO_L21N_T3_DQS_34",
+      "official_name": "IO_L21N_T3_DQS_34",
+      "x_mm": 6.000000000000002,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V19",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 6.800000000000001,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "V20",
+      "symbol_name": "IO_L16P_T2_34",
+      "official_name": "IO_L16P_T2_34",
+      "x_mm": 7.600000000000001,
+      "y_mm": 6.000000000000002,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W1",
+      "symbol_name": "PS_DDR_DQ26_502",
+      "official_name": "PS_DDR_DQ26_502",
+      "x_mm": -7.6,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W2",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -6.8,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W3",
+      "symbol_name": "PS_DDR_DQ29_502",
+      "official_name": "PS_DDR_DQ29_502",
+      "x_mm": -6.0,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W4",
+      "symbol_name": "PS_DDR_DQS_N3_502",
+      "official_name": "PS_DDR_DQS_N3_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W5",
+      "symbol_name": "PS_DDR_DQS_P3_502",
+      "official_name": "PS_DDR_DQS_P3_502",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W6",
+      "symbol_name": "IO_L22N_T3_13",
+      "official_name": "IO_L22N_T3_13",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W7",
+      "symbol_name": "VCCO_13",
+      "official_name": "VCCO_13",
+      "x_mm": -2.799999999999999,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W8",
+      "symbol_name": "IO_L15N_T2_DQS_13",
+      "official_name": "IO_L15N_T2_DQS_13",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W9",
+      "symbol_name": "IO_L16N_T2_13",
+      "official_name": "IO_L16N_T2_13",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W10",
+      "symbol_name": "IO_L16P_T2_13",
+      "official_name": "IO_L16P_T2_13",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W11",
+      "symbol_name": "IO_L18P_T2_13",
+      "official_name": "IO_L18P_T2_13",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W12",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 1.200000000000001,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W13",
+      "symbol_name": "IO_L4N_T0_34",
+      "official_name": "IO_L4N_T0_34",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W14",
+      "symbol_name": "IO_L8P_T1_34",
+      "official_name": "IO_L8P_T1_34",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W15",
+      "symbol_name": "IO_L10N_T1_34",
+      "official_name": "IO_L10N_T1_34",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W16",
+      "symbol_name": "IO_L18N_T2_34",
+      "official_name": "IO_L18N_T2_34",
+      "x_mm": 4.4,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W17",
+      "symbol_name": "VCCO_34",
+      "official_name": "VCCO_34",
+      "x_mm": 5.200000000000001,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W18",
+      "symbol_name": "IO_L22P_T3_34",
+      "official_name": "IO_L22P_T3_34",
+      "x_mm": 6.000000000000002,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W19",
+      "symbol_name": "IO_L22N_T3_34",
+      "official_name": "IO_L22N_T3_34",
+      "x_mm": 6.800000000000001,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "W20",
+      "symbol_name": "IO_L16N_T2_34",
+      "official_name": "IO_L16N_T2_34",
+      "x_mm": 7.600000000000001,
+      "y_mm": 6.800000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y1",
+      "symbol_name": "PS_DDR_DM3_502",
+      "official_name": "PS_DDR_DM3_502",
+      "x_mm": -7.6,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y2",
+      "symbol_name": "PS_DDR_DQ28_502",
+      "official_name": "PS_DDR_DQ28_502",
+      "x_mm": -6.8,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y3",
+      "symbol_name": "PS_DDR_DQ25_502",
+      "official_name": "PS_DDR_DQ25_502",
+      "x_mm": -6.0,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y4",
+      "symbol_name": "PS_DDR_DQ27_502",
+      "official_name": "PS_DDR_DQ27_502",
+      "x_mm": -5.199999999999999,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y5",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": -4.3999999999999995,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y6",
+      "symbol_name": "IO_L13N_T2_MRCC_13",
+      "official_name": "IO_L13N_T2_MRCC_13",
+      "x_mm": -3.5999999999999996,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y7",
+      "symbol_name": "IO_L13P_T2_MRCC_13",
+      "official_name": "IO_L13P_T2_MRCC_13",
+      "x_mm": -2.799999999999999,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y8",
+      "symbol_name": "IO_L14N_T2_SRCC_13",
+      "official_name": "IO_L14N_T2_SRCC_13",
+      "x_mm": -1.9999999999999991,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y9",
+      "symbol_name": "IO_L14P_T2_SRCC_13",
+      "official_name": "IO_L14P_T2_SRCC_13",
+      "x_mm": -1.1999999999999993,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y10",
+      "symbol_name": "VCCO_13",
+      "official_name": "VCCO_13",
+      "x_mm": -0.39999999999999947,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y11",
+      "symbol_name": "IO_L18N_T2_13",
+      "official_name": "IO_L18N_T2_13",
+      "x_mm": 0.40000000000000036,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y12",
+      "symbol_name": "IO_L20P_T3_13",
+      "official_name": "IO_L20P_T3_13",
+      "x_mm": 1.200000000000001,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y13",
+      "symbol_name": "IO_L20N_T3_13",
+      "official_name": "IO_L20N_T3_13",
+      "x_mm": 2.0000000000000018,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y14",
+      "symbol_name": "IO_L8N_T1_34",
+      "official_name": "IO_L8N_T1_34",
+      "x_mm": 2.8000000000000007,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y15",
+      "symbol_name": "GND",
+      "official_name": "GND",
+      "x_mm": 3.6000000000000014,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y16",
+      "symbol_name": "IO_L7P_T1_34",
+      "official_name": "IO_L7P_T1_34",
+      "x_mm": 4.4,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y17",
+      "symbol_name": "IO_L7N_T1_34",
+      "official_name": "IO_L7N_T1_34",
+      "x_mm": 5.200000000000001,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y18",
+      "symbol_name": "IO_L17P_T2_34",
+      "official_name": "IO_L17P_T2_34",
+      "x_mm": 6.000000000000002,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y19",
+      "symbol_name": "IO_L17N_T2_34",
+      "official_name": "IO_L17N_T2_34",
+      "x_mm": 6.800000000000001,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    },
+    {
+      "ball": "Y20",
+      "symbol_name": "VCCO_34",
+      "official_name": "VCCO_34",
+      "x_mm": 7.600000000000001,
+      "y_mm": 7.600000000000001,
+      "pad_mm": 0.4,
+      "match": true
+    }
+  ],
+  "assembly_review": "Courtyard clearance is KiCad policy; stencil, fab capabilities and assembly review still required"
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/C_0402_1005Metric.kicad_mod",
+    "sha256": "88232454c8ab84afbcda21beeeccc8a2b0b745b15c0515a83e3d56ff9be2d412"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/C_0603_1608Metric.kicad_mod",
+    "sha256": "86a101f1dbc512aa9a73532f4b837db141edd5bded65094b0d13dca3fc3f6c68"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/LQFP-64_10x10mm_P0.5mm.kicad_mod",
+    "sha256": "8c5089af35fda558013ffdf100c93266381a1cef7bab0a280b62db29e392d082"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm.kicad_mod",
+    "sha256": "bc271bf9006e503efc8cb102c2f1aca9a61aec60b3037cfbb326d81ba17d8b37"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/QFN-32-1EP_5x5mm_P0.5mm_EP3.3x3.3mm.kicad_mod",
+    "sha256": "375a7f46b5b6d75f51a8339dac6100b4e87d93d3dc23aa5f1223ee18f3bff8c0"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/QFN40P700X700X100-57N.kicad_mod",
+    "sha256": "27ef3a24606b4b7b9ee3ca00f0c3714c2c0229380964f193c1bd13f6c78099c0"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/R_0402_1005Metric.kicad_mod",
+    "sha256": "3d0936db48c6ab489699460947c0404419ffeb7b715a627460c54e101212ce02"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/SOT-23-6.kicad_mod",
+    "sha256": "84743605d3330f6c4825d699837b02d3db0b862006bc4e2d57ee55f55eec54a0"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm.kicad_mod",
+    "sha256": "6f22237d058e0b911e3e79d8d12314f5192a7b4f0c6a920c55f6b4b9279f6170"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm.kicad_mod",
+    "sha256": "aaed7e7a9d31de6c22cf9674f71a4f4920889293edf41bb6208160643ed088b9"
+  },
+  {
+    "path": "hardware/libraries/footprints/RPU_USB.pretty/USB_C_Receptacle_Amphenol_12401548E4-2A.kicad_mod",
+    "sha256": "3f4eb402bd33d81c3d53b675b1acb830731798124acb5e75df87bb83914ad8bb"
+  }
+]

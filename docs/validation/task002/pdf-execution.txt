@@ -1,0 +1,4 @@
+COMMAND: kicad-cli sch export pdf --output docs/validation/task002/RPU-D1-schematic-review.pdf hardware/RPU-1.kicad_sch
+EXIT: 0
+Plotted to 'docs/validation/task002/RPU-D1-schematic-review.pdf'.
+Done.
