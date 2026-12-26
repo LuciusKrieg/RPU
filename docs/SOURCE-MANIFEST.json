@@ -1,0 +1,557 @@
+{
+  "created_at": "2026-12-16T07:34:23.882496+00:00",
+  "summary": {
+    "downloaded": 10,
+    "existing": 23,
+    "manual": 4,
+    "failed": 1
+  },
+  "integrity_check": "PDF header and EOF only; title, revision and technical content require independent review",
+  "documents": [
+    {
+      "file": "AMD/DS187_XC7Z010_XC7Z020.pdf",
+      "candidates": [
+        "https://docs.amd.com/api/khub/documents/uaBd8Qxmf_K1~~tiVnOxrw/content",
+        "https://docs.amd.com/v/u/en-US/ds187-XC7Z010-XC7Z020-Data-Sheet"
+      ],
+      "manual_url": "https://docs.amd.com/v/u/en-US/ds187-XC7Z010-XC7Z020-Data-Sheet",
+      "note": "Check publication/revision against the official document page.",
+      "status": "existing",
+      "errors": [],
+      "bytes": 2630458,
+      "sha256": "61e245380c01d2b9cc1350d529265d185e04c1c0379b0fdb3adcba76585c8dac",
+      "source_url": "https://docs.amd.com/api/khub/documents/uaBd8Qxmf_K1~~tiVnOxrw/content",
+      "requested_url": "https://docs.amd.com/api/khub/documents/uaBd8Qxmf_K1~~tiVnOxrw/content",
+      "retrieved_at": "2026-12-16T07:27:35.578359+00:00"
+    },
+    {
+      "file": "AMD/DS190_Zynq_7000_Overview.pdf",
+      "candidates": [
+        "https://www.mouser.com/datasheet/2/903/ds190-Zynq-7000-Overview-1595492.pdf"
+      ],
+      "manual_url": "https://docs.amd.com/v/u/en-US/ds190-Zynq-7000-Overview",
+      "note": "Mouser-hosted Xilinx DS190 v1.11.1 (2018).",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 701073,
+      "sha256": "974a2cacb0dba9ca829052159446808828384ff8ec5abafad9b9e0772ebbe43a",
+      "source_url": "https://www.mouser.com/datasheet/2/903/ds190-Zynq-7000-Overview-1595492.pdf",
+      "requested_url": "https://www.mouser.com/datasheet/2/903/ds190-Zynq-7000-Overview-1595492.pdf",
+      "retrieved_at": "2026-12-16T07:34:18.416327+00:00"
+    },
+    {
+      "file": "AMD/UG471_7Series_SelectIO.pdf",
+      "candidates": [
+        "https://docs.amd.com/api/khub/documents/IbGcnPFe6eF19RHma_Y~IA/content"
+      ],
+      "manual_url": "https://docs.amd.com/api/khub/documents/IbGcnPFe6eF19RHma_Y~IA/content",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 7832444,
+      "sha256": "187298d2c8072595f00e433fab42082c0ced0ae0e2fd60599188d1cc9dc5788e",
+      "source_url": "https://docs.amd.com/api/khub/documents/IbGcnPFe6eF19RHma_Y~IA/content",
+      "requested_url": "https://docs.amd.com/api/khub/documents/IbGcnPFe6eF19RHma_Y~IA/content",
+      "retrieved_at": "2026-12-16T07:27:37.185080+00:00"
+    },
+    {
+      "file": "AMD/UG585_Zynq_7000_TRM.pdf",
+      "candidates": [
+        "https://levent.tc/files/courses/soc_design/files/ug585-Zynq-7000-TRM.pdf"
+      ],
+      "manual_url": "https://docs.amd.com/r/en-US/ug585-zynq-7000-SoC-TRM",
+      "note": "Course-hosted UG585 v1.13 (2021); AMD v1.15 is newer. Verify and replace with official latest if needed.",
+      "status": "failed",
+      "errors": [
+        "https://levent.tc/files/courses/soc_design/files/ug585-Zynq-7000-TRM.pdf: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'levent.tc'. (_ssl.c:1029)>",
+        "https://levent.tc/files/courses/soc_design/files/ug585-Zynq-7000-TRM.pdf: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'levent.tc'. (_ssl.c:1029)>"
+      ]
+    },
+    {
+      "file": "AMD/UG865_Zynq_7000_Pkg_Pinout.pdf",
+      "candidates": [
+        "https://docs.amd.com/api/khub/documents/kOAtMqkVamwUDaIfCXO91A/content"
+      ],
+      "manual_url": "https://docs.amd.com/v/u/en-US/ug865-Zynq-7000-Pkg-Pinout",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 7865510,
+      "sha256": "582c7df66888d97b1bce1fd6afaa5e007b30b0e2c73e985e1c2904fb870f8610",
+      "source_url": "https://docs.amd.com/api/khub/documents/kOAtMqkVamwUDaIfCXO91A/content",
+      "requested_url": "https://docs.amd.com/api/khub/documents/kOAtMqkVamwUDaIfCXO91A/content",
+      "retrieved_at": "2026-12-16T07:27:34.983761+00:00"
+    },
+    {
+      "file": "AMD/UG908_Programming_and_Debugging.pdf",
+      "candidates": [],
+      "manual_url": "https://docs.amd.com/r/en-US/ug908-vivado-programming-debugging",
+      "note": "Export PDF matching Vivado version; read Programming FTDI Devices.",
+      "status": "manual",
+      "errors": []
+    },
+    {
+      "file": "AMD/UG933_Zynq_7000_PCB.pdf",
+      "candidates": [
+        "https://docs.amd.com/api/khub/documents/emfVNNoDnc5paYCtwGzwPg/content"
+      ],
+      "manual_url": "https://docs.amd.com/v/u/en-US/ug933-Zynq-7000-PCB",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 2949829,
+      "sha256": "6fde2b63f9e2a084f148be6318214bcd76457383d9831313707caf631dbd5d47",
+      "source_url": "https://docs.amd.com/api/khub/documents/emfVNNoDnc5paYCtwGzwPg/content",
+      "requested_url": "https://docs.amd.com/api/khub/documents/emfVNNoDnc5paYCtwGzwPg/content",
+      "retrieved_at": "2026-12-16T07:27:34.309489+00:00"
+    },
+    {
+      "file": "Analog_Devices/AD9364_Datasheet.pdf",
+      "candidates": [
+        "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9364.pdf"
+      ],
+      "manual_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9364.pdf",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 592227,
+      "sha256": "f4bfe46c00beb62c141c98f395e933d1f49412ad203d0a94e66bc9186dda571b",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9364.pdf",
+      "requested_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/AD9364.pdf",
+      "retrieved_at": "2026-12-16T07:27:36.122436+00:00"
+    },
+    {
+      "file": "Analog_Devices/AD936x_Documentation_Errata.pdf",
+      "candidates": [],
+      "manual_url": "https://ez.analog.com/rf/wide-band-rf-transceivers/design-support/a/documents/DO26512/ad936x-documentation-changes",
+      "note": "HTML errata; optionally print to PDF.",
+      "status": "manual",
+      "errors": []
+    },
+    {
+      "file": "Analog_Devices/ADRV9364_Z7020_Schematic.pdf",
+      "candidates": [
+        "https://wiki.analog.com/_media/resources/eval/user-guides/adrv936x_rfsom/adrv9364-z7020_revd-1.pdf"
+      ],
+      "manual_url": "https://wiki.analog.com/resources/eval/user-guides/adrv936x_rfsom/hardware",
+      "note": "Check schematic title-block revision and errata.",
+      "status": "existing",
+      "errors": [],
+      "bytes": 1607588,
+      "sha256": "e00b1708b0f5dc9364172b8bb5bd94b0ada61a746e12996d0fc9c71ea319249f",
+      "source_url": "https://wiki.analog.com/_media/resources/eval/user-guides/adrv936x_rfsom/adrv9364-z7020_revd-1.pdf",
+      "requested_url": "https://wiki.analog.com/_media/resources/eval/user-guides/adrv936x_rfsom/adrv9364-z7020_revd-1.pdf",
+      "retrieved_at": "2026-12-16T07:27:37.276763+00:00"
+    },
+    {
+      "file": "Analog_Devices/UG672_AD9364_Register_Map.pdf",
+      "candidates": [
+        "https://www.analog.com/media/cn/technical-documentation/user-guides/ad9364_register_map_reference_manual_ug-672.pdf"
+      ],
+      "manual_url": "https://www.analog.com/en/lp/001/integrated-rf-agile-transceiver-design-resources.html",
+      "note": "ADI official PDF, Rev 0; read published AD936x errata.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 924041,
+      "sha256": "908f4e8a8843e241c9258618d4b0b3fa5220072699ca8cb74477aaf978f3fb20",
+      "source_url": "https://www.analog.com/media/cn/technical-documentation/user-guides/ad9364_register_map_reference_manual_ug-672.pdf",
+      "requested_url": "https://www.analog.com/media/cn/technical-documentation/user-guides/ad9364_register_map_reference_manual_ug-672.pdf",
+      "retrieved_at": "2026-12-16T07:34:18.189836+00:00"
+    },
+    {
+      "file": "Analog_Devices/UG673_AD9364_Reference_Manual.pdf",
+      "candidates": [
+        "https://www.analog.com/media/cn/technical-documentation/user-guides/ad9364_reference_manual_ug-673.pdf"
+      ],
+      "manual_url": "https://www.analog.com/en/lp/001/integrated-rf-agile-transceiver-design-resources.html",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 2098968,
+      "sha256": "dfb51b39474d6cee95b7ff09abfa9d21d91ce0af17463243e54ad0ec7e6f1f12",
+      "source_url": "https://www.analog.com/media/cn/technical-documentation/user-guides/ad9364_reference_manual_ug-673.pdf",
+      "requested_url": "https://www.analog.com/media/cn/technical-documentation/user-guides/ad9364_reference_manual_ug-673.pdf",
+      "retrieved_at": "2026-12-16T07:27:36.287196+00:00"
+    },
+    {
+      "file": "FTDI/FT2232H/AN108_MPSSE_Command_Processor.pdf",
+      "candidates": [
+        "https://ftdichip.cn/Support/Documents/AppNotes/AN_108_Command_Processor_for_MPSSE_and_MCU_Host_Bus_Emulation_Modes.pdf",
+        "https://courses.cs.washington.edu/courses/cse466/10wi/labs/l4/an108.pdf"
+      ],
+      "manual_url": "https://ftdichip.com/wp-content/uploads/2020/08/AN_108_Command_Processor_for_MPSSE_and_MCU_Host_Bus_Emulation_Modes.pdf",
+      "note": "Prefer FTDI regional site; university copy may be older.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 398509,
+      "sha256": "328dc52a180521c1a1af152d860fc138e55212d3e7a260e4f8b99380b3eac915",
+      "source_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_108_Command_Processor_for_MPSSE_and_MCU_Host_Bus_Emulation_Modes.pdf",
+      "requested_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_108_Command_Processor_for_MPSSE_and_MCU_Host_Bus_Emulation_Modes.pdf",
+      "retrieved_at": "2026-12-16T07:34:22.776385+00:00"
+    },
+    {
+      "file": "FTDI/FT2232H/AN124_FT_PROG.pdf",
+      "candidates": [
+        "https://ftdichip.cn/Support/Documents/AppNotes/AN_124_User_Guide_For_FT_PROG.pdf"
+      ],
+      "manual_url": "https://ftdichip.com/document/application-notes/",
+      "note": "FTDI regional documentation site.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 1119590,
+      "sha256": "b3310641ef0de678554f6671690bda97d7abf2174933dd413cc7d5c4472092e2",
+      "source_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_124_User_Guide_For_FT_PROG.pdf",
+      "requested_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_124_User_Guide_For_FT_PROG.pdf",
+      "retrieved_at": "2026-12-16T07:34:23.085891+00:00"
+    },
+    {
+      "file": "FTDI/FT2232H/AN135_MPSSE_Basics.pdf",
+      "candidates": [
+        "https://ftdichip.cn/Support/Documents/AppNotes/AN_135_MPSSE_Basics.pdf"
+      ],
+      "manual_url": "https://ftdichip.com/document/application-notes/",
+      "note": "FTDI regional documentation site.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 697492,
+      "sha256": "5e9ce52c6818c6e19c754f42c3bf7472936b258519f456f3d5caaf3daa4637dd",
+      "source_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_135_MPSSE_Basics.pdf",
+      "requested_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_135_MPSSE_Basics.pdf",
+      "retrieved_at": "2026-12-16T07:34:23.524235+00:00"
+    },
+    {
+      "file": "FTDI/FT2232H/FT2232H_Datasheet.pdf",
+      "candidates": [
+        "https://www.mouser.com/datasheet/2/163/DS_FT2232H-1621240.pdf"
+      ],
+      "manual_url": "https://ftdichip.com/",
+      "note": "Mouser-hosted version 2.6. Check against v2.7/current FTDI revision before sign-off.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 2143554,
+      "sha256": "934ac334fb8a95b820ba0378c36249c520650f7ee47d118111568709292ee22a",
+      "source_url": "https://www.mouser.com/datasheet/2/163/DS_FT2232H-1621240.pdf",
+      "requested_url": "https://www.mouser.com/datasheet/2/163/DS_FT2232H-1621240.pdf",
+      "retrieved_at": "2026-12-16T07:34:20.879787+00:00"
+    },
+    {
+      "file": "FTDI/FT601/AN376_Xilinx_FPGA_FIFO_Master.pdf",
+      "candidates": [
+        "https://ftdichip.cn/Support/Documents/AppNotes/AN_376%20Xilinx%20FPGA%20FIFO%20master%20Programming%20Guide.pdf"
+      ],
+      "manual_url": "https://ftdichip.com/wp-content/uploads/2020/07/AN_376-Xilinx-FPGA-FIFO-master-Programming-Guide.pdf",
+      "note": "FTDI regional documentation site.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 1674815,
+      "sha256": "7b98ddee1b90068fb9f0d8bc1d224b453c9c3e56c156ef4a5864f83b9c932893",
+      "source_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_376%20Xilinx%20FPGA%20FIFO%20master%20Programming%20Guide.pdf",
+      "requested_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_376%20Xilinx%20FPGA%20FIFO%20master%20Programming%20Guide.pdf",
+      "retrieved_at": "2026-12-16T07:34:21.453155+00:00"
+    },
+    {
+      "file": "FTDI/FT601/AN412_FT600_FT601_Integration.pdf",
+      "candidates": [
+        "https://ftdichip.cn/Support/Documents/AppNotes/AN_412_FT600_FT601%20USB%20Bridge%20chips%20Integration.pdf",
+        "https://datasheet.datasheetarchive.com/originals/crawler/ftdichip.com/47ca177981a83b8bbb5b935e6a5ed142.pdf"
+      ],
+      "manual_url": "https://ftdichip.com/wp-content/uploads/2020/08/AN_412_FT600_FT601-USB-Bridge-chips-Integration.pdf",
+      "note": "Prefer FTDI regional site; archive is a third-party copy.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 480454,
+      "sha256": "21982362a61dbfae6679ebf66253a93a9774c6add9e8bf2bb5f6745c0016b92e",
+      "source_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_412_FT600_FT601%20USB%20Bridge%20chips%20Integration.pdf",
+      "requested_url": "https://ftdichip.cn/Support/Documents/AppNotes/AN_412_FT600_FT601%20USB%20Bridge%20chips%20Integration.pdf",
+      "retrieved_at": "2026-12-16T07:34:21.011406+00:00"
+    },
+    {
+      "file": "FTDI/FT601/AN430_FT60X_PCB_Layout.pdf",
+      "candidates": [],
+      "manual_url": "https://ftdichip.com/wp-content/uploads/2020/08/AN_430-FT60X-PCB-Layout-Guidelines.pdf",
+      "note": "No reliable alternate PDF found. Official server responded HTTP 403 in prior run. Download normally in browser if available; do not substitute another document.",
+      "status": "manual",
+      "errors": []
+    },
+    {
+      "file": "FTDI/FT601/FT600Q_FT601Q_Datasheet.pdf",
+      "candidates": [
+        "https://www.mouser.com/datasheet/2/163/DS_FT600Q-FT601Q_IC_Datasheet-1078787.pdf"
+      ],
+      "manual_url": "https://ftdichip.com/wp-content/uploads/2024/11/DS_FT600Q-FT601Q-IC-Datasheet.pdf",
+      "note": "Mouser-hosted FTDI datasheet v1.05. Check latest errata and revision.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 1675937,
+      "sha256": "004cbc72d9d4739fc77135e5f27d91b3ccb3b7c06c3566301901d5511ffd0bdf",
+      "source_url": "https://www.mouser.com/datasheet/2/163/DS_FT600Q-FT601Q_IC_Datasheet-1078787.pdf",
+      "requested_url": "https://www.mouser.com/datasheet/2/163/DS_FT600Q-FT601Q_IC_Datasheet-1078787.pdf",
+      "retrieved_at": "2026-12-16T07:34:19.031792+00:00"
+    },
+    {
+      "file": "Microchip/USB3320/EVB_USB3320_Schematic.pdf",
+      "candidates": [
+        "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/BoardDesignFiles/evb3320.pdf"
+      ],
+      "manual_url": "https://www.microchip.com/en-us/development-tool/evb-usb3320",
+      "note": "OrCAD, Gerber and BOM also available on EVB page.",
+      "status": "existing",
+      "errors": [],
+      "bytes": 53453,
+      "sha256": "a55dca174919d9b2948fef0c417244663da0e294938789b75d882a0f8cf576a7",
+      "source_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/BoardDesignFiles/evb3320.pdf",
+      "requested_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/BoardDesignFiles/evb3320.pdf",
+      "retrieved_at": "2026-12-16T07:27:38.925574+00:00"
+    },
+    {
+      "file": "Microchip/USB3320/USB3320_DS00001792.pdf",
+      "candidates": [
+        "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB3320-Data-Sheet-DS00001792.pdf"
+      ],
+      "manual_url": "https://www.microchip.com/en-us/product/USB3320",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 4144436,
+      "sha256": "9c683cf03bac3e14ad0d725223dcac20b7c65c07963b36cd58a78b08321b3cee",
+      "source_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB3320-Data-Sheet-DS00001792.pdf",
+      "requested_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB3320-Data-Sheet-DS00001792.pdf",
+      "retrieved_at": "2026-12-16T07:27:38.908492+00:00"
+    },
+    {
+      "file": "Microchip/USB3320/USB3320_Hardware_Design_Checklist.pdf",
+      "candidates": [
+        "https://ww1.microchip.com/downloads/en/DeviceDoc/USB3320-Hardware-Design-Checklist-00003003B.pdf"
+      ],
+      "manual_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB3320-Hardware-Design-Checklist-00003003B.pdf",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 845562,
+      "sha256": "0d543c1c960e7f3ee74f0fa61d80517a551fe7502440d6bae7a11d9715a945bf",
+      "source_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB3320-Hardware-Design-Checklist-00003003B.pdf",
+      "requested_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB3320-Hardware-Design-Checklist-00003003B.pdf",
+      "retrieved_at": "2026-12-16T07:27:38.607597+00:00"
+    },
+    {
+      "file": "Microchip/USB5744/EVB_USB5744_Schematic.pdf",
+      "candidates": [
+        "https://ww1.microchip.com/downloads/en/DeviceDoc/EVB-USB5744_A1-sch.pdf",
+        "https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/BoardDesignFiles/EVB-USB5744_A1-sch.pdf"
+      ],
+      "manual_url": "https://www.microchip.com/en-us/development-tool/EVB-USB5744",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 58151,
+      "sha256": "be63b9713344ce106036a3da7d97dfd054f63ba4ebcb0edb41d1a9cd7cfd320f",
+      "source_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/EVB-USB5744_A1-sch.pdf",
+      "requested_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/EVB-USB5744_A1-sch.pdf",
+      "retrieved_at": "2026-12-16T07:27:38.073265+00:00"
+    },
+    {
+      "file": "Microchip/USB5744/EVB_USB5744_User_Guide.pdf",
+      "candidates": [
+        "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/UserGuides/50002306B.pdf"
+      ],
+      "manual_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/UserGuides/50002306B.pdf",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 3388230,
+      "sha256": "6349b9ca76f091b535bc15b93159f35cfa0b9cf28b6a3c7e904fb0e93e1a3828",
+      "source_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/UserGuides/50002306B.pdf",
+      "requested_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/UserGuides/50002306B.pdf",
+      "retrieved_at": "2026-12-16T07:27:39.039724+00:00"
+    },
+    {
+      "file": "Microchip/USB5744/USB5744_DS00001855.pdf",
+      "candidates": [
+        "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB5744-Data-Sheet-DS00001855.pdf"
+      ],
+      "manual_url": "https://www.microchip.com/en-us/product/USB5744",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 717558,
+      "sha256": "b000b915ca780ce63a73e311dff7e525280dfe2f037e9fc6d14e8e73b993ff6a",
+      "source_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB5744-Data-Sheet-DS00001855.pdf",
+      "requested_url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB5744-Data-Sheet-DS00001855.pdf",
+      "retrieved_at": "2026-12-16T07:27:37.978969+00:00"
+    },
+    {
+      "file": "Microchip/USB5744/USB5744_Hardware_Design_Checklist.pdf",
+      "candidates": [
+        "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5744-Hardware-Design-Checklist-00002970A.pdf",
+        "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/SupportingCollateral/USB5744-Hardware-Design-Checklist-00002970A.pdf"
+      ],
+      "manual_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5744-Hardware-Design-Checklist-00002970A.pdf",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 1429655,
+      "sha256": "719b5e9a2f2d602ea054878756967246d49c58874eee89782619f0554fe0ce03",
+      "source_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5744-Hardware-Design-Checklist-00002970A.pdf",
+      "requested_url": "https://ww1.microchip.com/downloads/en/DeviceDoc/USB5744-Hardware-Design-Checklist-00002970A.pdf",
+      "retrieved_at": "2026-12-16T07:27:38.171505+00:00"
+    },
+    {
+      "file": "Micron/MT41K256M16TW_4Gb_DDR3L_Datasheet.pdf",
+      "candidates": [
+        "https://www.uttc.com.tw/wp-content/uploads/2025/12/4Gb-x4x8x16-DDR3L-SDRAM_Rev.-M-0815-EN_Data-sheet.pdf"
+      ],
+      "manual_url": "https://www.micron.com/products/memory/dram-components/ddr3-sdram/part-catalog/part-detail/mt41k256m16tw-107-p",
+      "note": "Third-party mirror of Micron Rev M; verify exact ordering suffix and current revision.",
+      "status": "existing",
+      "errors": [],
+      "bytes": 3303372,
+      "sha256": "6ccfecd4d5dca823d21b7436518676d5ad9fa97d86eb9838b239083458c945dd",
+      "source_url": "https://www.uttc.com.tw/wp-content/uploads/2025/12/4Gb-x4x8x16-DDR3L-SDRAM_Rev.-M-0815-EN_Data-sheet.pdf",
+      "requested_url": "https://www.uttc.com.tw/wp-content/uploads/2025/12/4Gb-x4x8x16-DDR3L-SDRAM_Rev.-M-0815-EN_Data-sheet.pdf",
+      "retrieved_at": "2026-12-16T07:27:43.414131+00:00"
+    },
+    {
+      "file": "Micron/TN4113_DDR3_Point_to_Point_Design.pdf",
+      "candidates": [
+        "https://perso.esiee.fr/~poulichp/CEM/Signal_Integrity/tn4113_ddr3_point_to_point_design.pdf"
+      ],
+      "manual_url": "https://www.micron.com/products/memory/dram-components/ddr3-sdram",
+      "note": "University-hosted copy; check revision.",
+      "status": "existing",
+      "errors": [],
+      "bytes": 676256,
+      "sha256": "96ce86529165f785316848b86827aae1f1de67e6912e8b7dc199380c4b23085f",
+      "source_url": "https://perso.esiee.fr/~poulichp/CEM/Signal_Integrity/tn4113_ddr3_point_to_point_design.pdf",
+      "requested_url": "https://perso.esiee.fr/~poulichp/CEM/Signal_Integrity/tn4113_ddr3_point_to_point_design.pdf",
+      "retrieved_at": "2026-12-16T07:27:40.538159+00:00"
+    },
+    {
+      "file": "Texas_Instruments/DP83867IR/DP83867IR_Datasheet.pdf",
+      "candidates": [
+        "https://www.ti.com/lit/ds/symlink/dp83867ir.pdf"
+      ],
+      "manual_url": "https://www.ti.com/lit/ds/symlink/dp83867ir.pdf",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 3405847,
+      "sha256": "f990ea98eb8339bace34f64f4a55cea057502ed1c8728d3f400b9374bd0976c0",
+      "source_url": "https://www.ti.com/lit/ds/symlink/dp83867ir.pdf",
+      "requested_url": "https://www.ti.com/lit/ds/symlink/dp83867ir.pdf",
+      "retrieved_at": "2026-12-16T07:27:39.762525+00:00"
+    },
+    {
+      "file": "Texas_Instruments/DP83867IR/DP83867_Schematic_Checklist.pdf",
+      "candidates": [],
+      "manual_url": "https://www.ti.com/product/DP83867IR",
+      "note": "Separate exact checklist URL not confirmed; see SNLA246 section 2.1.",
+      "status": "manual",
+      "errors": []
+    },
+    {
+      "file": "Texas_Instruments/DP83867IR/SNLA246_DP83867_Troubleshooting.pdf",
+      "candidates": [
+        "https://www.ti.com/lit/pdf/SNLA246"
+      ],
+      "manual_url": "https://www.ti.com/lit/pdf/SNLA246",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 1733643,
+      "sha256": "072711d86ae99a11f58d56c4e135401f4483877f96e225d438cb9c346fa2c08e",
+      "source_url": "https://www.ti.com/lit/an/snla246d/snla246d.pdf?ts=1797385969549",
+      "requested_url": "https://www.ti.com/lit/pdf/SNLA246",
+      "retrieved_at": "2026-12-16T07:27:40.492693+00:00"
+    },
+    {
+      "file": "Texas_Instruments/DP83867IR/SNLA387_Ethernet_PHY_Layout_Checklist.pdf",
+      "candidates": [
+        "https://www.ti.com/lit/pdf/SNLA387"
+      ],
+      "manual_url": "https://www.ti.com/lit/pdf/SNLA387",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 769552,
+      "sha256": "6c8682fdb4e3db76352a8d77abec00bcfe4d1b2b84553bf81194aa6f89162b12",
+      "source_url": "https://www.ti.com/lit/an/snla387/snla387.pdf?ts=1797329966118&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FDP83869HM",
+      "requested_url": "https://www.ti.com/lit/pdf/SNLA387",
+      "retrieved_at": "2026-12-16T07:27:39.895223+00:00"
+    },
+    {
+      "file": "Texas_Instruments/HD3SS3212/HD3SS3212_Datasheet.pdf",
+      "candidates": [
+        "https://www.ti.com/lit/ds/symlink/hd3ss3212.pdf"
+      ],
+      "manual_url": "https://www.ti.com/lit/ds/symlink/hd3ss3212.pdf",
+      "note": "Includes Layout Guidelines.",
+      "status": "existing",
+      "errors": [],
+      "bytes": 701643,
+      "sha256": "111def72b5f44bae3da73790745ede7645aed4eb92445885ff610b459beb42c2",
+      "source_url": "https://www.ti.com/lit/ds/symlink/hd3ss3212.pdf",
+      "requested_url": "https://www.ti.com/lit/ds/symlink/hd3ss3212.pdf",
+      "retrieved_at": "2026-12-16T07:27:42.089236+00:00"
+    },
+    {
+      "file": "Texas_Instruments/HD3SS3212/SLAU785_HD3SS3212_EVM.pdf",
+      "candidates": [
+        "https://www.ti.com/lit/ug/slau785/slau785.pdf"
+      ],
+      "manual_url": "https://www.ti.com/lit/ug/slau785/slau785.pdf",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 1711555,
+      "sha256": "7ceec2c90d50e1760f38f5205085bcbb8c093aee38cc488476341e5cb0d0c2ce",
+      "source_url": "https://www.ti.com/lit/ug/slau785/slau785.pdf",
+      "requested_url": "https://www.ti.com/lit/ug/slau785/slau785.pdf",
+      "retrieved_at": "2026-12-16T07:27:42.758174+00:00"
+    },
+    {
+      "file": "Texas_Instruments/TUSB320LAI/SLLU235_TUSB320_EVM.pdf",
+      "candidates": [
+        "https://www.ti.com/lit/pdf/SLLU235"
+      ],
+      "manual_url": "https://www.ti.com/tool/TUSB320-LA-EVM",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 577158,
+      "sha256": "80b38f4f3c7c4fd83fb54acdce1886d635019593c01d066ca7c968054ad4f501",
+      "source_url": "https://www.ti.com/lit/ug/sllu235a/sllu235a.pdf?ts=1797405918590",
+      "requested_url": "https://www.ti.com/lit/pdf/SLLU235",
+      "retrieved_at": "2026-12-16T07:27:46.730497+00:00"
+    },
+    {
+      "file": "Texas_Instruments/TUSB320LAI/TUSB320LAI_Datasheet.pdf",
+      "candidates": [
+        "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf"
+      ],
+      "manual_url": "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf",
+      "note": "",
+      "status": "existing",
+      "errors": [],
+      "bytes": 1313743,
+      "sha256": "62f7b3f65338e25ebd6fd46ef04474ba806b06b1cc04bc0b3d7b8191b01ca87d",
+      "source_url": "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf",
+      "requested_url": "https://www.ti.com/lit/ds/symlink/tusb320lai.pdf",
+      "retrieved_at": "2026-12-16T07:27:45.818494+00:00"
+    },
+    {
+      "file": "Winbond/W25Q256JV_Datasheet.pdf",
+      "candidates": [
+        "https://www.mouser.com/catalog/specsheets/Winbond%20Electronics%20Corporation_08-25-2025_W25Q256JV.pdf"
+      ],
+      "manual_url": "https://www.winbond.com/hq/support/documentation/?__locale=en&category=/.categories/resources/datasheet/&family=/product/code-storage-flash/qspi-nor/index.html&line=/product/code-storage-flash/index.html&pno=W25Q256JV",
+      "note": "Mouser-hosted Winbond datasheet; verify against current SPI datasheet on Winbond portal.",
+      "status": "downloaded",
+      "errors": [],
+      "bytes": 1633332,
+      "sha256": "0edd129907b55226fccf6a8ef5f4f1a147b20b0fe4467a87e32d0eb24dd3cd7a",
+      "source_url": "https://www.mouser.com/catalog/specsheets/Winbond%20Electronics%20Corporation_08-25-2025_W25Q256JV.pdf",
+      "requested_url": "https://www.mouser.com/catalog/specsheets/Winbond%20Electronics%20Corporation_08-25-2025_W25Q256JV.pdf",
+      "retrieved_at": "2026-12-16T07:34:23.881579+00:00"
+    }
+  ]
+}

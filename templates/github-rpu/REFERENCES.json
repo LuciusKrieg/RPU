@@ -1,0 +1,637 @@
+{
+  "projects": [
+    {
+      "repo": "xmyoot/custom-round-pcb-led-flash",
+      "url": "https://github.com/xmyoot/custom-round-pcb-led-flash",
+      "commit": "5e0327bf5547ef555b6222ea534aa3d0d8a67355",
+      "note": "TUSB320LAI mentioned in design description. CC only.",
+      "folder": "cc",
+      "imported_utc": "2026-12-16T07:41:38.244685+00:00",
+      "selected_files": 45,
+      "cad": [
+        "Round_LED_Flash.kicad_pcb",
+        "Round_LED_Flash.kicad_sch"
+      ],
+      "mentions": {
+        "TUSB320": [
+          "Round_LED_Flash.kicad_pcb",
+          "Round_LED_Flash.kicad_sch",
+          "bom/bom.csv"
+        ],
+        "TUSB320LAI": [
+          "Round_LED_Flash.kicad_pcb",
+          "Round_LED_Flash.kicad_sch",
+          "bom/bom.csv"
+        ]
+      },
+      "license_files": [],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "john-luan/SDR-dongle",
+      "url": "https://github.com/john-luan/SDR-dongle",
+      "commit": "1861a1b339c4064f057cf5e1f721f089c28d0b08",
+      "note": "Zynq + AD936x. Read README about layout problems.",
+      "folder": "dongle",
+      "imported_utc": "2026-12-16T07:42:00.004616+00:00",
+      "selected_files": 18,
+      "cad": [
+        "hardware/BTB_Connector.kicad_sch",
+        "hardware/PL_Config.kicad_sch",
+        "hardware/PL_Connector.kicad_sch",
+        "hardware/PL_Transceiver.kicad_sch",
+        "hardware/PS_Config.kicad_sch",
+        "hardware/PS_DDR.kicad_sch",
+        "hardware/Power_Manage.kicad_sch",
+        "hardware/Transceiver_Power.kicad_sch",
+        "hardware/Transceiver_RF.kicad_sch",
+        "hardware/USB_Connector.kicad_sch",
+        "hardware/ZYNQ_PL.kicad_sch",
+        "hardware/ZYNQ_PS.kicad_sch",
+        "hardware/zynq_sdr_dongle.kicad_pcb",
+        "hardware/zynq_sdr_dongle.kicad_sch"
+      ],
+      "mentions": {
+        "XC7Z020": [
+          "hardware/PL_Config.kicad_sch",
+          "hardware/PL_Connector.kicad_sch",
+          "hardware/PL_Transceiver.kicad_sch",
+          "hardware/PS_Config.kicad_sch",
+          "hardware/PS_DDR.kicad_sch",
+          "hardware/zynq_sdr_dongle.kicad_pcb",
+          "hardware/zynq_sdr_dongle.kicad_sch"
+        ]
+      },
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "zkf0100007/EagleSDR-Pi",
+      "url": "https://github.com/zkf0100007/EagleSDR-Pi",
+      "commit": "25b4de99f3fb3c6bf4ce1dd854342d54a6a23031",
+      "note": "Zynq SDR. Verify actual schematic and CAD availability.",
+      "folder": "eagle",
+      "imported_utc": "2026-12-16T07:42:10.512788+00:00",
+      "selected_files": 6,
+      "cad": [
+        "hardware/EagleSDR_Pi0506_MPS.pcb",
+        "hardware/EagleSDR_Pi0506_MPS.sch"
+      ],
+      "mentions": {
+        "AD9363": [
+          "hardware/EagleSDR_Pi0506_MPS.pcb",
+          "hardware/EagleSDR_Pi0506_MPS.sch"
+        ],
+        "FT2232H": [
+          "hardware/EagleSDR_Pi0506_MPS.pcb",
+          "hardware/EagleSDR_Pi0506_MPS.sch"
+        ],
+        "MT41K256M16TW": [
+          "hardware/EagleSDR_Pi0506_MPS.pcb",
+          "hardware/EagleSDR_Pi0506_MPS.sch"
+        ],
+        "USB3320": [
+          "hardware/EagleSDR_Pi0506_MPS.pcb",
+          "hardware/EagleSDR_Pi0506_MPS.sch"
+        ],
+        "XC7Z020": [
+          "hardware/EagleSDR_Pi0506_MPS.pcb",
+          "hardware/EagleSDR_Pi0506_MPS.sch"
+        ]
+      },
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "azonenberg/latentpacket",
+      "url": "https://github.com/azonenberg/latentpacket",
+      "commit": "5f98b28c0d688d8fac8ca0c6391eb2944b9bc4a9",
+      "note": "DP83867 family, QFN48. Do not copy PAP64 pin numbers.",
+      "folder": "ethernet",
+      "imported_utc": "2026-12-16T07:41:42.550060+00:00",
+      "selected_files": 19,
+      "cad": [
+        "latentpink/pcb/fpga.kicad_sch",
+        "latentpink/pcb/latentpink.kicad_pcb",
+        "latentpink/pcb/latentpink.kicad_sch",
+        "latentpink/pcb/mgmt.kicad_sch",
+        "latentpink/pcb/phy.kicad_sch",
+        "latentpink/pcb/psu.kicad_sch",
+        "latentpink/pcb/qdr.kicad_sch",
+        "latentpink/pcb/qsgmii-power.kicad_sch",
+        "latentpink/pcb/rgmii.kicad_sch",
+        "latentpink/pcb/sgmii.kicad_sch"
+      ],
+      "mentions": {
+        "DP83867": [
+          "latentpink/pcb/latentpink.kicad_pcb",
+          "latentpink/pcb/latentpink.kicad_sch",
+          "latentpink/pcb/sgmii.kicad_sch"
+        ]
+      },
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "PTR-projects/PTR_mega_hardware",
+      "url": "https://github.com/PTR-projects/PTR_mega_hardware",
+      "commit": "d7619f9104854c3aeee5abc4d49a7307cdd9f443",
+      "note": "W25Q256JV. Check ordering code and boot mode.",
+      "folder": "flash",
+      "imported_utc": "2026-12-16T07:41:51.622978+00:00",
+      "selected_files": 122,
+      "cad": [
+        "PTR_mega_pcb/IO.kicad_sch",
+        "PTR_mega_pcb/PSU.kicad_sch",
+        "PTR_mega_pcb/PTR_mega_pcb.kicad_pcb",
+        "PTR_mega_pcb/PTR_mega_pcb.kicad_sch",
+        "PTR_mega_pcb/igniters.kicad_sch",
+        "PTR_mega_pcb/interfaces.kicad_sch",
+        "PTR_mega_pcb/sensors.kicad_sch"
+      ],
+      "mentions": {
+        "W25Q128": [
+          "PTR_mega_pcb/PTR_mega_pcb.kicad_pcb",
+          "PTR_mega_pcb/interfaces.kicad_sch"
+        ],
+        "W25Q256JV": [
+          "PTR_mega_pcb/PTR_mega_pcb.kicad_pcb"
+        ]
+      },
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "antmicro/ftdi-toolkit",
+      "url": "https://github.com/antmicro/ftdi-toolkit",
+      "commit": "6e39ebff19d7230bfa5b8266008d1ca5334f2021",
+      "note": "FT2232H/FT4232H, level shifting. Verify Vivado separately.",
+      "folder": "ftdi",
+      "imported_utc": "2026-12-16T07:41:29.728950+00:00",
+      "selected_files": 108,
+      "cad": [
+        "debug-toolkit.kicad_pcb",
+        "debug-toolkit.kicad_sch"
+      ],
+      "mentions": {},
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "bluesatunsw/owr",
+      "url": "https://github.com/bluesatunsw/owr",
+      "commit": "05f0dfee14ac63acef1aca60da9607ad5be8431b",
+      "note": "USB5744/2G alternative board.",
+      "folder": "hub-alt",
+      "imported_utc": "2026-12-16T07:42:07.754355+00:00",
+      "selected_files": 204,
+      "cad": [
+        "src/VH4_extender_elec/VH4_extender.kicad_pcb",
+        "src/VH4_extender_elec/VH4_extender.kicad_sch",
+        "src/besc_elec/gatedriver.kicad_sch",
+        "src/besc_elec/mosfets.kicad_sch",
+        "src/besc_elec/vesc2.kicad_pcb",
+        "src/besc_elec/vesc2.kicad_sch",
+        "src/can_converter_elec/MCU.kicad_sch",
+        "src/can_converter_elec/PSU.kicad_sch",
+        "src/can_converter_elec/can_converter.kicad_pcb",
+        "src/can_converter_elec/can_converter.kicad_sch",
+        "src/can_converter_elec/transceiver.kicad_sch",
+        "src/can_terminator_elec/can_terminator.kicad_pcb",
+        "src/can_terminator_elec/can_terminator.kicad_sch",
+        "src/computing_power_hub_elec/computing-power-hub.kicad_pcb",
+        "src/computing_power_hub_elec/computing-power-hub.kicad_sch",
+        "src/computing_power_hub_elec/connectors.kicad_sch",
+        "src/computing_power_hub_elec/regulators.kicad_sch",
+        "src/debug_adapter_elec/debug_adapter.kicad_pcb",
+        "src/debug_adapter_elec/debug_adapter.kicad_sch",
+        "src/encoder_connector_board_elec/connector_board.kicad_pcb",
+        "src/encoder_connector_board_elec/connector_board.kicad_sch",
+        "src/encoder_elec/bluesat_encoder_board.kicad_pcb",
+        "src/encoder_elec/bluesat_encoder_board.kicad_sch",
+        "src/kinect_adaptor_elec/kinect_adaptor.kicad_pcb",
+        "src/kinect_adaptor_elec/kinect_adaptor.kicad_sch",
+        "src/led_beacon_elec/led_beacon.kicad_pcb",
+        "src/led_beacon_elec/led_beacon.kicad_sch",
+        "src/main_power_hub_elec/main_power_hub/gate_driver.kicad_sch",
+        "src/main_power_hub_elec/main_power_hub/main_power_hub.kicad_pcb",
+        "src/main_power_hub_elec/main_power_hub/main_power_hub.kicad_sch",
+        "src/main_power_hub_elec/main_power_hub/mosfets.kicad_sch",
+        "src/main_power_hub_elec/main_power_hub/power.kicad_sch",
+        "src/main_power_hub_elec/mpm_test_board/mpm_test_board.kicad_pcb",
+        "src/main_power_hub_elec/mpm_test_board/mpm_test_board.kicad_sch",
+        "src/neo_adaptor_elec/neo_adaptor_elec.kicad_pcb",
+        "src/neo_adaptor_elec/neo_adaptor_elec.kicad_sch",
+        "src/stepper_driver_elec/channel.kicad_sch",
+        "src/stepper_driver_elec/power.kicad_sch",
+        "src/stepper_driver_elec/stepper-driver.kicad_pcb",
+        "src/stepper_driver_elec/stepper-driver.kicad_sch",
+        "src/system_power_hub_elec/system_power_hub/gate_driver.kicad_sch",
+        "src/system_power_hub_elec/system_power_hub/mosfets.kicad_sch",
+        "src/system_power_hub_elec/system_power_hub/power.kicad_sch",
+        "src/system_power_hub_elec/system_power_hub/system_power_hub.kicad_pcb",
+        "src/system_power_hub_elec/system_power_hub/system_power_hub.kicad_sch",
+        "src/usb_power_board_elec/STM_memory.kicad_sch",
+        "src/usb_power_board_elec/connectors.kicad_sch",
+        "src/usb_power_board_elec/powerboard.kicad_sch",
+        "src/usb_power_board_elec/usb-hub1.kicad_sch",
+        "src/usb_power_board_elec/usb_power_board.kicad_pcb",
+        "src/usb_power_board_elec/usb_power_board.kicad_sch",
+        "src/vesc_elec/CAN.kicad_sch",
+        "src/vesc_elec/IMU.kicad_sch",
+        "src/vesc_elec/Power.kicad_sch",
+        "src/vesc_elec/STM32F4 64LQFP.kicad_sch",
+        "src/vesc_elec/hall_filters.kicad_sch",
+        "src/vesc_elec/mosfets.kicad_sch",
+        "src/vesc_elec/temp.kicad_sch",
+        "src/vesc_elec/vesc.kicad_pcb",
+        "src/vesc_elec/vesc.kicad_sch"
+      ],
+      "mentions": {
+        "USB5744": [
+          "src/usb_power_board_elec/usb-hub1.kicad_sch",
+          "src/usb_power_board_elec/usb_power_board.kicad_pcb"
+        ]
+      },
+      "license_files": [
+        "LICENSE",
+        "src/can_converter_firmware/LICENSE.md"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "MillePoels/MurPhySDR",
+      "url": "https://github.com/MillePoels/MurPhySDR",
+      "commit": "2fa50557893fb84acc6cedd09ca8fbd2f4cf20d8",
+      "note": "AD9364 + FT601Q-B-T, Artix-7, hardware/kicad.",
+      "folder": "murphy",
+      "imported_utc": "2026-12-16T07:40:22.160924+00:00",
+      "selected_files": 63,
+      "cad": [
+        "hardware/kicad/AD9364_IO.kicad_sch",
+        "hardware/kicad/AD9364_RF.kicad_sch",
+        "hardware/kicad/AD9364_power-supply.kicad_sch",
+        "hardware/kicad/AD9464.kicad_sch",
+        "hardware/kicad/FT601Q.kicad_sch",
+        "hardware/kicad/MurPhySDR.kicad_pcb",
+        "hardware/kicad/MurPhySDR.kicad_sch",
+        "hardware/kicad/Xilinx_Artix-7.kicad_sch",
+        "hardware/kicad/Xilinx_Artix-7_Banks.kicad_sch",
+        "hardware/kicad/Xilinx_Artix-7_power-supply.kicad_sch",
+        "hardware/kicad/power-supply.kicad_sch"
+      ],
+      "mentions": {
+        "AD9364": [
+          "hardware/kicad/AD9364_IO.kicad_sch",
+          "hardware/kicad/AD9364_RF.kicad_sch",
+          "hardware/kicad/AD9364_power-supply.kicad_sch",
+          "hardware/kicad/AD9464.kicad_sch",
+          "hardware/kicad/MurPhySDR.kicad_pcb",
+          "hardware/kicad/MurPhySDR.kicad_sch"
+        ],
+        "FT601": [
+          "hardware/kicad/FT601Q.kicad_sch",
+          "hardware/kicad/MurPhySDR.kicad_pcb",
+          "hardware/kicad/MurPhySDR.kicad_sch"
+        ],
+        "FT601Q-B": [
+          "hardware/kicad/FT601Q.kicad_sch",
+          "hardware/kicad/MurPhySDR.kicad_pcb"
+        ]
+      },
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "gabriel-tenma-white/sdr5",
+      "url": "https://github.com/gabriel-tenma-white/sdr5",
+      "commit": "4bec88b592ba4228dc105dae5ea1dbfd0d4ee9f6",
+      "note": "Zynq + DDR3 x32 + AD9363, gEDA. Symbols: https://github.com/gabriel-tenma-white/sym",
+      "folder": "sdr5",
+      "imported_utc": "2026-12-16T07:41:56.287388+00:00",
+      "selected_files": 12,
+      "cad": [
+        "adc_module.pcb",
+        "adc_module.sch",
+        "sd_breakout.pcb",
+        "sd_breakout.sch",
+        "sdr5_2.pcb",
+        "sdr5_2.sch",
+        "zynq_som_2.pcb",
+        "zynq_som_2.sch"
+      ],
+      "mentions": {
+        "AD9363": [
+          "sdr5_2.sch"
+        ],
+        "XC7Z010": [
+          "sdr5_2.sch",
+          "zynq_som_2.bom.csv",
+          "zynq_som_2.sch"
+        ]
+      },
+      "license_files": [],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "pinguz97/Zynq-SoM",
+      "url": "https://github.com/pinguz97/Zynq-SoM",
+      "commit": "ad96951a225fbf9f263b555ef070a536b09ff710",
+      "note": "Zynq 7020 + DDR3L, KiCad.",
+      "folder": "som",
+      "imported_utc": "2026-12-16T07:42:03.704299+00:00",
+      "selected_files": 109,
+      "cad": [
+        "Zynq_SoM.kicad_pcb",
+        "Zynq_SoM.kicad_sch",
+        "schematic/DDR3L.kicad_sch",
+        "schematic/Ethernet PHY.kicad_sch",
+        "schematic/Power.kicad_sch",
+        "schematic/Sensors.kicad_sch",
+        "schematic/connectors.kicad_sch",
+        "schematic/emmc.kicad_sch",
+        "schematic/power_architecture.kicad_sch",
+        "schematic/revision_changes.kicad_sch",
+        "schematic/system_controller.kicad_sch",
+        "schematic/usb_hs_phy.kicad_sch",
+        "schematic/zynq_PL_b13.kicad_sch",
+        "schematic/zynq_PS_b500_b501.kicad_sch",
+        "schematic/zynq_b33_b34_b35.kicad_sch",
+        "schematic/zynq_config.kicad_sch",
+        "schematic/zynq_ddr.kicad_sch",
+        "schematic/zynq_power.kicad_sch",
+        "scripts/carrier_template/carrier_template.kicad_pcb"
+      ],
+      "mentions": {
+        "MT41K256M16TW": [
+          "Zynq_SoM.kicad_pcb",
+          "manufacturing/assembly/BOM.csv",
+          "manufacturing/assembly/prova_fpga-top-pos.csv",
+          "schematic/DDR3L.kicad_sch"
+        ],
+        "W25Q128": [
+          "Zynq_SoM.kicad_pcb",
+          "manufacturing/assembly/BOM.csv",
+          "manufacturing/assembly/prova_fpga-top-pos.csv",
+          "schematic/emmc.kicad_sch"
+        ],
+        "W25Q256JV": [
+          "Zynq_SoM.kicad_pcb"
+        ],
+        "XC7Z020": [
+          "Zynq_SoM.kicad_pcb",
+          "manufacturing/assembly/BOM.csv",
+          "manufacturing/assembly/prova_fpga-top-pos.csv",
+          "schematic/DDR3L.kicad_sch",
+          "schematic/power_architecture.kicad_sch",
+          "schematic/zynq_PL_b13.kicad_sch",
+          "schematic/zynq_PS_b500_b501.kicad_sch",
+          "schematic/zynq_b33_b34_b35.kicad_sch",
+          "schematic/zynq_config.kicad_sch",
+          "schematic/zynq_power.kicad_sch"
+        ],
+        "XC7Z010": [
+          "schematic/power_architecture.kicad_sch"
+        ]
+      },
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "TheHexaCube/hexahub",
+      "url": "https://github.com/TheHexaCube/hexahub",
+      "commit": "77cf3cd47ace2b7af28b4da0faf8b6bfec376a3a",
+      "note": "HD3SS3212IRKSR SuperSpeed mux.",
+      "folder": "ss-mux",
+      "imported_utc": "2026-12-16T07:41:34.637977+00:00",
+      "selected_files": 7,
+      "cad": [
+        "hexahub.kicad_pcb",
+        "hexahub.kicad_sch",
+        "pd_port.kicad_sch",
+        "usb2_type_a_port.kicad_sch",
+        "usb3_type_a_port.kicad_sch"
+      ],
+      "mentions": {
+        "HD3SS3212": [
+          "hexahub.kicad_pcb",
+          "pd_port.kicad_sch"
+        ]
+      },
+      "license_files": [],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "twam/PmodUsbUlpi",
+      "url": "https://github.com/twam/PmodUsbUlpi",
+      "commit": "4f5a5a25cad06c008a1b27661c4e01e9d88eeea0",
+      "note": "USB3320 PHY on separate module.",
+      "folder": "ulpi",
+      "imported_utc": "2026-12-16T07:41:54.015212+00:00",
+      "selected_files": 9,
+      "cad": [
+        "PmodUsbUlpi.kicad_pcb",
+        "PmodUsbUlpi.sch"
+      ],
+      "mentions": {
+        "USB3320": [
+          "Gerber/PmodUsbUlpi-all-pos.csv",
+          "PmodUsbUlpi.kicad_pcb",
+          "PmodUsbUlpi.sch",
+          "PmodUsbUlpi_bom_jlc.csv",
+          "PmodUsbUlpi_cpl_jlc.csv"
+        ]
+      },
+      "license_files": [],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "shyver/Industrial-USB3-Hub-USB5744",
+      "url": "https://github.com/shyver/Industrial-USB3-Hub-USB5744",
+      "commit": "ba8dd5b38f3bf1132bb7ef9c43f653159ff8b5e9",
+      "note": "USB5744 hub. Check upstream connector and power topology.",
+      "folder": "usb-hub",
+      "imported_utc": "2026-12-16T07:41:21.244934+00:00",
+      "selected_files": 15,
+      "cad": [
+        "kicad/industrial_usb_hub/downstream.kicad_sch",
+        "kicad/industrial_usb_hub/hub_controller.kicad_sch",
+        "kicad/industrial_usb_hub/industrial_usb_hub.kicad_pcb",
+        "kicad/industrial_usb_hub/industrial_usb_hub.kicad_sch",
+        "kicad/industrial_usb_hub/power.kicad_sch",
+        "kicad/industrial_usb_hub/upstream.kicad_sch"
+      ],
+      "mentions": {
+        "HD3SS3212": [
+          "Manufacturing/BOM.csv",
+          "kicad/industrial_usb_hub/industrial_usb_hub.kicad_pcb",
+          "kicad/industrial_usb_hub/upstream.kicad_sch"
+        ],
+        "USB5744": [
+          "Manufacturing/BOM.csv",
+          "kicad/industrial_usb_hub/hub_controller.kicad_sch",
+          "kicad/industrial_usb_hub/industrial_usb_hub.kicad_pcb"
+        ]
+      },
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "findasifrahman/zynq_soc_board_v1",
+      "url": "https://github.com/findasifrahman/zynq_soc_board_v1",
+      "commit": "9cf21b3008acbd0ce039d6725ba8b3a617e0212c",
+      "note": "XC7Z020-2CLG400I, 2 x MT41K256M16TW-107 IT:P, USB3320C. W25Q128, RTL8211F.",
+      "folder": "zynq-ddr",
+      "imported_utc": "2026-12-16T07:40:18.107943+00:00",
+      "selected_files": 52,
+      "cad": [
+        "Mezzanine Connectors.kicad_sch",
+        "USB-2-HS.kicad_sch",
+        "ethernet.kicad_sch",
+        "hdmi.kicad_sch",
+        "power.kicad_sch",
+        "zynq_ddr.kicad_sch",
+        "zynq_jtag.kicad_sch",
+        "zynq_power.kicad_sch",
+        "zynq_processing_system_ps.kicad_sch",
+        "zynq_programmable_logic.kicad_sch",
+        "zynq_soc_board_v1.kicad_pcb",
+        "zynq_soc_board_v1.kicad_sch"
+      ],
+      "mentions": {
+        "USB3320": [
+          "USB-2-HS.kicad_sch",
+          "jlcpcb/production_files/BOM-zynq_soc_board_v1.csv",
+          "jlcpcb/production_files/CPL-zynq_soc_board_v1.csv",
+          "zynq_soc_board_v1.kicad_pcb"
+        ],
+        "FT2232H": [
+          "jlcpcb/production_files/BOM-zynq_soc_board_v1.csv",
+          "jlcpcb/production_files/CPL-zynq_soc_board_v1.csv",
+          "zynq_jtag.kicad_sch",
+          "zynq_soc_board_v1.kicad_pcb"
+        ],
+        "FT2232HL": [
+          "jlcpcb/production_files/BOM-zynq_soc_board_v1.csv",
+          "jlcpcb/production_files/CPL-zynq_soc_board_v1.csv",
+          "zynq_jtag.kicad_sch",
+          "zynq_soc_board_v1.kicad_pcb"
+        ],
+        "MT41K256M16TW": [
+          "jlcpcb/production_files/BOM-zynq_soc_board_v1.csv",
+          "jlcpcb/production_files/CPL-zynq_soc_board_v1.csv",
+          "zynq_ddr.kicad_sch",
+          "zynq_soc_board_v1.kicad_pcb"
+        ],
+        "W25Q128": [
+          "jlcpcb/production_files/BOM-zynq_soc_board_v1.csv",
+          "jlcpcb/production_files/CPL-zynq_soc_board_v1.csv",
+          "zynq_processing_system_ps.kicad_sch",
+          "zynq_soc_board_v1.kicad_pcb"
+        ],
+        "XC7Z020": [
+          "jlcpcb/production_files/BOM-zynq_soc_board_v1.csv",
+          "jlcpcb/production_files/CPL-zynq_soc_board_v1.csv",
+          "zynq_ddr.kicad_sch",
+          "zynq_jtag.kicad_sch",
+          "zynq_power.kicad_sch",
+          "zynq_processing_system_ps.kicad_sch",
+          "zynq_programmable_logic.kicad_sch",
+          "zynq_soc_board_v1.kicad_pcb"
+        ],
+        "XC7Z010": [
+          "zynq_ddr.kicad_sch",
+          "zynq_jtag.kicad_sch",
+          "zynq_power.kicad_sch",
+          "zynq_processing_system_ps.kicad_sch",
+          "zynq_programmable_logic.kicad_sch",
+          "zynq_soc_board_v1.kicad_pcb"
+        ]
+      },
+      "license_files": [
+        "library/LICENSE"
+      ],
+      "lfs_pointers": []
+    },
+    {
+      "repo": "kangyuzhe666/ZYNQ7010-7020_AD9363",
+      "url": "https://github.com/kangyuzhe666/ZYNQ7010-7020_AD9363",
+      "commit": "f2f0a422ae954a154e1929b15962e26f9cdf078d",
+      "note": "Zynq CLG400 + AD9363. Check PCB revision and impedance.",
+      "folder": "zynq-sdr",
+      "imported_utc": "2026-12-16T07:41:18.482255+00:00",
+      "selected_files": 25,
+      "cad": [
+        "hardware/01 ZYNQ_DDR.SchDoc",
+        "hardware/02 ZYNQ_PS-BANK500-501.SchDoc",
+        "hardware/03 ZYNQ_PL-BANK34-35.SchDoc",
+        "hardware/04 ZYNQ_BANK0.SchDoc",
+        "hardware/05 POWER-SUPPLY.SchDoc",
+        "hardware/06 ZYNQ_POWER.SchDoc",
+        "hardware/07 AD9363.SchDoc",
+        "hardware/08 BALUN.SchDoc",
+        "hardware/ZYNQ7020_AD9364_V2.PcbDoc",
+        "kicad/ZYNQ7020_AD9364_V2.kicad_pcb"
+      ],
+      "mentions": {
+        "XC7Z010": [
+          "hardware/01 ZYNQ_DDR.SchDoc",
+          "hardware/02 ZYNQ_PS-BANK500-501.SchDoc",
+          "hardware/03 ZYNQ_PL-BANK34-35.SchDoc",
+          "hardware/04 ZYNQ_BANK0.SchDoc",
+          "hardware/05 POWER-SUPPLY.SchDoc",
+          "hardware/06 ZYNQ_POWER.SchDoc",
+          "hardware/07 AD9363.SchDoc",
+          "hardware/08 BALUN.SchDoc",
+          "hardware/ZYNQ7020_AD9364_V2.PcbDoc",
+          "kicad/ZYNQ7020_AD9364_V2.kicad_pcb"
+        ],
+        "AD9363": [
+          "hardware/02 ZYNQ_PS-BANK500-501.SchDoc",
+          "hardware/04 ZYNQ_BANK0.SchDoc",
+          "hardware/05 POWER-SUPPLY.SchDoc",
+          "hardware/06 ZYNQ_POWER.SchDoc",
+          "hardware/07 AD9363.SchDoc",
+          "hardware/08 BALUN.SchDoc",
+          "hardware/ZYNQ7020_AD9364_V2.PcbDoc",
+          "kicad/ZYNQ7020_AD9364_V2.kicad_pcb"
+        ],
+        "USB3320": [
+          "hardware/02 ZYNQ_PS-BANK500-501.SchDoc",
+          "hardware/04 ZYNQ_BANK0.SchDoc",
+          "hardware/ZYNQ7020_AD9364_V2.PcbDoc",
+          "kicad/ZYNQ7020_AD9364_V2.kicad_pcb"
+        ],
+        "W25Q128": [
+          "hardware/04 ZYNQ_BANK0.SchDoc",
+          "hardware/ZYNQ7020_AD9364_V2.PcbDoc",
+          "kicad/ZYNQ7020_AD9364_V2.kicad_pcb"
+        ],
+        "AD9364": [
+          "hardware/ZYNQ7020_AD9364_V2.PcbDoc"
+        ]
+      },
+      "license_files": [
+        "LICENSE"
+      ],
+      "lfs_pointers": []
+    }
+  ],
+  "errors": {}
+}
