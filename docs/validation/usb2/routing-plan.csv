@@ -1,0 +1,11 @@
+net,class,router,reason,width,gap,clearance,skew_max,length_max,via_max,pads,ratsnest_mm,refs
+/10_USB/HUB_UP_DM,USB2_HS,manual,"USB 2.0 HS · 90 Ом, L1 или L10",0.14,0.21,,0.20,,2,2,16.0,U5 U7
+/10_USB/HUB_UP_DP,USB2_HS,manual,"USB 2.0 HS · 90 Ом, L1 или L10",0.14,0.21,,0.20,,2,2,17.2,U5 U7
+/10_USB/P1_DM,USB2_HS,manual,"USB 2.0 HS · 90 Ом, L1 или L10",0.14,0.21,,0.20,,2,2,20.5,U5 U8
+/10_USB/P1_DP,USB2_HS,manual,"USB 2.0 HS · 90 Ом, L1 или L10",0.14,0.21,,0.20,,2,2,21.0,U5 U8
+/10_USB/USB_FTDI_DM,USB2_HS,manual,"USB 2.0 HS · 90 Ом, основной участок L8 под медью L7 / вне заливки",0.115 / 0.14,0.385 / 0.36,,0.20,,2,2,52.4,U4 U5
+/10_USB/USB_FTDI_DP,USB2_HS,manual,"USB 2.0 HS · 90 Ом, основной участок L8 под медью L7 / вне заливки",0.115 / 0.14,0.385 / 0.36,,0.20,,2,2,52.4,U4 U5
+/10_USB/USB_UP_DM,USB2_HS,manual,"USB 2.0 HS · 90 Ом, L1 или L10",0.14,0.21,,0.20,,2,3,8.5,J3 U7
+/10_USB/USB_UP_DP,USB2_HS,manual,"USB 2.0 HS · 90 Ом, L1 или L10",0.14,0.21,,0.20,,2,3,10.6,J3 U7
+/10_USB/USB_ZYNQ_DM,USB2_HS,manual,"USB 2.0 HS · 90 Ом, L1 или L10",0.14,0.21,,0.20,,2,2,42.4,U5 U6
+/10_USB/USB_ZYNQ_DP,USB2_HS,manual,"USB 2.0 HS · 90 Ом, L1 или L10",0.14,0.21,,0.20,,2,2,43.0,U5 U6

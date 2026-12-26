@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RPU-D1 · Карта размещения</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:16px;max-width:1460px;color:#152e43;background:#f3f6fa;font:15px system-ui,sans-serif}
+header,form,.caption,.legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+h1{font-size:20px;margin:0 auto 0 0}button,input{font:inherit;background:white;color:inherit;border:1px solid #acbfd1;padding:7px 12px;border-radius:6px}
+button{cursor:pointer}button:hover,button[aria-pressed=true]{color:white;background:#193c5a}input{width:128px}
+output{display:block;margin:10px 0;padding:10px;background:#dfeafa;border-radius:6px;overflow-wrap:anywhere}
+section{padding:14px;background:white;border-radius:10px}.caption{justify-content:space-between;font-size:16px}
+.caption strong{font-size:21px}.scroll{overflow:auto;max-height:70vh}svg{display:block;width:var(--zoom,100%);min-width:650px}
+.part{cursor:pointer}text{font-family:"DejaVu Sans",sans-serif;font-weight:bold;text-anchor:middle;fill:#0c2335;pointer-events:none}
+.legend{gap:7px 16px;justify-content:center}.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+footer{text-align:center;color:#506277;margin-top:10px;font-size:13px}
+@media screen{
+section:not(.active){display:none}
+.part:hover>:is(rect,circle),.selected>:is(rect,circle){stroke:#ff5a14;stroke-width:.2;fill:#fff86b}
+svg:has(.selected) .part:not(.selected){opacity:.42}
+}
+@page{size:A3 landscape;margin:9mm}
+@media print{
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{background:white;padding:0;max-width:none}header,output{display:none}
+section{break-inside:avoid;padding:0}section+section{break-before:page}
+.scroll{overflow:visible;max-height:none}svg{width:375mm;margin:auto}
+.caption strong{font-size:24px}.caption strong:before{content:"RPU-D1   /   "}
+}
+</style>
+<header><h1>RPU-D1 · Карта размещения</h1>
+<button id="front" type="button">Сверху</button><button id="back" type="button">Снизу</button>
+<form><input aria-label="Обозначение" placeholder="Напр. U43" list="refs" autocomplete="off"><datalist id="refs"></datalist>
+<button>Найти</button></form>
+<button id="minus" aria-label="Уменьшить">−</button><button id="plus" aria-label="Увеличить">+</button>
+<button id="reset">Вся плата</button></header>
+<output aria-live="polite"></output>
+<!-- MAPS -->
+<script>
+const $ = s => document.querySelector(s);
+const refs = new Map([...document.querySelectorAll('.part')].map(p => [p.dataset.ref,p]));
+let zoom=1, side='F', selected;
+function scale(n) {
+  zoom=Math.min(6,Math.max(1,n));
+  document.body.style.setProperty('--zoom',zoom*100+'%');
+  if (selected) selected.scrollIntoView({block:'center',inline:'center'});
+}
+function show(s) {
+  side=s;
+  selected?.classList.remove('selected');
+  selected=null;
+  for(const [id,button] of [['F','#front'],['B','#back']]) {
+    $('#'+id).classList.toggle('active',s===id);
+    $(button).setAttribute('aria-pressed',s===id);
+  }
+  $('input').value='';
+  $('output').textContent='Выберите компонент на карте или введите обозначение. Координаты KiCad указаны со стороны F.Cu для обеих сторон.';
+  scale(1);
+  $('.active .scroll').scrollTo(0,0);
+}
+function pick(p,focus) {
+  const d=p.dataset;
+  if(side!==d.side) show(d.side);
+  selected?.classList.remove('selected');
+  selected=p;
+  p.classList.add('selected');
+  $('input').value=d.ref;
+  $('output').textContent=[d.ref+(d.dnp==='1'?' (DNP)':''),d.value,d.sheet,d.side+'.Cu',
+    'X '+d.x_mm+'   Y '+d.y_mm+' мм',d.angle_deg+'°',d.footprint].join('   ·   ');
+  if(focus) scale(Math.max(zoom,1.7));
+}
+for(const [id,p] of refs) {
+  const opt=document.createElement('option');
+  opt.value=id;
+  $('#refs').append(opt);
+  p.onclick=()=>pick(p,false);
+}
+$('form').onsubmit=e=>{
+  e.preventDefault();
+  const p=refs.get($('input').value.trim().toUpperCase());
+  if(p) pick(p,true);
+  else {
+    selected?.classList.remove('selected');
+    selected=null;
+    $('output').textContent='Такого обозначения нет. Проверьте ввод.';
+  }
+};
+$('#front').onclick=()=>show('F');
+$('#back').onclick=()=>show('B');
+$('#plus').onclick=()=>scale(zoom*1.5);
+$('#minus').onclick=()=>scale(zoom/1.5);
+$('#reset').onclick=()=>show(side);
+show('F');
+</script>
+</html>

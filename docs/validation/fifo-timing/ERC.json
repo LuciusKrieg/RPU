@@ -1,0 +1,369 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-25T19:16:05+0300",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9",
+            "violations": []
+        },
+        {
+            "path": "/01_System/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/450a62e4-84ed-422b-abdd-358f3e683495",
+            "violations": []
+        },
+        {
+            "path": "/02_Zynq_PS/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/dafda55f-15b7-4fcd-a572-2d326f3ac4b7",
+            "violations": []
+        },
+        {
+            "path": "/03_Zynq_PL/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/521377c6-e91e-4e1f-91d1-98eab2f3f33e",
+            "violations": []
+        },
+        {
+            "path": "/04_Zynq_Power/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/74ffe2b4-f0f3-4739-883c-e29c4b327a42",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G7 [VCCPINT, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.5461
+                            },
+                            "uuid": "ca758a82-f2b8-4332-b4c1-33697c149c2d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод F8 [VCCPAUX, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.8255
+                            },
+                            "uuid": "8ad8c4f3-915d-4f00-8178-1a769be34184"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G8 [VCCPLL, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.0668
+                            },
+                            "uuid": "c81ac62f-a825-405d-a266-4f40dde8783b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод A3 [VCCO_DDR_502, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.1557
+                            },
+                            "uuid": "8aaf9f36-b3b3-4dfa-acb8-b5e97d3c6b2b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G11 [VCCBRAM, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 0.9271
+                            },
+                            "uuid": "924eb3ae-d488-4d62-8aed-22f7a6d6fa3b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод K6 [VCCO_0, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.3081
+                            },
+                            "uuid": "9d3f0ef3-3759-46b8-8f02-f56b7053afaf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод A13 [VCCO_MIO1_501, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.7145
+                            },
+                            "uuid": "118d580f-6599-4741-906b-c8ebed11b96e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод J9 [VCCADC_0, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.9304
+                            },
+                            "uuid": "7325b873-1582-4d3c-8e34-3f306fe8953f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод C19 [VCCO_35, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.8415
+                            },
+                            "uuid": "9acf6c2a-6479-45e6-8a58-692baf43099a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод A8 [GND, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.3622
+                            },
+                            "uuid": "498922b1-3540-42f3-9f71-6363366c8b36"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/05_DDR3/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/05f49768-0ab6-49b7-8acf-35d2f67178b7",
+            "violations": []
+        },
+        {
+            "path": "/06_AD9364_Digital/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/1ab7db25-8c50-46c5-825d-1027c88a2f21",
+            "violations": []
+        },
+        {
+            "path": "/07_AD9364_RF/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/76950c90-83fb-4320-b78b-91ef391ff320",
+            "violations": []
+        },
+        {
+            "path": "/08_AD9364_Power/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/77449cd8-8f8f-42f4-8b21-55ae791b80cc",
+            "violations": []
+        },
+        {
+            "path": "/09_Clocking/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/1256ae4f-756a-4c18-90ea-f49af84e5869",
+            "violations": []
+        },
+        {
+            "path": "/10_USB/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/181ec8c3-9a71-40a4-a146-44f1042e6de3",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Вывод 5 [VDD12, Вход питания, Линия]",
+                            "pos": {
+                                "x": 3.2766,
+                                "y": 0.8636
+                            },
+                            "uuid": "eaeb8424-9b54-4793-a7de-2f62014516cf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Вывод 16 [VDD33, Вход питания, Линия]",
+                            "pos": {
+                                "x": 3.683,
+                                "y": 0.8636
+                            },
+                            "uuid": "d5914efe-e07b-4bfb-a9f7-16eb581379d3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/10_USB/10A_FIFO/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/181ec8c3-9a71-40a4-a146-44f1042e6de3/11c81548-e2d2-4bc0-96c6-974a89c9eb45",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Вывод 37 [VBUS, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.8034,
+                                "y": 0.7366
+                            },
+                            "uuid": "5b8caedd-9d3c-4247-8176-34a22b2f3335"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/12_Boot_Storage/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/ad61b8f3-1212-46ce-a9ef-059ca0dc6094",
+            "violations": []
+        },
+        {
+            "path": "/13_Power_Management/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Вывод 8 [IN, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.9271,
+                                "y": 0.9144
+                            },
+                            "uuid": "48845e37-b455-4962-b5b4-826604890c20"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U25 Вывод 10 [VIN, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 2.3876
+                            },
+                            "uuid": "76e12890-1e63-46f4-aa68-ed95643a1fcd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U34 Вывод 10 [VIN, Вход питания, Линия]",
+                            "pos": {
+                                "x": 3.937,
+                                "y": 5.4356
+                            },
+                            "uuid": "5ec9ec1b-21c6-4396-8ff9-9a170dae2497"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U38 Вывод 9 [IN, Вход питания, Линия]",
+                            "pos": {
+                                "x": 3.8354,
+                                "y": 7.0104
+                            },
+                            "uuid": "92b64377-4afd-4876-bd49-0067107c83d3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/14_Debug/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/5155bb83-04c8-4074-a68b-4c622bf7c666",
+            "violations": []
+        },
+        {
+            "path": "/15_Synchronization/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6",
+            "violations": []
+        },
+        {
+            "path": "/10_USB/10B_PD/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/181ec8c3-9a71-40a4-a146-44f1042e6de3/2b080a3f-18a7-4e15-b964-92b8c239e5fa",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U10 Вывод 24 [VDD, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 0.9017
+                            },
+                            "uuid": "9cdc9ed1-adda-4fa2-9f95-c01ace93b5af"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        }
+    ],
+    "source": "RPU-1.kicad_sch"
+}

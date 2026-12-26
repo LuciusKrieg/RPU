@@ -1,0 +1,14 @@
+ref,quantity,value,unit
+U5.37,nominal_5V,2.685684,V
+U5.37,min_5V_plus_minus_5pct,2.520829,V
+U5.37,max_5V_plus_minus_5pct,2.852977,V
+U5.37,extra_DC_leakage_budget,26.862081,uA
+U54.1,max_divider_sink,123.326286,uA
+U54.5,fall_min,3.02395,V
+U54.5,fall_max,3.11605,V
+U54.5,rise_max,3.193951,V
+U35,PWM_margin_to_rise,31.753655,mV
+U35,PSM_22uF_reference_margin_to_rise,15.27863,mV
+U5.42,nominal_to_0.9V,31.845373,ms
+U5.42,nominal_to_1.9V,85.745023,ms
+C301,min_effective_for_10ms_below_0.9V,3.511171,uF

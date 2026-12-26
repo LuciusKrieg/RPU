@@ -1,0 +1,3447 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-16T13:18:11+0300",
+    "kicad_version": "9.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9",
+            "violations": [
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V0_PS",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.1176
+                            },
+                            "uuid": "6c58c6f7-6522-4375-933f-3b469781723a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V0_PL",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.1811
+                            },
+                            "uuid": "19adbd73-85b9-4d5a-ba4b-ac59a183f162"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V8_AUX",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.2446
+                            },
+                            "uuid": "fe1a3939-30b0-4926-8562-251b5eba8e6c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа PS_POR_B",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.3081
+                            },
+                            "uuid": "43cc2477-6d46-4fa1-bff2-6b8e2600fa56"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа PS_CLK",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 0.4318
+                            },
+                            "uuid": "9fe72f74-4928-4671-b258-2cce84b29474"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа PS_POR_B",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 0.4953
+                            },
+                            "uuid": "c5600783-b092-4241-bd42-f84b98d5a105"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа PS_SRST_B",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 0.5588
+                            },
+                            "uuid": "1ac1de7c-0d18-4c2d-993f-b34f836bf69e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа DDR_DQ[0..31]",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.1176
+                            },
+                            "uuid": "24b59fdd-67ee-455b-87ae-c4a8a382248c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа DDR_A[0..14]",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.1811
+                            },
+                            "uuid": "51065b71-c672-4002-a26b-bc087fc21863"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа DDR_DQS_P[0..3]",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.2446
+                            },
+                            "uuid": "60f03892-9635-43ef-9a66-6d7d0fa0439f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа DDR_DQS_N[0..3]",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.3081
+                            },
+                            "uuid": "48a1cad0-5851-4ac4-a0cb-3274f53123a3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа USB_ULPI_D[0..7]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.4892
+                            },
+                            "uuid": "99427afc-d8dd-49ba-b7de-6a7b2fdfb3b2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа DDR_CK_P",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.3716
+                            },
+                            "uuid": "c1761f3e-576a-419b-b708-f9b4c9749ffa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа DDR_CK_N",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.4351
+                            },
+                            "uuid": "b02b19a4-d9bd-4227-a7d1-ccc41fd5894f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа USB_ULPI_CLK",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.5527
+                            },
+                            "uuid": "7b8e2d36-625d-4f28-9716-05c3a6b6e804"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа USB_ULPI_DIR",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.6162
+                            },
+                            "uuid": "b195f244-6c12-40a1-93a5-2edf9cf7554f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа USB_ULPI_NXT",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.6797
+                            },
+                            "uuid": "2e5568f8-2f65-4fdc-839f-85b9df17a797"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа USB_ULPI_STP",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 2.7432
+                            },
+                            "uuid": "bd7db049-3b4b-4d75-971d-1b6e44c2b41d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V3_RF_A",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.8034
+                            },
+                            "uuid": "665e178c-3fd4-4a2f-b550-73bc6fa3895b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V3_RF_D",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.8669
+                            },
+                            "uuid": "84cba8cd-57cc-47a6-96b5-224a8cf5ef2e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа +1V8_RF_IO",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 1.9304
+                            },
+                            "uuid": "99d25888-bd80-4ee4-aa0e-1a710ea8554d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа JTAG_TCK",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.175
+                            },
+                            "uuid": "093a61f8-1097-4b19-a72c-e9016e3c631d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа JTAG_TMS",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.2385
+                            },
+                            "uuid": "97a68a39-4014-4085-a374-690acaca70e0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа JTAG_TDI",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.302
+                            },
+                            "uuid": "5441fb59-ed4f-4eaa-a06f-1c9db178e7e7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа JTAG_TDO",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.3655
+                            },
+                            "uuid": "95fc49ba-916c-4ff5-a93f-eaeebedbfa7a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа UART_TX",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.429
+                            },
+                            "uuid": "f6fd0108-2088-4aed-a62a-8c5855ff3c9d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа UART_RX",
+                            "pos": {
+                                "x": 2.1082,
+                                "y": 3.4925
+                            },
+                            "uuid": "ef785109-3b9e-4515-99bb-acd8e439e9c4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа RF_REF_CLK",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.8034
+                            },
+                            "uuid": "6f12e097-af57-4b57-95cd-eec1ba75db45"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа PS_CLK",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.8669
+                            },
+                            "uuid": "ac8f1104-42d4-47e3-9db0-90906ea9ec05"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа EXT_REF_IN",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.9304
+                            },
+                            "uuid": "63d9fc6f-c657-40a1-8d72-3fe0258d7f7a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Иерархический вывод листа REF_SELECT",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.9939
+                            },
+                            "uuid": "913f42e6-3842-43e6-8c63-300b47d8397f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_POR_B'",
+                            "pos": {
+                                "x": 0.6477,
+                                "y": 3.8354
+                            },
+                            "uuid": "5d3a94d8-cabf-44f4-a4ed-25f866f3e321"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Метка 'HUB_PORT1_CTL'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 1.0922
+                            },
+                            "uuid": "6156b6a6-ae89-4f68-ac31-79365fae1a48"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Метка 'HUB_PORT2_CTL'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 1.1176
+                            },
+                            "uuid": "d0997b4f-cf66-43c8-8814-42f28fad044a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Метка 'HUB_PORT3_CTL'",
+                            "pos": {
+                                "x": 3.1242,
+                                "y": 1.143
+                            },
+                            "uuid": "6c8f28a1-2eba-4545-84b6-d54d7d7d1637"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'POWER_ENABLE'",
+                            "pos": {
+                                "x": 9.2202,
+                                "y": 7.4168
+                            },
+                            "uuid": "3c1cb542-5240-43b0-9eee-e98685e31a20"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'USB_VBUS'",
+                            "pos": {
+                                "x": 9.2202,
+                                "y": 7.493
+                            },
+                            "uuid": "b931b39a-d967-4932-b1ab-69cf72f37e70"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'SYSTEM_PGOOD'",
+                            "pos": {
+                                "x": 9.2202,
+                                "y": 7.5692
+                            },
+                            "uuid": "e15f6e84-0b00-436c-b748-fdb34f9dfc44"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_CLK'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.5588
+                            },
+                            "uuid": "5f4e3bbd-e427-48b1-9d27-d1cb8dc5af84"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_POR_B'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.6858
+                            },
+                            "uuid": "1aa020f0-14dd-444a-a25b-fa5bca35e1b1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_SRST_B'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.8128
+                            },
+                            "uuid": "ac101510-5351-4f78-9622-91be18e34bdf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'DDR_CK_P'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.0668
+                            },
+                            "uuid": "7b9a9e96-807e-4a0f-b51a-b54e659f5601"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'DDR_CK_N'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.1938
+                            },
+                            "uuid": "77824fb7-fc51-47ea-b3d3-6090b9cd4957"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V3_RF_A'",
+                            "pos": {
+                                "x": 0.2286,
+                                "y": 3.7846
+                            },
+                            "uuid": "05c38256-ca30-42d8-83b5-6967fdbce84c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V3_RF_D'",
+                            "pos": {
+                                "x": 0.5334,
+                                "y": 3.7846
+                            },
+                            "uuid": "901bd9ab-0dd8-4ba3-ad3c-9e3a966cda45"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка '+1V8_RF_IO'",
+                            "pos": {
+                                "x": 0.8382,
+                                "y": 3.7846
+                            },
+                            "uuid": "a6224823-c7e2-4214-bb9c-5c36f068987e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'JTAG_TCK'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.5588
+                            },
+                            "uuid": "ac1ea010-042e-4872-abc3-e90812e50963"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'JTAG_TMS'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.6858
+                            },
+                            "uuid": "e6b76921-619a-4190-9041-a9ab4d1359ca"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'JTAG_TDI'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.8128
+                            },
+                            "uuid": "79261a5b-270b-40da-970d-dfb4f4ac426a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'JTAG_TDO'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.9398
+                            },
+                            "uuid": "bc9de922-5813-4b00-8c10-cc07385303ba"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'UART_TX'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.0668
+                            },
+                            "uuid": "728b72b1-d10c-47ad-8fa9-15f69c44b164"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'UART_RX'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.1938
+                            },
+                            "uuid": "670fd31e-3baa-4bcc-b56b-e418b7bbe7dc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_DATA_CLK'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.8128
+                            },
+                            "uuid": "136e6e3f-6f74-47a1-b9ed-4ad58994ebe4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_FB_CLK'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.9398
+                            },
+                            "uuid": "538bca14-2d4b-4a3c-9393-29215c1baece"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_RX_FRAME'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.0668
+                            },
+                            "uuid": "b5608148-60dc-49e0-a079-a80580697bc6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_TX_FRAME'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.1938
+                            },
+                            "uuid": "40af3c6b-797f-4254-9c7b-95579f0b7a28"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_RX_FRAME'",
+                            "pos": {
+                                "x": 0.9017,
+                                "y": 2.7686
+                            },
+                            "uuid": "6114cf7b-eca4-453d-aa03-b8062b4ad6fa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_FB_CLK'",
+                            "pos": {
+                                "x": 1.2446,
+                                "y": 2.7686
+                            },
+                            "uuid": "a1ff7ae9-f767-4a7a-a600-dce7c2a7ac7f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_TX_FRAME'",
+                            "pos": {
+                                "x": 1.5875,
+                                "y": 2.7686
+                            },
+                            "uuid": "d6d8e045-d965-4760-aac6-24b6ed1a37d6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'RF_DATA_CLK'",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 2.7686
+                            },
+                            "uuid": "ff6b0666-0955-4d5f-8c09-0fc786ae0c8b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'REF_SELECT'",
+                            "pos": {
+                                "x": 0.2286,
+                                "y": 2.7559
+                            },
+                            "uuid": "85046c6a-452e-4938-aedf-81e40fb12fd0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PS_CLK'",
+                            "pos": {
+                                "x": 0.6731,
+                                "y": 2.7559
+                            },
+                            "uuid": "99e47aeb-0772-44a1-a1f7-5594016fedcc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'QSPI_SCK'",
+                            "pos": {
+                                "x": 0.1778,
+                                "y": 1.778
+                            },
+                            "uuid": "08a13a31-1136-4091-92ee-3217c61cf855"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'SD0_CMD'",
+                            "pos": {
+                                "x": 0.635,
+                                "y": 1.8542
+                            },
+                            "uuid": "d5d66d76-37d9-45ad-b4ee-9c3fed9eb7ca"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'SD0_CLK'",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.778
+                            },
+                            "uuid": "a9995cdf-07f7-42fa-b5a9-438ea111caa6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'QSPI_CS_B'",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.8542
+                            },
+                            "uuid": "d74fd4bd-2309-430b-9c4b-0e249deaaaaa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PPS_IN'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.5588
+                            },
+                            "uuid": "1fb73eec-abdd-4db6-bf29-9a6a3eb995aa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'PPS_OUT'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.6858
+                            },
+                            "uuid": "2e238814-4c21-4efb-87a0-d12fa175df1d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'TRIGGER_IN'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.8128
+                            },
+                            "uuid": "58a702ea-239e-4ad0-a3a9-4cd87fc79c97"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Иерархическая метка 'TRIGGER_OUT'",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "8dc0e623-7cff-4af6-ac53-93d0cf1de673"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_RESET_N'",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.8382
+                            },
+                            "uuid": "01238d6b-bb65-4bb7-a9ff-8b4942fb9bbf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_WR_N'",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.889
+                            },
+                            "uuid": "d85096dd-af36-4601-b44e-83a07f394a75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_RD_N'",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.9144
+                            },
+                            "uuid": "7561300a-0f1a-4e48-a666-496c1813f90e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_OE_N'",
+                            "pos": {
+                                "x": 1.5494,
+                                "y": 0.9398
+                            },
+                            "uuid": "835449ae-87c8-46c5-b837-33e4d9c74360"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_CLK'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 0.7874
+                            },
+                            "uuid": "1de887ec-2d56-402a-ab13-1e434646e221"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_TXE_N'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 0.8382
+                            },
+                            "uuid": "d17c7801-7393-46f4-8274-3656c3796c86"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_RXF_N'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 0.8636
+                            },
+                            "uuid": "ed7e9bd9-aa1e-4dd9-8ce4-0a0a6d0175f9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_0'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 0.9398
+                            },
+                            "uuid": "38e4142b-f58d-41be-8343-54e8dff5c810"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_1'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 0.9652
+                            },
+                            "uuid": "c41d28c8-4a36-4f4c-a3db-6e6e5e3f4562"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_2'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 0.9906
+                            },
+                            "uuid": "49287867-2e15-42e4-8507-c8657489863f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_3'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.016
+                            },
+                            "uuid": "2e572fcf-f440-47d5-af06-c6a120e55a72"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_4'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.0414
+                            },
+                            "uuid": "d46ec9aa-d6ce-4d65-b8a2-d62a384e246b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_5'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.0668
+                            },
+                            "uuid": "ca9507ea-b9af-4e1d-8366-5bd79e43fd46"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_6'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.0922
+                            },
+                            "uuid": "e3e49387-cd23-4da6-bc59-fe7af28c32da"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_7'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.1176
+                            },
+                            "uuid": "3cb4e56c-ffa4-4b42-b964-e05d917cda35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_8'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.1684
+                            },
+                            "uuid": "33ca258f-62f6-4940-9219-291acc82ca0f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_9'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.1938
+                            },
+                            "uuid": "f34e7bf4-1f0b-45de-b4e2-77571611b1eb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_10'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.2192
+                            },
+                            "uuid": "21ed35d3-2b81-4c13-b8db-789ddb41bbe8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_11'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.2446
+                            },
+                            "uuid": "5e208eb3-b6ef-487e-b7c1-efbbb01a2cf8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_12'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.27
+                            },
+                            "uuid": "99679ebf-f19d-4207-ac64-c7a497288fc3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_13'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.2954
+                            },
+                            "uuid": "a7ddabda-2c83-4394-957b-86a720877c9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_14'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.3208
+                            },
+                            "uuid": "0d5b9bcf-6b2e-4290-8a07-74a239ff5718"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_15'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.3462
+                            },
+                            "uuid": "5434c5c8-c04c-48d3-a228-d521eb7845f9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_16'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.397
+                            },
+                            "uuid": "3ee1363a-c789-46f7-9591-20a6de8016e1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_17'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.4224
+                            },
+                            "uuid": "12cd4944-7001-4e36-9c6f-0cbfd67e23f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_18'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.4478
+                            },
+                            "uuid": "d389853e-888b-4f77-bf39-7f5b14e2d716"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_19'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.4732
+                            },
+                            "uuid": "56ccf824-1941-46a5-bb3c-1ea979ff192e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_20'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.4986
+                            },
+                            "uuid": "b93bd1d9-b2a6-4233-a688-9e0280ce8f9a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_21'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.524
+                            },
+                            "uuid": "cf367653-3671-4451-84ea-f85374ad70cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_22'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.5494
+                            },
+                            "uuid": "28ec4a54-c8a7-4f6f-96fa-5cbba77f0eab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_23'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.5748
+                            },
+                            "uuid": "f925e40b-a112-47cf-9f67-f1ca338c2b44"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_24'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.6256
+                            },
+                            "uuid": "16cfd061-6d4b-49f4-aaaa-bd32ac65eb09"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_25'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.651
+                            },
+                            "uuid": "842ef88c-d83f-4c4f-adc1-413166c1726c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_26'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.6764
+                            },
+                            "uuid": "545154e8-6052-43cc-afe9-8104e355bd57"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_27'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.7018
+                            },
+                            "uuid": "665cb7ca-fa71-42d7-9c5a-ca20da1ea883"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_28'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.7272
+                            },
+                            "uuid": "5fe40b8b-697d-4c40-a880-97000582edcf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_29'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.7526
+                            },
+                            "uuid": "00e0985b-7123-477d-9508-7a7641153f59"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_30'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.778
+                            },
+                            "uuid": "757692eb-ed4b-4787-b3de-75db49660369"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_DATA_31'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.8034
+                            },
+                            "uuid": "9c52f80c-2bff-476f-95dc-a6ac7af7fb7e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_BE_0'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.8542
+                            },
+                            "uuid": "94cca2cc-3d39-4af5-b6f7-f270e76d7b49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_BE_1'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.8796
+                            },
+                            "uuid": "99c28165-21cc-4fe4-8f05-3b8847a66f69"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_BE_2'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.905
+                            },
+                            "uuid": "420eaa35-2778-4512-831f-cc501d925f82"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FIFO_BE_3'",
+                            "pos": {
+                                "x": 2.2098,
+                                "y": 1.9304
+                            },
+                            "uuid": "b7a27492-26a6-427d-92d6-9ee895d022a3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FPGA_PROGRAM_B'",
+                            "pos": {
+                                "x": 2.8702,
+                                "y": 1.2192
+                            },
+                            "uuid": "d2176c24-6fa6-4722-aa23-31626e1d1ea4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FPGA_INIT_B'",
+                            "pos": {
+                                "x": 2.8702,
+                                "y": 1.4224
+                            },
+                            "uuid": "44a3fc38-6b02-439d-a870-f059eda9a2df"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'FPGA_DONE'",
+                            "pos": {
+                                "x": 2.8702,
+                                "y": 1.4478
+                            },
+                            "uuid": "5293b62c-aedd-42a5-ad7d-659eb121bcc9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'PPS_IN'",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 0.8636
+                            },
+                            "uuid": "a2f3145f-acce-4a22-b1af-bd14760c350d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'LED_STATUS'",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.4732
+                            },
+                            "uuid": "02291cb0-fd0a-435c-876c-664bf1492970"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'PPS_OUT'",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.6256
+                            },
+                            "uuid": "ae54e4c4-51a9-4edd-84dd-f1a959790c14"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'TRIGGER_IN'",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.8034
+                            },
+                            "uuid": "f9da1045-5f67-48ae-8fcc-600e586e13b7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                },
+                {
+                    "description": "Глобальная метка ни к чему не подключена",
+                    "items": [
+                        {
+                            "description": "Глобальная метка 'TRIGGER_OUT'",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.8288
+                            },
+                            "uuid": "57b229c6-16c5-48dc-9fbc-773f6ecdabc3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "global_label_dangling"
+                }
+            ]
+        },
+        {
+            "path": "/01_System/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/450a62e4-84ed-422b-abdd-358f3e683495",
+            "violations": []
+        },
+        {
+            "path": "/02_Zynq_PS/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/dafda55f-15b7-4fcd-a572-2d326f3ac4b7",
+            "violations": []
+        },
+        {
+            "path": "/03_Zynq_PL/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/521377c6-e91e-4e1f-91d1-98eab2f3f33e",
+            "violations": [
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод N17 [IO_L23P_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.635
+                            },
+                            "uuid": "8df1c801-5638-4816-9015-e7d8c30e0538"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод N18 [IO_L13P_T2_MRCC_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.6604
+                            },
+                            "uuid": "b63d655e-a59c-4c03-94ec-75e1e0c9bff5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод N20 [IO_L14P_T2_SRCC_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.6858
+                            },
+                            "uuid": "bdc18e4e-53c5-43d9-9a71-f43414b1a285"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод P15 [IO_L24P_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.7366
+                            },
+                            "uuid": "316eddea-837c-47a5-b427-5fdbf8ac0f20"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод P16 [IO_L24N_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.762
+                            },
+                            "uuid": "30a63334-cd5e-4752-b54e-895b9aa9b353"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод P18 [IO_L23N_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.7874
+                            },
+                            "uuid": "49d8d045-bc58-4820-a74d-ee758b160afe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод P19 [IO_L13N_T2_MRCC_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.8128
+                            },
+                            "uuid": "3af43585-43d0-4aee-a717-e485534272f8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод P20 [IO_L14N_T2_SRCC_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.8382
+                            },
+                            "uuid": "be1f7f2b-c3ea-4755-84db-23b50b613def"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод R16 [IO_L19P_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.889
+                            },
+                            "uuid": "eee31f4f-bdb5-44ec-b5b7-9ef854043d56"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод R17 [IO_L19N_T3_VREF_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.9144
+                            },
+                            "uuid": "42fd463d-657f-4758-832a-925530c56bd2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод R18 [IO_L20N_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.9398
+                            },
+                            "uuid": "bfce23d6-c75a-4ede-bfa5-74f701cd17fa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод R19 [IO_0_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.9652
+                            },
+                            "uuid": "ef4953b9-1d3c-4326-9527-6945739508cf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод T17 [IO_L20P_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.143
+                            },
+                            "uuid": "4b1c9a33-9fa1-4574-b2f9-481314260351"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод T19 [IO_25_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.1684
+                            },
+                            "uuid": "2fd43d94-033c-4ee7-95b5-165c18d76f27"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод T20 [IO_L15P_T2_DQS_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.1938
+                            },
+                            "uuid": "f24bd9cd-155c-4da7-a188-03883bbcd4b3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U14 [IO_L11P_T1_SRCC_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.27
+                            },
+                            "uuid": "666b2191-2847-40df-8732-9220a41a662d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U15 [IO_L11N_T1_SRCC_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.2954
+                            },
+                            "uuid": "800faed7-d4d2-4239-aef6-66c1a29c9a09"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U18 [IO_L12P_T1_MRCC_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.3462
+                            },
+                            "uuid": "ae248302-db6c-4041-9336-e010c19a83f4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U19 [IO_L12N_T1_MRCC_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.3716
+                            },
+                            "uuid": "da884847-5793-43e5-bd72-e3c350a86da9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U20 [IO_L15N_T2_DQS_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.397
+                            },
+                            "uuid": "3423db1c-0796-46c2-8942-2a8d044aab68"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V13 [IO_L3N_T0_DQS_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.4478
+                            },
+                            "uuid": "88c7b228-b6a4-4381-8934-1a7a233bf3b3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V16 [IO_L18P_T2_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.4986
+                            },
+                            "uuid": "5dbb7b23-4518-41dd-a8c4-4f1e3fc897cc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V17 [IO_L21P_T3_DQS_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.524
+                            },
+                            "uuid": "1d26c0ae-7fa9-4ed4-aa8d-28a03917b3b0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V18 [IO_L21N_T3_DQS_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.5494
+                            },
+                            "uuid": "5912aa8c-ea9d-42ee-a9cc-05bb470094c2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V20 [IO_L16P_T2_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.5748
+                            },
+                            "uuid": "9737d7b3-cb6f-4646-ac2a-9804974a1917"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W15 [IO_L10N_T1_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.651
+                            },
+                            "uuid": "7a1f04b0-20aa-42c6-b38c-d548d572dd88"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W16 [IO_L18N_T2_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.6764
+                            },
+                            "uuid": "77ad3094-9100-41ed-8e1a-22fdba8599a7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W18 [IO_L22P_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.7018
+                            },
+                            "uuid": "4512771f-dd90-4b56-bb8f-c86978484740"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W19 [IO_L22N_T3_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.7272
+                            },
+                            "uuid": "f8764084-45e1-41d4-b181-8bdb9baceda4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W20 [IO_L16N_T2_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.7526
+                            },
+                            "uuid": "19cf73e9-ba41-40ba-a804-a10f5d184609"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y18 [IO_L17P_T2_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.8542
+                            },
+                            "uuid": "f42355bf-aedd-45ff-a7c3-636476a06929"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y19 [IO_L17N_T2_34, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.8796
+                            },
+                            "uuid": "ef05dfea-2d2d-4627-95bf-adffd289c111"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод T5 [IO_L19P_T3_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.5019
+                            },
+                            "uuid": "940ca674-f257-4a6f-99c5-6d51c47ac6b5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод T9 [IO_L12P_T1_MRCC_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.5273
+                            },
+                            "uuid": "edc5ab29-b0a8-4106-b816-59365679140e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U5 [IO_L19N_T3_VREF_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.5527
+                            },
+                            "uuid": "e09b900b-6cb0-4e52-a897-4bb326d6d417"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U7 [IO_L11P_T1_SRCC_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.5781
+                            },
+                            "uuid": "f271a297-f7dc-46e7-b845-cb17e781f609"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U8 [IO_L17N_T2_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.6035
+                            },
+                            "uuid": "49a88a67-5517-4518-b668-2dd259454703"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U9 [IO_L17P_T2_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.6289
+                            },
+                            "uuid": "d5213491-353e-4b8d-885f-84931ca4ce0b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод U10 [IO_L12N_T1_MRCC_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.6543
+                            },
+                            "uuid": "da374033-67bb-450b-a436-7d3305472f86"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V5 [IO_L6N_T0_VREF_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.6797
+                            },
+                            "uuid": "c0c8b9c9-2ebc-452c-bb3b-9dd8f7ccd414"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V6 [IO_L22P_T3_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.7051
+                            },
+                            "uuid": "7411f1c9-edf4-4e74-a8e9-e83a9345a9e2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V7 [IO_L11N_T1_SRCC_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.7305
+                            },
+                            "uuid": "2943d4f6-d59e-4b79-9484-17ba1d4c7e8d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V8 [IO_L15P_T2_DQS_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.7559
+                            },
+                            "uuid": "6239eb11-022c-4f46-8341-8501a0fb2c8c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V10 [IO_L21N_T3_DQS_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.7813
+                            },
+                            "uuid": "2ef9b0c8-559d-4d1a-bb47-b5d7cb997b36"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод V11 [IO_L21P_T3_DQS_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.8067
+                            },
+                            "uuid": "b88af66a-fb99-4e16-b528-1bbeb3a111e4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W6 [IO_L22N_T3_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.8321
+                            },
+                            "uuid": "c4d57787-7285-475a-bf27-6fc54ef2b370"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W8 [IO_L15N_T2_DQS_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.8575
+                            },
+                            "uuid": "9d01eb35-5907-404c-9bb2-ff5e71ff6371"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W9 [IO_L16N_T2_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.8829
+                            },
+                            "uuid": "9259ef1d-88eb-482e-be16-b11c6f41fa7e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G14 [IO_0_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 0.9906
+                            },
+                            "uuid": "68c5f854-ba6e-4aa5-8145-d66d17c29c79"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G15 [IO_L19N_T3_VREF_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.016
+                            },
+                            "uuid": "cfe9d2d2-0233-4b6f-96b0-154e3c9ff6e9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W10 [IO_L16P_T2_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.9083
+                            },
+                            "uuid": "e7bf0b0e-f6b3-42a3-b3a8-ebbec7007b64"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G19 [IO_L18P_T2_AD13P_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.0922
+                            },
+                            "uuid": "682da3dd-3a8b-4541-8851-75f26bb8a631"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод W11 [IO_L18P_T2_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.9337
+                            },
+                            "uuid": "8c6f39f7-3844-49fc-9cb2-97e2ac12b164"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G20 [IO_L18N_T2_AD13N_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.1176
+                            },
+                            "uuid": "41e22474-09e8-4382-b59c-be0f27f07ecd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод H15 [IO_L19P_T3_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.143
+                            },
+                            "uuid": "64d0ab16-59bc-4b51-b541-a51a7a8c2ade"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y6 [IO_L13N_T2_MRCC_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.9591
+                            },
+                            "uuid": "45b1f1a2-ee66-4306-879e-7885f9f9de59"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод H17 [IO_L13N_T2_MRCC_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.1938
+                            },
+                            "uuid": "0a857f33-df62-465d-8260-9038cb0756d6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод H18 [IO_L14N_T2_AD4N_SRCC_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.2192
+                            },
+                            "uuid": "c6468bf5-9cbc-4aeb-8509-c2c18eb0fd13"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y7 [IO_L13P_T2_MRCC_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 2.9845
+                            },
+                            "uuid": "e21f8a5b-f628-4127-96d9-5da7983db049"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод H20 [IO_L17N_T2_AD5N_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.2446
+                            },
+                            "uuid": "6fa87b5b-c486-4b7b-a7f1-645709469e5c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод J14 [IO_L20N_T3_AD6N_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.27
+                            },
+                            "uuid": "33133d2c-a3c2-4f95-8862-311a2a21732c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y8 [IO_L14N_T2_SRCC_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 3.0099
+                            },
+                            "uuid": "e1756e01-26fb-4253-a736-f6bb5ff0edee"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод J15 [IO_25_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.2954
+                            },
+                            "uuid": "2ef6887c-0453-4685-b6f3-b99299e2cbd9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод J16 [IO_L24N_T3_AD15N_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.3208
+                            },
+                            "uuid": "89e0a87a-91a2-4ea4-a2e5-838abc20497a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y9 [IO_L14P_T2_SRCC_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 3.0353
+                            },
+                            "uuid": "759f06be-3dbf-4439-9596-d0011e593a1e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод J20 [IO_L17P_T2_AD5P_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.397
+                            },
+                            "uuid": "323e73ce-7799-4f60-9bb4-5754e7f5cc3b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y11 [IO_L18N_T2_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 3.0607
+                            },
+                            "uuid": "8d79e678-1882-4874-9064-f65dc9abe692"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод K14 [IO_L20P_T3_AD6P_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.4224
+                            },
+                            "uuid": "921c7f9c-af78-4ac1-b141-7c6bd663ea24"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод K16 [IO_L24P_T3_AD15P_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.4478
+                            },
+                            "uuid": "4ecedd9b-e94a-4452-a875-58f23e682e0b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y12 [IO_L20P_T3_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 3.0861
+                            },
+                            "uuid": "98195d8f-153f-483d-b936-bb5398ae8866"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод K18 [IO_L12N_T1_MRCC_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.4986
+                            },
+                            "uuid": "4b988898-23e1-4c84-ae0b-e809927204f6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод Y13 [IO_L20N_T3_13, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 3.1115
+                            },
+                            "uuid": "bda2311b-0135-4a03-810d-59786668f3a2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод L14 [IO_L22P_T3_AD7P_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.5494
+                            },
+                            "uuid": "39064a0c-a231-4921-827e-058f975ba330"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод L15 [IO_L22N_T3_AD7N_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.5748
+                            },
+                            "uuid": "fbe39a1c-c8e8-492b-a388-10815b98f891"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод L17 [IO_L11N_T1_SRCC_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.6256
+                            },
+                            "uuid": "6c0d9e6a-6108-4a84-a814-b6869e3ae987"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод M14 [IO_L23P_T3_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.7018
+                            },
+                            "uuid": "ec5ab282-27f8-48d1-9ec3-66760d09b2c5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод M15 [IO_L23N_T3_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.7272
+                            },
+                            "uuid": "54fdaffb-496a-40e8-b25f-d12f72d74b80"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод N15 [IO_L21P_T3_DQS_AD14P_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.8542
+                            },
+                            "uuid": "a8c2a95e-e992-49d8-a1c5-37f43b038b73"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Вывод не подсоединён",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод N16 [IO_L21N_T3_DQS_AD14N_35, Двунаправленный, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.8796
+                            },
+                            "uuid": "69ad44eb-81f9-4a60-ae2c-93e4429ca670"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        },
+        {
+            "path": "/04_Zynq_Power/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/74ffe2b4-f0f3-4739-883c-e29c4b327a42",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G7 [VCCPINT, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.5461
+                            },
+                            "uuid": "ca758a82-f2b8-4332-b4c1-33697c149c2d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод F8 [VCCPAUX, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.8255
+                            },
+                            "uuid": "8ad8c4f3-915d-4f00-8178-1a769be34184"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G8 [VCCPLL, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.0668
+                            },
+                            "uuid": "c81ac62f-a825-405d-a266-4f40dde8783b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод A3 [VCCO_DDR_502, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.1557
+                            },
+                            "uuid": "8aaf9f36-b3b3-4dfa-acb8-b5e97d3c6b2b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод G11 [VCCBRAM, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 0.9271
+                            },
+                            "uuid": "924eb3ae-d488-4d62-8aed-22f7a6d6fa3b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод K6 [VCCO_0, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.3081
+                            },
+                            "uuid": "9d3f0ef3-3759-46b8-8f02-f56b7053afaf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод A13 [VCCO_MIO1_501, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.7145
+                            },
+                            "uuid": "118d580f-6599-4741-906b-c8ebed11b96e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод J9 [VCCADC_0, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.9304
+                            },
+                            "uuid": "7325b873-1582-4d3c-8e34-3f306fe8953f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод C19 [VCCO_35, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.0922,
+                                "y": 1.8415
+                            },
+                            "uuid": "9acf6c2a-6479-45e6-8a58-692baf43099a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод A8 [GND, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 2.3622
+                            },
+                            "uuid": "498922b1-3540-42f3-9f71-6363366c8b36"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/05_DDR3/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/05f49768-0ab6-49b7-8acf-35d2f67178b7",
+            "violations": []
+        },
+        {
+            "path": "/06_AD9364_Digital/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/1ab7db25-8c50-46c5-825d-1027c88a2f21",
+            "violations": []
+        },
+        {
+            "path": "/07_AD9364_RF/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/76950c90-83fb-4320-b78b-91ef391ff320",
+            "violations": []
+        },
+        {
+            "path": "/08_AD9364_Power/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/77449cd8-8f8f-42f4-8b21-55ae791b80cc",
+            "violations": []
+        },
+        {
+            "path": "/09_Clocking/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/1256ae4f-756a-4c18-90ea-f49af84e5869",
+            "violations": []
+        },
+        {
+            "path": "/10_USB/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/181ec8c3-9a71-40a4-a146-44f1042e6de3",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Вывод 5 [VDD12, Вход питания, Линия]",
+                            "pos": {
+                                "x": 3.2766,
+                                "y": 0.8636
+                            },
+                            "uuid": "eaeb8424-9b54-4793-a7de-2f62014516cf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Вывод 21 [VBAT, Вход питания, Линия]",
+                            "pos": {
+                                "x": 3.4036,
+                                "y": 3.2258
+                            },
+                            "uuid": "64543cca-b20b-404b-a7d4-69823c05b5d3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Вывод 4 [VPHY, Вход питания, Линия]",
+                            "pos": {
+                                "x": 6.35,
+                                "y": 0.8636
+                            },
+                            "uuid": "25a0c995-fcde-4eae-8cbd-11ea302277c4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/10_USB/10A_FIFO/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/181ec8c3-9a71-40a4-a146-44f1042e6de3/11c81548-e2d2-4bc0-96c6-974a89c9eb45",
+            "violations": [
+                {
+                    "description": "Вход не подключён ни к одному из выходов",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Вывод 15 [~{RESET}, Вход, Линия]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 0.8382
+                            },
+                            "uuid": "7d187cc2-9d50-4750-bb43-acfba42ac483"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Вход не подключён ни к одному из выходов",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Вывод 11 [~{WR}, Вход, Линия]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 0.889
+                            },
+                            "uuid": "a086e61f-c65a-44d2-8198-addfe53b5a98"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Вход не подключён ни к одному из выходов",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Вывод 12 [~{RD}, Вход, Линия]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 0.9144
+                            },
+                            "uuid": "fedba06f-ec08-4efb-af78-917c8bb5ad57"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Вход не подключён ни к одному из выходов",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Вывод 13 [~{OE}, Вход, Линия]",
+                            "pos": {
+                                "x": 1.651,
+                                "y": 0.9398
+                            },
+                            "uuid": "462cd903-a78a-44de-921d-fc4e92188d8f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Вывод 37 [VBUS, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.8034,
+                                "y": 0.7366
+                            },
+                            "uuid": "5b8caedd-9d3c-4247-8176-34a22b2f3335"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/12_Boot_Storage/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/ad61b8f3-1212-46ce-a9ef-059ca0dc6094",
+            "violations": []
+        },
+        {
+            "path": "/13_Power_Management/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U20 Вывод 8 [IN, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.9271,
+                                "y": 0.9144
+                            },
+                            "uuid": "48845e37-b455-4962-b5b4-826604890c20"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U25 Вывод 10 [VIN, Вход питания, Линия]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 2.3876
+                            },
+                            "uuid": "76e12890-1e63-46f4-aa68-ed95643a1fcd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U38 Вывод 9 [IN, Вход питания, Линия]",
+                            "pos": {
+                                "x": 3.8354,
+                                "y": 7.0104
+                            },
+                            "uuid": "92b64377-4afd-4876-bd49-0067107c83d3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/14_Debug/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/5155bb83-04c8-4074-a68b-4c622bf7c666",
+            "violations": [
+                {
+                    "description": "Вход не подключён ни к одному из выходов",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Вывод L6 [PROGRAM_B_0, Вход, Линия]",
+                            "pos": {
+                                "x": 2.9718,
+                                "y": 1.2192
+                            },
+                            "uuid": "47e4010c-0971-4a3e-ab6f-f75e382f3473"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/15_Synchronization/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6",
+            "violations": []
+        },
+        {
+            "path": "/10_USB/10B_PD/",
+            "uuid_path": "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/181ec8c3-9a71-40a4-a146-44f1042e6de3/2b080a3f-18a7-4e15-b964-92b8c239e5fa",
+            "violations": [
+                {
+                    "description": "Вход питания не подключён ни к одному выходу питания",
+                    "items": [
+                        {
+                            "description": "Symbol U10 Вывод 24 [VDD, Вход питания, Линия]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 0.9017
+                            },
+                            "uuid": "9cdc9ed1-adda-4fa2-9f95-c01ace93b5af"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        }
+    ],
+    "source": "RPU-1.kicad_sch"
+}

@@ -1,0 +1,99 @@
+9.0.7
+Найдено 90 нарушений
+Отчёт ERC сохранен в docs/validation/debug14/ERC.json
+Найдено 0 нарушений
+Найдено 306 неподключенных элементов
+Отчет DRC сохранен в docs/validation/debug14/DRC.json
+Начерчено в 'docs/validation/debug14/Debug.pdf'.
+Готово.
+Начерчено в 'docs/validation/debug14/PL-020.pdf'.
+Готово.
+PASS: power BOM, pin/pad sets, sequencing nets, reset, DDR references and nominal dividers.
+PASS:14 child sheets, 60 matching ports, unique UUIDs;400 SoC balls;32 DQ/4 DQS lanes; reserved/config ties;3 PCB footprints/592pad net parity; local library paths. Electrical completeness NOT asserted.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS: MIO0..53, 010/020 maps, PS clock, POR, SRST, boot straps and JP1.
+PASS: 75 shared CLG400 PS_DDR balls, 2 x 96 DRAM balls, CA, CK, RESET, DCI, ZQ and bypass.
+PASS: storage BOM, flash, boot nets, SD0, six ESD channels, supplies and pad geometry.
+PASS: AD9364 144 ball names and lands, 67 power-unit pins, VCO RC, bias, reset and sequencing.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 06 — 39 общих назначений CLG400, 38 прямых цепей и сброс через U44.
+PASS 06 — все 57 выводов U43A/B, питание банков 34/35, H12, GND, NC и R570–R577.
+PASS 07 — один U43, 144 шара, 14 цепей RF, GND, питание TX, NC, 17 позиций и 5 посадочных мест.
+PASS 09 — 23 компонента, U43E, Y14 обеих CLG400, PS_CLK, питание, выбор и обе ветви 40 МГц.
+PASS 09 — номера, координаты и размеры площадок ECS, TI DBV0005A и RSE0010A.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS XC7Z020 — 57 конденсаторов и 2 феррита.
+PASS XC7Z010 — 54 конденсаторов и 2 феррита.
+PASS 04 — все 400 шаров, 124 общих вывода питания и земли, банки, XADC, PLL, VCCBATT и резервные выводы.
+PASS 04 — цепи от PD_VSNK через U23 и семь DC/DC до U1, фильтры, PG_CORE и варианты BOM.
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 15 — четыре цепи J7 ↔ PL на обеих CLG400, питание, ESD, отдельный RF_SYNC_IN.
+PASS 15 — 19 позиций BOM, назначения TI и JST, шесть посадочных мест.
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 03 — 100 общих HR I/O, 88 назначений, 12 свободных, 25 исключений банка 13.
+PASS 03 — U8, 42 линии FIFO, подтяжки, RC, питание, 87 портов XDC и MRCC P на U18 и K17.
+PASS: USB2, ULPI, debug, SuperSpeed, FIFO, both orientations, PD power domains and pin/pad sets.
+Начерчено в 'docs/validation/debug14/USB.pdf'.
+Готово.
+Найдено 90 нарушений
+Отчёт ERC сохранен в <temp>/check.json
+Найдено 90 нарушений
+Отчёт ERC сохранен в <temp>/check.json
+Начерчено в 'docs/validation/debug14/PL-010.pdf'.
+Готово.
+Начерчено в 'docs/validation/debug14/Debug-010.pdf'.
+Готово.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS XC7Z020 — 57 конденсаторов и 2 феррита.
+PASS XC7Z010 — 54 конденсаторов и 2 феррита.
+PASS 04 — все 400 шаров, 124 общих вывода питания и земли, банки, XADC, PLL, VCCBATT и резервные выводы.
+PASS 04 — цепи от PD_VSNK через U23 и семь DC/DC до U1, фильтры, PG_CORE и варианты BOM.
+PASS XC7Z010 — 375 совпадающих шаров, 25 одиночных NC. ERC 90 → 90, новых 0.
+Проверка экспорта XC7Z020
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 14 — JTAG, UART1, DIR/OE, J1/J2, PROGRAM_B, INIT_B, DONE и LED на обеих CLG400.
+PASS 14 — 40 позиций, 6 медных мостов, питание U4 и U51–53, номера и геометрия площадок.
+Проверка экспорта XC7Z010
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 14 — JTAG, UART1, DIR/OE, J1/J2, PROGRAM_B, INIT_B, DONE и LED на обеих CLG400.
+PASS 14 — 40 позиций, 6 медных мостов, питание U4 и U51–53, номера и геометрия площадок.
+PASS — матрицы отладки обеих сборок совпали.
+Сохранено 2453 из 2468 контактов с цепью, функцией и типом. Все выводы U1 и J1/J2 без изменений. Добавлено 103.
+Изменения по списку из 15 контактов
+C325.1 +3V3_CONFIG → +3V3_USB
+C326.1 +3V3_CONFIG → +3V3_USB
+C327.1 +3V3_CONFIG → +3V3_USB
+C328.1 +3V3_CONFIG → +3V3_USB
+JP2.2 JTAG_TCK → DBG_TCK
+JP3.2 JTAG_TDI → DBG_TDI
+JP4.2 JTAG_TMS → DBG_TMS
+JP5.2 JTAG_TDO → DBG_TDO
+JP6.2 UART_RX → DBG_TXD
+JP7.2 UART_TX → DBG_RXD
+U4.20 +3V3_CONFIG → +3V3_USB
+U4.24 unconnected-(U4-ADBUS7-Pad24) → DBG_EN_N
+U4.31 +3V3_CONFIG → +3V3_USB
+U4.42 +3V3_CONFIG → +3V3_USB
+U4.56 +3V3_CONFIG → +3V3_USB
+Все 60 иерархических портов совпали по UUID, координатам, имени и направлению. На корне добавлены только шесть проводников листа 14.
+ERC — до 74 после 90 на листе 14 замечаний нет.
+Впервые отражены на корне, существовали без соединения до 14 — +1V3_RF_A, +1V3_RF_D, +1V8_RF_IO, DDR_A[0..14], DDR_CK_N, DDR_CK_P, DDR_DQS_N[0..3], DDR_DQS_P[0..3], DDR_DQ[0..31], EXT_REF_IN, PS_CLK, PS_CLK, PS_POR_B, PS_SRST_B, QSPI_CS_B, QSPI_DQ[0..3], QSPI_SCK, REF_SELECT, RF_DATA_CLK, RF_DATA_CLK, RF_FB_CLK, RF_FB_CLK, RF_REF_CLK, RF_RX_DATA[0..11], RF_RX_DATA[0..11], RF_RX_FRAME, RF_RX_FRAME, RF_TX_DATA[0..11], RF_TX_DATA[0..11], RF_TX_FRAME, RF_TX_FRAME, SD0_CLK, SD0_CMD, SD0_D[0..3]
+Ушли из отчёта {'pin_not_connected': 7, 'label_dangling': 6, 'global_label_dangling': 4, 'pin_not_driven': 1}
+Добавлены в отчёт {'pin_not_connected': 34}
+PASS 14 — обнаружена перестановка U52.1 U52.2 / Питание / DIR / +3V3_USB
+PASS 14 — обнаружена перестановка U4.18 U4.19 / /10_USB/FTDI_TMS / U4.19 JP4.1
+PASS 14 — обнаружена перестановка U51.8 U51.7 / Питание / DIR / +3V3_USB
+PASS 14 — обнаружена перестановка U51.9 U51.10 / Питание / DIR / GND
+PASS 14 — обнаружена перестановка U52.15 U52.16 / Питание / DIR / +3V3_USB
+PASS 14 — обнаружена перестановка U52.13 U52.14 / UART_TX / U52.14 R628.1
+PASS 14 — обнаружена перестановка U4.24 U4.23 / DBG_EN_N / U4.24 R620.1
+PASS 14 — обнаружена перестановка U4.20 U1.K6 / Питание / DIR / +3V3_USB
+PASS 14 — обнаружена перестановка U1.B12 U1.C12 / UART_RX / U1.C12 J2.3 R628.2 R634.2
+PASS 14 — обнаружена перестановка U1.F6 U1.F9 / JTAG_TCK / U1.F9 J1.3 R624.2 R630.2
+PASS 14 — обнаружена перестановка R640.2 R641.2 / FPGA_PROGRAM_B / U1.L6 R640.2 TP60.1
+PASS 14 — обнаружена перестановка J1.1 J2.4 / Питание / DIR / +3V3_CONFIG
+PASS 14 — обнаружена перестановка D4.1 D4.2 / Net-(D4-A) / D4.1 U53.4
+PASS 14 — обнаружена перестановка U1.V15 U1.T5 / LED_STATUS / U1.V15 R643.1 U53.2

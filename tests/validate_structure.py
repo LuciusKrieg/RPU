@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Task002 native structure, all-ball identity, net membership and PCB parity checks."""
+"""Контроль иерархии, BGA, цепей и размещённых компонентов KiCad."""
 from pathlib import Path
 import sys,json,csv,collections,xml.etree.ElementTree as E,argparse
 P=Path(__file__).resolve().parents[1];sys.path.insert(0,str(P/'scripts'))
@@ -32,8 +32,19 @@ rf=list(csv.DictReader((H/'pinout/ad9364-digital-allocation.csv').open()));asser
 assert next(r for r in rf if r['signal']=='RF_DATA_CLK')['zynq_ball']=='K17'
 assert all(r['bank'] in ['34','35'] and r['io_standard']=='LVCMOS18' for r in rf)
 # Actual KiCad-exported net membership, not merely labels in a source generator.
-parser=argparse.ArgumentParser();parser.add_argument('--netlist',default=str(P/'docs/validation/task002/core-netlist.xml'));args=parser.parse_args()
-r=E.parse(args.netlist).getroot();by_pin={};by_net={}
+parser = argparse.ArgumentParser()
+parser.add_argument('--netlist', type=Path, help='Свежий XML KiCad. Без параметра экспорт выполняется во временный каталог.')
+args = parser.parse_args()
+if args.netlist:
+    r = E.parse(args.netlist).getroot()
+else:
+    import subprocess, tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        target = Path(tmp) / 'netlist.xml'
+        subprocess.run(['kicad-cli', 'sch', 'export', 'netlist', '--format', 'kicadxml',
+                        '-o', target, H/'RPU-1.kicad_sch'], check=True)
+        r = E.parse(target).getroot()
+by_pin={};by_net={}
 for net in r.findall('./nets/net'):
  name=net.attrib['name'].lstrip('/');members={(n.attrib['ref'],n.attrib['pin']) for n in net.findall('node')};by_net[name]=members
  for member in members:
@@ -47,20 +58,66 @@ for i in range(4):
 assert by_pin[('U1','F10')].startswith('unconnected-'),'RSVDGND must not be grounded by its name'
 for ball in ['N6','R6','T6','M6']:assert by_pin[('U1',ball)]=='+3V3_CONFIG'
 for ball in ['F11','U13']:assert by_pin[('U1',ball)]=='GND'
-board=load(H/'RPU-1.kicad_pcb');assert len(get(board,'footprint'))==3
+board = load(H/'RPU-1.kicad_pcb')
+symbols = {c.get('ref'): c for c in r.findall('./components/comp')}
+footprints = get(board, 'footprint')
+assert len(footprints) == len(symbols) and {'U1','U2','U3'} <= symbols.keys()
+raw_names = {(p.get('ref'), p.get('pin')): n.get('name')
+             for n in r.findall('./nets/net') for p in n.findall('node')}
+physical_pins = set()
+placed = set()
+numbered = 0
+netcodes = {n[1]: n[2] for n in get(board, 'net')}
+assert len(netcodes) == len(get(board,'net'))
+board_ids = [u[1] for u in walk(board) if u and u[0] == 'uuid']
+assert len(board_ids) == len(set(board_ids)), 'Повтор UUID на плате'
 seen=set()
 for n in board:
  if isinstance(n,list) and n and n[0]=='net':seen.add(n[1])
  if isinstance(n,list) and n and n[0]=='footprint':
   for p in get(n,'pad'):
    if get(p,'net'):assert get(p,'net')[0][1] in seen,'Net definitions must precede footprint pads for native loader'
-assert not get(board,'segment') and not get(board,'via') and not get(board,'zone')
+# Пробная трассировка должна использовать только цепи, имеющиеся на схеме.
+assert get(board, 'segment') and get(board, 'via') and get(board, 'zone')
+for kind in ('segment', 'via', 'zone'):
+    for item in get(board, kind):
+        code = get(item, 'net')[0][1]
+        if kind == 'zone' and get(item, 'keepout'):
+            assert code == '0'
+            continue
+        name = netcodes[code]
+        assert name and not name.startswith('unconnected-') and name in raw_names.values(), (kind, code, name)
 assert len([x for x in get(board,'gr_line') if get(x,'layer')[0][1]=='Edge.Cuts'])==4
-for fp in get(board,'footprint'):
- ref=next(x[2] for x in get(fp,'property') if x[1]=='Reference')
- for pad in get(fp,'pad'):
-  actual=get(pad,'net');expect=by_pin.get((ref,pad[1]));assert (actual[0][2].lstrip('/') if actual else None)==expect,(ref,pad[1],expect)
+for fp in footprints:
+    fields = {p[1]: p[2] for p in get(fp, 'property')}
+    ref = fields['Reference']
+    assert ref not in placed and ref in symbols, ref
+    placed.add(ref)
+    c = symbols[ref]
+    assert fp[1] == c.findtext('footprint') and fields['Value'] == c.findtext('value'), ref
+    paths = {c.find('sheetpath').get('tstamps') + t for t in c.findtext('tstamps').split()}
+    assert get(fp,'path')[0][1] in paths, ref
+    dnp = any('dnp' in a for a in get(fp, 'attr'))
+    assert dnp == (c.find('./property[@name="dnp"]') is not None), ref
+    for pad in get(fp, 'pad'):
+        actual = get(pad, 'net')
+        if not pad[1]:
+            assert not actual, (ref, 'Цепь на ненумерованной площадке')
+            continue
+        key = (ref, pad[1])
+        numbered += 1
+        physical_pins.add(key)
+        assert len(actual) == 1 and netcodes[actual[0][1]] == actual[0][2], key
+        # KiCad экранирует косую черту в имени NC некоторых выводов USB5744.
+        name = actual[0][2].replace('{slash}', '/')
+        assert name == raw_names[key], (key, name, raw_names[key])
+assert placed == set(symbols) and physical_pins == set(by_pin)
+assert sum(len(get(f,'pad')) for f in footprints if f[1].startswith('RPU_BGA:')
+           and f[1] == symbols['U1'].findtext('footprint')) == 400
+assert sum(len(get(f,'pad')) for f in footprints
+           if f[1] == symbols['U2'].findtext('footprint')) == 192
 for table in ['sym-lib-table','fp-lib-table']:
  for lib in get(load(H/table),'lib'):
   uri=get(lib,'uri')[0][1];assert uri.startswith('${KIPRJMOD}/') and (H/uri.removeprefix('${KIPRJMOD}/')).exists(),uri
-print(f'PASS:14 child sheets, {ports} matching ports, unique UUIDs;400 SoC balls;32 DQ/4 DQS lanes; reserved/config ties;3 PCB footprints/592pad net parity; local library paths. Electrical completeness NOT asserted.')
+print(f'PASS — 14 дочерних листов, портов {ports}, UUID, 400 шаров U1, 32 DQ / 4 DQS, '
+      f'CFGBVS, PUDC_B, {len(placed)} позиций и нумерованных площадок {numbered}.')

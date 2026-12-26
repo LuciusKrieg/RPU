@@ -1,0 +1,71 @@
+9.0.7
+Найдено 74 нарушений
+Отчёт ERC сохранен в docs/validation/sync15/ERC.json
+Найдено 0 нарушений
+Найдено 306 неподключенных элементов
+Отчет DRC сохранен в docs/validation/sync15/DRC.json
+Начерчено в 'docs/validation/sync15/Synchronization.pdf'.
+Готово.
+Начерчено в 'docs/validation/sync15/PL-020.pdf'.
+Готово.
+PASS: power BOM, pin/pad sets, sequencing nets, reset, DDR references and nominal dividers.
+PASS:14 child sheets, 60 matching ports, unique UUIDs;400 SoC balls;32 DQ/4 DQS lanes; reserved/config ties;3 PCB footprints/592pad net parity; local library paths. Electrical completeness NOT asserted.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS: MIO0..53, 010/020 maps, PS clock, POR, SRST, boot straps and JP1.
+PASS: 75 shared CLG400 PS_DDR balls, 2 x 96 DRAM balls, CA, CK, RESET, DCI, ZQ and bypass.
+PASS: storage BOM, flash, boot nets, SD0, six ESD channels, supplies and pad geometry.
+PASS: AD9364 144 ball names and lands, 67 power-unit pins, VCO RC, bias, reset and sequencing.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 06 — 39 общих назначений CLG400, 38 прямых цепей и сброс через U44.
+PASS 06 — все 57 выводов U43A/B, питание банков 34/35, H12, GND, NC и R570–R577.
+PASS 07 — один U43, 144 шара, 14 цепей RF, GND, питание TX, NC, 17 позиций и 5 посадочных мест.
+PASS 09 — 23 компонента, U43E, Y14 обеих CLG400, PS_CLK, питание, выбор и обе ветви 40 МГц.
+PASS 09 — номера, координаты и размеры площадок ECS, TI DBV0005A и RSE0010A.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS XC7Z020 — 57 конденсаторов и 2 феррита.
+PASS XC7Z010 — 54 конденсаторов и 2 феррита.
+PASS 04 — все 400 шаров, 124 общих вывода питания и земли, банки, XADC, PLL, VCCBATT и резервные выводы.
+PASS 04 — цепи от PD_VSNK через U23 и семь DC/DC до U1, фильтры, PG_CORE и варианты BOM.
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 03 — 100 общих HR I/O, 88 назначений, 12 свободных, 25 исключений банка 13.
+PASS 03 — U8, 42 линии FIFO, подтяжки, RC, питание, 87 портов XDC и MRCC P на U18 и K17.
+PASS: USB2, ULPI, debug, SuperSpeed, FIFO, both orientations, PD power domains and pin/pad sets.
+Найдено 74 нарушений
+Отчёт ERC сохранен в <temp>/check.json
+Найдено 74 нарушений
+Отчёт ERC сохранен в <temp>/check.json
+Начерчено в 'docs/validation/sync15/PL-010.pdf'.
+Готово.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS XC7Z020 — 57 конденсаторов и 2 феррита.
+PASS XC7Z010 — 54 конденсаторов и 2 феррита.
+PASS 04 — все 400 шаров, 124 общих вывода питания и земли, банки, XADC, PLL, VCCBATT и резервные выводы.
+PASS 04 — цепи от PD_VSNK через U23 и семь DC/DC до U1, фильтры, PG_CORE и варианты BOM.
+PASS XC7Z010 — 375 совпадающих шаров, 25 одиночных NC. ERC 74 → 74, новых 0.
+Проверка экспорта XC7Z020
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 15 — четыре цепи J7 ↔ PL на обеих CLG400, питание, ESD, отдельный RF_SYNC_IN.
+PASS 15 — 19 позиций BOM, назначения TI и JST, шесть посадочных мест.
+Проверка экспорта XC7Z010
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 15 — четыре цепи J7 ↔ PL на обеих CLG400, питание, ESD, отдельный RF_SYNC_IN.
+PASS 15 — 19 позиций BOM, назначения TI и JST, шесть посадочных мест.
+PASS — матрицы синхронизации обеих сборок совпали.
+PASS — все 2405 исходных контактов сохранили цепь, имя функции и тип. Добавлено 63 контакта.
+PASS — все порты корня сохранили UUID, изменены направления только у четырёх портов 15.
+ERC — до 97 после 74 , на листе 15 замечаний нет.
+Впервые отражены в ERC на корне, существовали без соединения до 15 — POWER_ENABLE, RF_RX_N, RF_RX_P, RF_TX_N, RF_TX_P, SYSTEM_PGOOD, USB_VBUS
+Ушли из отчёта {'pin_not_connected': 22, 'label_dangling': 4, 'global_label_dangling': 4}
+Добавлены в отчёт {'pin_not_connected': 7}
+PASS 15 — обнаружена перестановка U48.2 U48.3 / Питание / GND
+PASS 15 — обнаружена перестановка U1.R14 U1.Y16 / PPS_IN / U1.R14 R604.2
+PASS 15 — обнаружена перестановка U1.W14 U1.Y17 / PPS_OUT / U1.W14 R606.1 U49.2
+PASS 15 — обнаружена перестановка U49.1 U49.8 / Питание / +1V8_PL_IO
+PASS 15 — обнаружена перестановка U49.5 U49.4 / Питание / +1V8_PL_IO
+PASS 15 — обнаружена перестановка U50.1 U50.5 / /15_Synchronization/PPS_IN_3V3 / J7.1 U50.1 R600.1 R602.1
+PASS 15 — обнаружена перестановка J7.1 J7.2 / Питание / GND
+PASS 15 — обнаружена перестановка U1.T5 U1.W14 / PPS_OUT / U1.W14 R606.1 U49.2
+PASS 15 — обнаружена перестановка U1.P14 U1.R14 / RF_SYNC_IN / U1.P14 U43.H5 R577.1

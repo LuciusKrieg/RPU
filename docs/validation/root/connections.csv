@@ -1,0 +1,219 @@
+net,sheet_ports,contact_count,contacts
++1V0_PL,04_Zynq_Power(input) 13_Power_Management(output),28,C100.1 C101.1 C102.1 C103.1 C104.1 C105.1 C106.1 C107.1 C108.1 C109.1 C202.1 C626.1 C627.1 C628.1 C629.1 L23.2 R412.1 U1.G11 U1.G13 U1.H10 U1.H12 U1.J13 U1.K12 U1.L13 U1.M12 U1.N13 U1.P12 U1.R13
++1V0_PS,04_Zynq_Power(input) 13_Power_Management(output),17,C113.1 C114.1 C115.1 C116.1 C117.1 C621.1 C622.1 L22.2 R410.1 R439.1 U1.G7 U1.J7 U1.L7 U1.N7 U1.P8 U1.R7 U25.14
++1V2_USB_HUB,10_USB(input) 13_Power_Management(output),22,C302.1 C303.1 C304.1 C305.1 C306.1 C307.1 C308.1 C309.1 C314.1 C677.1 C678.1 L30.2 R434.1 U34.14 U5.12 U5.15 U5.21 U5.28 U5.33 U5.43 U5.49 U5.5
++1V35_DDR,04_Zynq_Power(input) 05_DDR3(input) 13_Power_Management(output),82,C121.1 C122.1 C123.1 C124.1 C125.1 C126.1 C664.1 C665.1 C670.1 C671.1 C800.1 C801.1 C802.1 C803.1 C804.1 C805.1 C806.1 C807.1 C808.1 C809.1 C810.1 C811.1 C812.1 C813.1 C814.1 C815.1 C816.1 C817.1 C818.1 C819.1 L29.2 R4.1 R430.1 R432.1 U1.A3 U1.D2 U1.E5 U1.G1 U1.H4 U1.L3 U1.P2 U1.R5 U1.U1 U1.V4 U2.A1 U2.A8 U2.B2 U2.C1 U2.C9 U2.D2 U2.D9 U2.E9 U2.F1 U2.G7 U2.H2 U2.H9 U2.K2 U2.K8 U2.N1 U2.N9 U2.R1 U2.R9 U3.A1 U3.A8 U3.B2 U3.C1 U3.C9 U3.D2 U3.D9 U3.E9 U3.F1 U3.G7 U3.H2 U3.H9 U3.K2 U3.K8 U3.N1 U3.N9 U3.R1 U3.R9 U32.14 U33.2
++1V3_RF_A,08_AD9364_Power(input) 09_Clocking(input) 13_Power_Management(output),24,C694.1 C696.1 C850.1 C851.1 C852.1 C853.1 C854.1 C855.1 C856.1 C857.1 C858.1 C859.1 C860.1 C861.1 R447.1 U38.1 U38.2 U43.B10 U43.B9 U43.E2 U43.F2 U43.J3 U43.K3 U45.3
++1V3_RF_D,07_AD9364_RF(input) 08_AD9364_Power(input) 13_Power_Management(output),37,C698.1 C700.1 C862.1 C863.1 C864.1 C865.1 C866.1 C867.1 C868.1 C869.1 C870.1 C871.1 C872.1 C873.1 C874.1 C904.1 C905.1 C906.1 L42.1 L43.1 R450.1 R453.1 R565.1 R590.2 R591.2 U39.1 U39.2 U43.A10 U43.A7 U43.A8 U43.A9 U43.B8 U43.D2 U43.D3 U43.E3 U43.F12 U43.K4
++1V8_AUX,04_Zynq_Power(input) 10_USB(input) 13_Power_Management(output),28,C110.1 C111.1 C112.1 C118.1 C119.1 C120.1 C318.1 C319.1 C644.1 C645.1 FB1.1 FB2.1 L25.2 R420.1 U1.F8 U1.G9 U1.H8 U1.J11 U1.K8 U1.L11 U1.M8 U1.N11 U1.N9 U1.P10 U1.R9 U28.14 U6.28 U6.30
++1V8_PL_IO,04_Zynq_Power(input) 08_AD9364_Power(input) 09_Clocking(input) 13_Power_Management(output),73,C133.1 C134.1 C135.1 C136.1 C137.1 C138.1 C139.1 C140.1 C141.1 C142.1 C143.1 C144.1 C145.1 C146.1 C147.1 C148.1 C149.1 C150.1 C151.1 C410.1 C411.1 C412.1 C413.1 C659.1 C660.1 C875.1 C876.1 C877.1 C878.1 C884.1 C893.1 C910.1 C911.1 C924.1 L28.2 R202.1 R204.1 R207.1 R208.1 R209.1 R428.1 R563.1 R567.1 R570.1 R573.1 U1.C19 U1.F18 U1.H14 U1.J17 U1.K20 U1.M16 U1.N19 U1.R15 U1.T18 U1.T8 U1.U11 U1.V14 U1.W17 U1.W7 U1.Y10 U1.Y20 U31.14 U43.H12 U44.5 U46.5 U48.5 U49.1 U49.5 U53.5 U8.14 U8.49 U8.59 U8.68
++3V3_AON,10_USB(input) 13_Power_Management(output),14,C601.1 C603.1 C604.1 C687.1 C883.1 R309.1 R400.1 R449.1 R452.2 U20.1 U21.5 U22.5 U36.6 U42.6
++3V3_CONFIG,04_Zynq_Power(input) 09_Clocking(input) 13_Power_Management(output),32,C152.1 C654.1 C655.1 C669.1 C890.1 C894.1 C912.1 C921.1 J1.1 L27.2 R425.1 R427.1 R441.1 R630.1 R631.1 R632.1 R633.1 R640.1 R641.1 R642.1 R644.2 U1.K6 U1.M6 U1.N6 U1.R6 U1.T6 U30.14 U33.10 U45.1 U47.10 U49.8 U51.15
++3V3_MIO,02_Zynq_PS(input) 04_Zynq_Power(input) 10_USB(input) 12_Boot_Storage(input) 13_Power_Management(output),44,C127.1 C128.1 C129.1 C130.1 C131.1 C132.1 C320.1 C649.1 C650.1 C820.1 C830.1 C831.1 C832.1 C833.1 C923.1 J2.4 J4.4 JP1.1 L26.2 R112.1 R423.1 R442.1 R443.1 R530.1 R540.1 R542.1 R543.1 R544.1 R545.1 R546.1 R634.1 R635.1 U1.A13 U1.B16 U1.B6 U1.D12 U1.D7 U1.E15 U29.14 U40.2 U52.15 U6.11 U6.32 Y5.4
++3V3_USB,10_USB(input) 13_Power_Management(output),74,C310.1 C311.1 C312.1 C313.1 C315.1 C325.1 C326.1 C327.1 C328.1 C329.1 C330.1 C331.1 C332.1 C333.1 C334.1 C335.1 C406.1 C407.1 C408.1 C409.1 C422.1 C423.1 C424.1 C682.1 C683.1 C920.1 C922.1 L31.2 R105.2 R109.1 R114.1 R115.1 R307.1 R308.1 R310.1 R311.1 R437.1 R621.2 R623.2 R636.1 R637.1 R638.1 R639.1 U35.14 U4.20 U4.31 U4.4 U4.42 U4.50 U4.56 U4.9 U5.16 U5.24 U5.25 U5.31 U5.44 U5.55 U51.1 U51.16 U51.2 U51.7 U52.1 U52.16 U8.20 U8.24 U8.28 U8.38 U9.6 Y1.1 Y1.4 Y2.1 Y2.4 Y3.1 Y3.4
++5V_USB_PROTECTED,10_USB(input) 13_Power_Management(output),29,C317.1 C613.1 C614.1 C615.1 C616.1 C679.1 C680.1 C684.1 C685.1 C690.1 C691.1 L21.2 R107.1 R111.1 R200.1 R408.1 R436.1 R446.1 U34.10 U34.11 U34.12 U35.10 U35.11 U35.12 U37.10 U37.11 U37.12 U6.21 U7.5
+DBG_EN_N,10_USB(output) 14_Debug(input),2,R620.1 U4.24
+DBG_RXD,10_USB(input) 14_Debug(output),2,JP7.2 R629.1
+DBG_TCK,10_USB(output) 14_Debug(input),3,JP2.2 R637.2 U51.3
+DBG_TDI,10_USB(output) 14_Debug(input),3,JP3.2 R638.2 U51.4
+DBG_TDO,10_USB(input) 14_Debug(output),2,JP5.2 R627.1
+DBG_TMS,10_USB(output) 14_Debug(input),3,JP4.2 R639.2 U51.5
+DBG_TXD,10_USB(output) 14_Debug(input),3,JP6.2 R636.2 U52.3
+DDR_A[0],02_Zynq_PS(output) 05_DDR3(input),4,R500.1 U1.N2 U2.N3 U3.N3
+DDR_A[10],02_Zynq_PS(output) 05_DDR3(input),4,R510.1 U1.F5 U2.L7 U3.L7
+DDR_A[11],02_Zynq_PS(output) 05_DDR3(input),4,R511.1 U1.G4 U2.R7 U3.R7
+DDR_A[12],02_Zynq_PS(output) 05_DDR3(input),4,R512.1 U1.E4 U2.N7 U3.N7
+DDR_A[13],02_Zynq_PS(output) 05_DDR3(input),4,R513.1 U1.D4 U2.T3 U3.T3
+DDR_A[14],02_Zynq_PS(output) 05_DDR3(input),4,R514.1 U1.F4 U2.T7 U3.T7
+DDR_A[1],02_Zynq_PS(output) 05_DDR3(input),4,R501.1 U1.K2 U2.P7 U3.P7
+DDR_A[2],02_Zynq_PS(output) 05_DDR3(input),4,R502.1 U1.M3 U2.P3 U3.P3
+DDR_A[3],02_Zynq_PS(output) 05_DDR3(input),4,R503.1 U1.K3 U2.N2 U3.N2
+DDR_A[4],02_Zynq_PS(output) 05_DDR3(input),4,R504.1 U1.M4 U2.P8 U3.P8
+DDR_A[5],02_Zynq_PS(output) 05_DDR3(input),4,R505.1 U1.L1 U2.P2 U3.P2
+DDR_A[6],02_Zynq_PS(output) 05_DDR3(input),4,R506.1 U1.L4 U2.R8 U3.R8
+DDR_A[7],02_Zynq_PS(output) 05_DDR3(input),4,R507.1 U1.K4 U2.R2 U3.R2
+DDR_A[8],02_Zynq_PS(output) 05_DDR3(input),4,R508.1 U1.K1 U2.T8 U3.T8
+DDR_A[9],02_Zynq_PS(output) 05_DDR3(input),4,R509.1 U1.J4 U2.R3 U3.R3
+DDR_BA[0],02_Zynq_PS(output) 05_DDR3(input),4,R515.1 U1.L5 U2.M2 U3.M2
+DDR_BA[1],02_Zynq_PS(output) 05_DDR3(input),4,R516.1 U1.R4 U2.N8 U3.N8
+DDR_BA[2],02_Zynq_PS(output) 05_DDR3(input),4,R517.1 U1.J5 U2.M3 U3.M3
+DDR_CAS_B,02_Zynq_PS(output) 05_DDR3(input),4,R519.1 U1.P5 U2.K3 U3.K3
+DDR_CKE,02_Zynq_PS(output) 05_DDR3(input),4,R522.1 U1.N3 U2.K9 U3.K9
+DDR_CK_N,02_Zynq_PS(output) 05_DDR3(input),4,R524.2 U1.M2 U2.K7 U3.K7
+DDR_CK_P,02_Zynq_PS(output) 05_DDR3(input),4,R524.1 U1.L2 U2.J7 U3.J7
+DDR_CS_B,02_Zynq_PS(output) 05_DDR3(input),4,R521.1 U1.N1 U2.L2 U3.L2
+DDR_DM[0],02_Zynq_PS(output) 05_DDR3(input),2,U1.A1 U2.E7
+DDR_DM[1],02_Zynq_PS(output) 05_DDR3(input),2,U1.F1 U2.D3
+DDR_DM[2],02_Zynq_PS(output) 05_DDR3(input),2,U1.T1 U3.E7
+DDR_DM[3],02_Zynq_PS(output) 05_DDR3(input),2,U1.Y1 U3.D3
+DDR_DQS_N[0],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.B2 U2.G3
+DDR_DQS_N[1],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.F2 U2.B7
+DDR_DQS_N[2],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.T2 U3.G3
+DDR_DQS_N[3],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.W4 U3.B7
+DDR_DQS_P[0],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.C2 U2.F3
+DDR_DQS_P[1],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.G2 U2.C7
+DDR_DQS_P[2],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.R2 U3.F3
+DDR_DQS_P[3],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.W5 U3.C7
+DDR_DQ[0],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.C3 U2.E3
+DDR_DQ[10],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.G3 U2.C8
+DDR_DQ[11],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.H3 U2.C2
+DDR_DQ[12],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.J3 U2.A7
+DDR_DQ[13],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.H2 U2.A2
+DDR_DQ[14],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.H1 U2.B8
+DDR_DQ[15],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.J1 U2.A3
+DDR_DQ[16],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.P1 U3.E3
+DDR_DQ[17],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.P3 U3.F7
+DDR_DQ[18],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.R3 U3.F2
+DDR_DQ[19],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.R1 U3.F8
+DDR_DQ[1],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.B3 U2.F7
+DDR_DQ[20],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.T4 U3.H3
+DDR_DQ[21],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.U4 U3.H8
+DDR_DQ[22],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.U2 U3.G2
+DDR_DQ[23],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.U3 U3.H7
+DDR_DQ[24],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.V1 U3.D7
+DDR_DQ[25],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.Y3 U3.C3
+DDR_DQ[26],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.W1 U3.C8
+DDR_DQ[27],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.Y4 U3.C2
+DDR_DQ[28],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.Y2 U3.A7
+DDR_DQ[29],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.W3 U3.A2
+DDR_DQ[2],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.A2 U2.F2
+DDR_DQ[30],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.V2 U3.B8
+DDR_DQ[31],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.V3 U3.A3
+DDR_DQ[3],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.A4 U2.F8
+DDR_DQ[4],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.D3 U2.H3
+DDR_DQ[5],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.D1 U2.H8
+DDR_DQ[6],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.C1 U2.G2
+DDR_DQ[7],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.E1 U2.H7
+DDR_DQ[8],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.E2 U2.D7
+DDR_DQ[9],02_Zynq_PS(bidirectional) 05_DDR3(bidirectional),2,U1.E3 U2.C3
+DDR_ODT,02_Zynq_PS(output) 05_DDR3(input),4,R523.1 U1.N5 U2.K1 U3.K1
+DDR_RAS_B,02_Zynq_PS(output) 05_DDR3(input),4,R518.1 U1.P4 U2.J3 U3.J3
+DDR_RESET_B,02_Zynq_PS(output) 05_DDR3(input),4,R525.1 U1.B4 U2.T2 U3.T2
+DDR_VREF,02_Zynq_PS(input) 05_DDR3(input) 13_Power_Management(output),11,C1.1 C2.1 C3.1 C673.1 U1.H6 U1.P6 U2.H1 U2.M8 U3.H1 U3.M8 U33.6
+DDR_VRN,02_Zynq_PS(passive) 05_DDR3(passive),2,R4.2 U1.G5
+DDR_VRP,02_Zynq_PS(passive) 05_DDR3(passive),2,R3.1 U1.H5
+DDR_VTT,05_DDR3(input) 13_Power_Management(output),29,C674.1 C675.1 C676.1 R500.2 R501.2 R502.2 R503.2 R504.2 R505.2 R506.2 R507.2 R508.2 R509.2 R510.2 R511.2 R512.2 R513.2 R514.2 R515.2 R516.2 R517.2 R518.2 R519.2 R520.2 R521.2 R522.2 R523.2 U33.3 U33.5
+DDR_WE_B,02_Zynq_PS(output) 05_DDR3(input),4,R520.1 U1.M5 U2.L3 U3.L3
+FIFO_BE_0,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.M14 U8.4
+FIFO_BE_1,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.M15 U8.5
+FIFO_BE_2,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.N15 U8.6
+FIFO_BE_3,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.N16 U8.7
+FIFO_CLK,03_Zynq_PL(input) 10_USB(output),2,U1.U18 U8.58
+FIFO_DATA_0,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.H15 U8.40
+FIFO_DATA_1,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.J14 U8.41
+FIFO_DATA_10,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.N20 U8.52
+FIFO_DATA_11,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.P20 U8.53
+FIFO_DATA_12,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.P19 U8.54
+FIFO_DATA_13,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.P18 U8.55
+FIFO_DATA_14,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.P16 U8.56
+FIFO_DATA_15,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.P15 U8.57
+FIFO_DATA_16,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.R16 U8.60
+FIFO_DATA_17,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.R18 U8.61
+FIFO_DATA_18,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.R19 U8.62
+FIFO_DATA_19,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.T17 U8.63
+FIFO_DATA_2,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.J15 U8.42
+FIFO_DATA_20,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.T19 U8.64
+FIFO_DATA_21,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.T20 U8.65
+FIFO_DATA_22,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.U20 U8.66
+FIFO_DATA_23,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.V20 U8.67
+FIFO_DATA_24,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.V17 U8.69
+FIFO_DATA_25,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.V18 U8.70
+FIFO_DATA_26,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.W20 U8.71
+FIFO_DATA_27,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.W19 U8.72
+FIFO_DATA_28,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.W18 U8.73
+FIFO_DATA_29,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.W16 U8.74
+FIFO_DATA_3,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.J16 U8.43
+FIFO_DATA_30,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.Y18 U8.75
+FIFO_DATA_31,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.Y19 U8.76
+FIFO_DATA_4,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.K14 U8.44
+FIFO_DATA_5,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.K16 U8.45
+FIFO_DATA_6,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.L14 U8.46
+FIFO_DATA_7,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.L15 U8.47
+FIFO_DATA_8,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.N17 U8.50
+FIFO_DATA_9,03_Zynq_PL(bidirectional) 10_USB(bidirectional),2,U1.N18 U8.51
+FIFO_OE_N,03_Zynq_PL(output) 10_USB(input),3,R209.2 U1.V16 U8.13
+FIFO_RD_N,03_Zynq_PL(output) 10_USB(input),3,R208.2 U1.W15 U8.12
+FIFO_RXF_N,03_Zynq_PL(input) 10_USB(output),2,U1.U15 U8.9
+FIFO_TXE_N,03_Zynq_PL(input) 10_USB(output),2,U1.U14 U8.8
+FIFO_WR_N,03_Zynq_PL(output) 10_USB(input),3,R207.2 U1.V13 U8.11
+JTAG_TCK,14_Debug(output),4,J1.3 R624.2 R630.2 U1.F9
+JTAG_TDI,14_Debug(output),4,J1.5 R625.2 R631.2 U1.G6
+JTAG_TDO,14_Debug(input),4,J1.6 R633.2 U1.F6 U51.11
+JTAG_TMS,14_Debug(output),4,J1.4 R626.2 R632.2 U1.J6
+LED_STATUS,03_Zynq_PL(output) 14_Debug(input),3,R643.1 U1.V15 U53.2
+PDO2_N,10_USB(output) 13_Power_Management(input),4,R309.2 TP35.1 U10.20 U22.2
+PD_VSNK,10_USB(output) 13_Power_Management(input),16,C504.2 C600.1 C609.1 C610.1 C617.1 C618.1 D3.1 Q2.5 R306.1 R401.1 R403.1 TP37.1 U20.5 U20.8 U23.2 U24.2
+PG_RF,08_AD9364_Power(input) 13_Power_Management(output),3,R449.2 U38.5 U42.3
+PPS_IN,03_Zynq_PL(input) 15_Synchronization(output),2,R604.2 U1.R14
+PPS_OUT,03_Zynq_PL(output) 15_Synchronization(input),3,R606.1 U1.W14 U49.2
+PS_POR_B,02_Zynq_PS(input) 12_Boot_Storage(input) 13_Power_Management(output),5,R442.2 TP40.1 U1.C7 U36.1 U40.3
+PS_SRST_B,02_Zynq_PS(input) 13_Power_Management(passive),3,R443.2 TP41.1 U1.B10
+QSPI_CS_B,02_Zynq_PS(output) 12_Boot_Storage(input),3,R540.2 U1.A7 U40.7
+QSPI_DQ[0],02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),3,R5.1 U1.B8 U40.15
+QSPI_DQ[1],02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),3,R6.1 U1.D6 U40.8
+QSPI_DQ[2],02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),3,R7.1 U1.B7 U40.9
+QSPI_DQ[3],02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),3,R8.1 U1.A6 U40.1
+QSPI_SCK,02_Zynq_PS(output) 12_Boot_Storage(input),3,R9.1 U1.A5 U40.16
+REF_SELECT,03_Zynq_PL(output) 09_Clocking(input),3,R580.1 U1.Y14 U46.2
+RF_DATA_CLK,03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.K17 U43.G11
+RF_ENABLE,03_Zynq_PL(output) 06_AD9364_Digital(input),3,R574.1 U1.W13 U43.G6
+RF_EN_AGC,03_Zynq_PL(output) 06_AD9364_Digital(input),3,R576.1 U1.T15 U43.G5
+RF_FB_CLK,03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.H16 U43.F10
+RF_RESET_B,03_Zynq_PL(output) 08_AD9364_Power(input),3,R564.1 U1.V12 U44.1
+RF_RX_DATA[0],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.C20 U43.K11
+RF_RX_DATA[10],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.F16 U43.J7
+RF_RX_DATA[11],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.F17 U43.H8
+RF_RX_DATA[1],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.B20 U43.J12
+RF_RX_DATA[2],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.B19 U43.K10
+RF_RX_DATA[3],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.A20 U43.J11
+RF_RX_DATA[4],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.E17 U43.K9
+RF_RX_DATA[5],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.D18 U43.J10
+RF_RX_DATA[6],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.D19 U43.K8
+RF_RX_DATA[7],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.D20 U43.J9
+RF_RX_DATA[8],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.E18 U43.K7
+RF_RX_DATA[9],03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.E19 U43.J8
+RF_RX_FRAME,03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.L16 U43.G8
+RF_SPI_CS_B,03_Zynq_PL(output) 06_AD9364_Digital(input),3,R570.2 U1.U12 U43.K6
+RF_SPI_MISO,03_Zynq_PL(input) 06_AD9364_Digital(output),3,R573.2 U1.T12 U43.L6
+RF_SPI_MOSI,03_Zynq_PL(output) 06_AD9364_Digital(input),3,R572.1 U1.T10 U43.J4
+RF_SPI_SCK,03_Zynq_PL(output) 06_AD9364_Digital(input),3,R571.1 U1.T11 U43.J5
+RF_STATUS0,03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.T16 U43.D4
+RF_STATUS1,03_Zynq_PL(input) 06_AD9364_Digital(output),2,U1.U17 U43.E4
+RF_SYNC_IN,03_Zynq_PL(output) 06_AD9364_Digital(input),3,R577.1 U1.P14 U43.H5
+RF_TXNRX,03_Zynq_PL(output) 06_AD9364_Digital(input),3,R575.1 U1.T14 U43.H4
+RF_TX_DATA[0],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.M19 U43.E12
+RF_TX_DATA[10],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.G17 U43.F8
+RF_TX_DATA[11],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.G18 U43.E7
+RF_TX_DATA[1],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.M20 U43.D11
+RF_TX_DATA[2],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.M17 U43.E11
+RF_TX_DATA[3],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.M18 U43.D10
+RF_TX_DATA[4],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.L19 U43.E10
+RF_TX_DATA[5],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.L20 U43.D9
+RF_TX_DATA[6],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.K19 U43.E9
+RF_TX_DATA[7],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.J19 U43.D8
+RF_TX_DATA[8],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.F19 U43.E8
+RF_TX_DATA[9],03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.F20 U43.D7
+RF_TX_FRAME,03_Zynq_PL(output) 06_AD9364_Digital(input),2,U1.J18 U43.G9
+SD0_CLK,02_Zynq_PS(output) 12_Boot_Storage(input),2,R541.1 U1.D14
+SD0_CMD,02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),4,J4.3 R542.2 U1.C17 U41.13
+SD0_D[0],02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),4,J4.7 R543.2 U1.E12 U41.12
+SD0_D[1],02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),4,J4.8 R544.2 U1.A9 U41.11
+SD0_D[2],02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),4,J4.1 R545.2 U1.F13 U41.9
+SD0_D[3],02_Zynq_PS(bidirectional) 12_Boot_Storage(bidirectional),4,J4.2 R546.2 U1.B15 U41.8
+TRIGGER_IN,03_Zynq_PL(input) 15_Synchronization(output),2,R605.2 U1.Y16
+TRIGGER_OUT,03_Zynq_PL(output) 15_Synchronization(input),3,R607.1 U1.Y17 U49.3
+UART_RX,02_Zynq_PS(input) 14_Debug(output),4,J2.3 R628.2 R634.2 U1.C12
+UART_TX,02_Zynq_PS(output) 14_Debug(input),4,J2.2 R635.2 U1.B12 U52.13
+USB_PHY_RESET_B,02_Zynq_PS(output) 10_USB(input),3,R112.2 U1.C10 U6.27
+USB_ULPI_CLK,02_Zynq_PS(input) 10_USB(output),2,U1.A11 U6.1
+USB_ULPI_DIR,02_Zynq_PS(input) 10_USB(output),2,U1.C13 U6.31
+USB_ULPI_D[0],02_Zynq_PS(bidirectional) 10_USB(bidirectional),2,U1.A14 U6.3
+USB_ULPI_D[1],02_Zynq_PS(bidirectional) 10_USB(bidirectional),2,U1.D15 U6.4
+USB_ULPI_D[2],02_Zynq_PS(bidirectional) 10_USB(bidirectional),2,U1.A12 U6.5
+USB_ULPI_D[3],02_Zynq_PS(bidirectional) 10_USB(bidirectional),2,U1.F12 U6.6
+USB_ULPI_D[4],02_Zynq_PS(bidirectional) 10_USB(bidirectional),2,U1.C16 U6.7
+USB_ULPI_D[5],02_Zynq_PS(bidirectional) 10_USB(bidirectional),2,U1.A10 U6.9
+USB_ULPI_D[6],02_Zynq_PS(bidirectional) 10_USB(bidirectional),2,U1.E13 U6.10
+USB_ULPI_D[7],02_Zynq_PS(bidirectional) 10_USB(bidirectional),2,U1.C18 U6.13
+USB_ULPI_NXT,02_Zynq_PS(input) 10_USB(output),2,U1.E16 U6.2
+USB_ULPI_STP,02_Zynq_PS(output) 10_USB(input),2,U1.C15 U6.29

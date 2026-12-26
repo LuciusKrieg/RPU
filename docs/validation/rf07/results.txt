@@ -1,0 +1,49 @@
+9.0.7
+hardware/RPU-1.kicad_sch: OK
+hardware/schematics/09_Clocking.kicad_sch: OK
+hardware/schematics/07_AD9364_RF.kicad_sch: OK
+hardware/schematics/06_AD9364_Digital.kicad_sch: OK
+hardware/schematics/08_AD9364_Power.kicad_sch: OK
+hardware/libraries/symbols/RPU_AD9364.kicad_sym: OK
+hardware/libraries/symbols/RPU_RF.kicad_sym: OK
+hardware/libraries/footprints/RPU_RF.pretty/Coilcraft_0402DF.kicad_mod: OK
+hardware/libraries/footprints/RPU_RF.pretty/Coilcraft_0402HP.kicad_mod: OK
+hardware/libraries/footprints/RPU_RF.pretty/MiniCircuits_PL364.kicad_mod: OK
+hardware/libraries/footprints/RPU_RF.pretty/SMA-J-P-H-ST-EM1.kicad_mod: OK
+hardware/libraries/footprints/RPU_RF.pretty/TDK_C1005_Soft.kicad_mod: OK
+hardware/sym-lib-table: OK
+hardware/fp-lib-table: OK
+hardware/bom/rf07.csv: OK
+Найдено 234 нарушений
+Отчёт ERC сохранен в /tmp/rf07/a.json
+Найдено 0 нарушений
+Найдено 299 неподключенных элементов
+Отчет DRC сохранен в /tmp/rf07/drc.json
+PASS 09 — 23 компонента, U43E, Y14 обеих CLG400, PS_CLK, питание, выбор и обе ветви 40 МГц.
+PASS 09 — номера, координаты и размеры площадок ECS, TI DBV0005A и RSE0010A.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 32, 35: 22}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 06 — 39 общих назначений CLG400, 38 прямых цепей и сброс через U44.
+PASS 06 — все 57 выводов U43A/B, питание банков 34/35, H12, GND, NC и R570–R577.
+PASS 07 — один U43, 144 шара, 14 цепей RF, GND, питание TX, NC, 17 позиций и 5 посадочных мест.
+Сохранены цепи всех 2358 контактов исходного XML. Добавлено 60 контактов.
+Листы 06, 08 и 09 изменены только в кэше U43. Сохранены 144 номера, функции и типы контактов.
+ERC 240 -> 234 новых замечаний 0.
+Устранено {'label_dangling': 4, 'missing_input_pin': 1, 'missing_unit': 1}
+Обнаружена контрольная перестановка U43.M2 U43.M1
+Обнаружена контрольная перестановка T1.4 T1.3
+Обнаружена контрольная перестановка T2.1 T2.2
+Обнаружена контрольная перестановка T1.5 T1.6
+Обнаружена контрольная перестановка C902.1 C902.2
+Обнаружена контрольная перестановка L43.1 L43.2
+Обнаружена контрольная перестановка J6.1 J6.2
+Обнаружена контрольная перестановка R590.2 C904.2
+Обнаружена контрольная перестановка U43.L5 U43.C3
+PASS: AD9364 144 ball names and lands, 67 power-unit pins, VCO RC, bias, reset and sequencing.
+PASS: MIO0..53, 010/020 maps, PS clock, POR, SRST, boot straps and JP1.
+PASS: power BOM, pin/pad sets, sequencing nets, reset, DDR references and nominal dividers.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 32, 35: 22}
+PASS:14 child sheets, 60 matching ports, unique UUIDs;400 SoC balls;32 DQ/4 DQS lanes; reserved/config ties;3 PCB footprints/592pad net parity; local library paths. Electrical completeness NOT asserted.
+PASS: storage BOM, flash, boot nets, SD0, six ESD channels, supplies and pad geometry.
+PASS: 75 shared CLG400 PS_DDR balls, 2 x 96 DRAM balls, CA, CK, RESET, DCI, ZQ and bypass.
+PASS: USB2, ULPI, debug, SuperSpeed, FIFO, both orientations, PD power domains and pin/pad sets.

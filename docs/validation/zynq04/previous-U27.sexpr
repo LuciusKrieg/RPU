@@ -1,0 +1,1107 @@
+(block
+	(text "07   /   Block RAM   /   1.0 V"
+		(at 599.44 187.96 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+			)
+			(justify left top)
+		)
+		(uuid "ff449b6d-5ddf-4b4e-ac94-ada8a08c6762")
+	)
+	(text "SYS_5V   /   EN: PG_CORE   /   PG: PG_RAM   /   nominal 2.5 MHz"
+		(at 599.44 196.85 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left top)
+		)
+		(uuid "efc706db-62a3-4468-bc31-6b5947b0bff2")
+	)
+	(symbol
+		(lib_id "RPU_Power:TPS62130A")
+		(at 681.99 251.46 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "83cf8ba5-2dbb-4bab-8992-45e5e0066bbe")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "U27")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "U27"
+			(at 669.29 229.87 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "TPS62130ARGTR"
+			(at 698.5 229.87 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Power:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm"
+			(at 698.5 229.87 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "13"
+			(uuid "71ff75b9-9700-4627-9c43-65f72f2160b0")
+		)
+		(pin "9"
+			(uuid "df362210-4a93-4a12-84d6-78e6f50f0456")
+		)
+		(pin "8"
+			(uuid "b376e1d6-c251-40cd-8200-98fae627ffda")
+		)
+		(pin "7"
+			(uuid "3ade0619-3277-4266-b279-1004855c9341")
+		)
+		(pin "10"
+			(uuid "83d9c873-2353-4e21-bd88-ac7186b497e9")
+		)
+		(pin "11"
+			(uuid "a834ca03-f3ce-40d4-b06e-f9ac14b7ad9a")
+		)
+		(pin "12"
+			(uuid "4ef33cca-1b10-490d-b44e-8066336fbc23")
+		)
+		(pin "15"
+			(uuid "7e235f97-f124-4b53-ab31-d166cbb92972")
+		)
+		(pin "16"
+			(uuid "315d65ce-cb12-4b0c-80d6-95ab9beb7d75")
+		)
+		(pin "17"
+			(uuid "c51709b4-56e4-439d-af45-8ebb3e4d40dc")
+		)
+		(pin "6"
+			(uuid "d771d064-0140-4337-834d-ea253560397d")
+		)
+		(pin "1"
+			(uuid "eb613dc0-1f9a-4578-ac38-83d5d944c30d")
+		)
+		(pin "2"
+			(uuid "f1389c8a-f1d2-4ffa-8f71-de2cf95f62a2")
+		)
+		(pin "3"
+			(uuid "3b6dd0b4-599c-4d01-a4b3-eadba654abc6")
+		)
+		(pin "14"
+			(uuid "84e49bba-4e2d-4392-a2c4-71c1fb73f485")
+		)
+		(pin "4"
+			(uuid "ad604e00-9820-41cb-9ac7-4e6d934237ff")
+		)
+		(pin "5"
+			(uuid "1a8226cf-53dc-4e00-a224-80005ee5e8ff")
+		)
+	)
+	(wire
+		(pts
+			(xy 692.15 254) (xy 699.77 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4831b443-64eb-46d2-bb90-337d3263090f")
+	)
+	(label "PG_RAM"
+		(at 699.77 254 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fc384f36-cdf8-415d-84dc-87fb6c2c232c")
+	)
+	(wire
+		(pts
+			(xy 692.15 256.54) (xy 699.77 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e94e0bc-a9e1-4ec8-9e4c-9bba9a25080a")
+	)
+	(label "U27_FB"
+		(at 699.77 256.54 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "deea3083-17bc-44ec-a72e-461254a7c4a8")
+	)
+	(wire
+		(pts
+			(xy 681.99 264.16) (xy 681.99 271.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec624357-f51e-479d-9797-762048a047c3")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 681.99 271.78 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "bb3a6895-b9f9-4f34-93ba-127587e85887")
+	)
+	(wire
+		(pts
+			(xy 671.83 254) (xy 664.21 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da70ac60-92a1-4091-aa8a-dce6cd32d1e7")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 664.21 254 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "62b2fc8a-a530-475c-8774-fa15121d3dd1")
+	)
+	(wire
+		(pts
+			(xy 671.83 251.46) (xy 664.21 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "900fe4fd-4737-41ff-83ce-c46b5ea1b097")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 664.21 251.46 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e9ce7c82-23a8-40a6-bb62-2c943bc29625")
+	)
+	(wire
+		(pts
+			(xy 671.83 248.92) (xy 664.21 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be74498-e95b-4e3f-baf0-5c1cc4fc452d")
+	)
+	(label "U27_SS"
+		(at 664.21 248.92 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c0c15cd8-9b93-4e71-af21-c67e9c1c747c")
+	)
+	(wire
+		(pts
+			(xy 681.99 238.76) (xy 681.99 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "665a6c3e-2836-43ef-9289-faac226fd6e8")
+	)
+	(label "SYS_5V"
+		(at 681.99 231.14 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9bc0328f-fb5f-474e-bcaa-fb6501edcc96")
+	)
+	(wire
+		(pts
+			(xy 671.83 246.38) (xy 664.21 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92c9827c-a66b-4391-8468-1160194ebd26")
+	)
+	(label "PG_CORE"
+		(at 664.21 246.38 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "5c874d90-705e-4ce4-b1f9-0987778d695b")
+	)
+	(wire
+		(pts
+			(xy 692.15 251.46) (xy 699.77 251.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9770e018-4eb4-4885-bf93-6bdfe00c020d")
+	)
+	(global_label "+1V0_BRAM"
+		(shape bidirectional)
+		(at 699.77 251.46 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9771a369-56e3-4dfe-9eca-38bdea649f87")
+	)
+	(symbol
+		(lib_id "RPU_Power:L")
+		(at 720.09 246.38 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3967733b-68d2-47d0-9417-5e9acc28f22d")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "L24")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "L24"
+			(at 720.09 238.76 90)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "1uH"
+			(at 720.09 241.3 90)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Power:L_Coilcraft_XAL5030-XXX"
+			(at 720.09 240.03 90)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b54f516c-0715-4f25-a176-00ef393ea552")
+		)
+		(pin "2"
+			(uuid "ddde3d4c-f7cd-4928-a2ea-0a12d3e11e44")
+		)
+	)
+	(wire
+		(pts
+			(xy 692.15 246.38) (xy 716.28 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55b791ff-7d9c-499b-ac52-e010853f817b")
+	)
+	(wire
+		(pts
+			(xy 723.9 246.38) (xy 737.87 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66fdcad9-2856-4e95-8408-ff16f9706aee")
+	)
+	(junction
+		(at 737.87 246.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4b58b34-d3e2-4f97-ac4b-e1b3f4898387")
+	)
+	(symbol
+		(lib_id "RPU_Power:C")
+		(at 737.87 259.08 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "170dd3f9-462f-4a62-a186-76bbd69130da")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "C639")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "C639"
+			(at 744.22 257.81 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "22u 10V"
+			(at 744.22 260.35 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:C_0805_2012Metric"
+			(at 744.22 259.08 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bea56d7b-6c38-4a18-8ce5-d7c07114108c")
+		)
+		(pin "2"
+			(uuid "62f62f34-27bd-4e7d-93aa-332492fa424d")
+		)
+	)
+	(wire
+		(pts
+			(xy 737.87 246.38) (xy 737.87 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad67f8be-2db4-45a2-8ceb-bc6153968a8f")
+	)
+	(wire
+		(pts
+			(xy 737.87 262.89) (xy 737.87 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99a5df25-8516-45f2-8a5a-18a647e50dd4")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 737.87 267.97 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "c54c8dad-8c66-48d8-b5ec-4cb5e70c6a7b")
+	)
+	(wire
+		(pts
+			(xy 737.87 246.38) (xy 758.19 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5245fdc-e2c8-4744-a162-02f1a6f10c44")
+	)
+	(junction
+		(at 758.19 246.38)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77d3860c-da8d-4d44-82e8-aa2eef6ea2fc")
+	)
+	(symbol
+		(lib_id "RPU_Power:C")
+		(at 758.19 259.08 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7c321343-c085-47e4-bd57-781c3d49ff30")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "C640")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "C640"
+			(at 764.54 257.81 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "22u 10V"
+			(at 764.54 260.35 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:C_0805_2012Metric"
+			(at 764.54 259.08 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a7fe1b60-648b-44c9-9eb9-b60f5a9a5464")
+		)
+		(pin "2"
+			(uuid "a2ca95a0-081d-4071-8192-0c65ce6648eb")
+		)
+	)
+	(wire
+		(pts
+			(xy 758.19 246.38) (xy 758.19 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6472fcc9-b7c4-40fb-9b8d-9b901c9cc999")
+	)
+	(wire
+		(pts
+			(xy 758.19 262.89) (xy 758.19 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe19c3da-9c44-4d29-9314-1da9396eb2f8")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 758.19 267.97 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "216836dc-2747-4e0a-a8ca-45f1dd3de6f0")
+	)
+	(wire
+		(pts
+			(xy 758.19 246.38) (xy 768.35 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82940d75-9c89-4c80-a41a-58cd2a77facc")
+	)
+	(global_label "+1V0_BRAM"
+		(shape bidirectional)
+		(at 768.35 246.38 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3046e088-cd9c-44f1-a0f4-e1fd8c3b4671")
+	)
+	(symbol
+		(lib_id "RPU_Power:R")
+		(at 842.01 287.02 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ac91f4aa-1d88-4319-b987-232497d5a288")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "R417")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "R417"
+			(at 848.36 285.75 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "25k 0.1%"
+			(at 848.36 288.29 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:R_0603_1608Metric"
+			(at 848.36 287.02 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e83854c5-e076-4fc1-96f5-5d480576c7a6")
+		)
+		(pin "2"
+			(uuid "bfeeaf29-dfc7-4f66-bfc0-025399490ae9")
+		)
+	)
+	(symbol
+		(lib_id "RPU_Power:R")
+		(at 842.01 302.26 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d1fafdc6-3c35-4c76-8a93-ab2eadc6f8e6")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "R418")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "R418"
+			(at 848.36 300.99 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "100k 0.1%"
+			(at 848.36 303.53 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:R_0603_1608Metric"
+			(at 848.36 302.26 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e944290c-f562-4c8d-8269-95edaf454b63")
+		)
+		(pin "2"
+			(uuid "c5a7e023-2bca-4684-aa55-69e812185a02")
+		)
+	)
+	(wire
+		(pts
+			(xy 842.01 283.21) (xy 842.01 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8164562-16aa-4dd0-a8f9-d6044ffefbdc")
+	)
+	(global_label "+1V0_BRAM"
+		(shape bidirectional)
+		(at 842.01 278.13 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9689d2d-a66f-440d-9160-c4c619ef4abf")
+	)
+	(wire
+		(pts
+			(xy 842.01 306.07) (xy 842.01 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1679625-fc87-4541-8341-af3d08e8e5d1")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 842.01 311.15 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7c31e89-bfff-4910-bbe9-6d6f92f30e81")
+	)
+	(wire
+		(pts
+			(xy 842.01 290.83) (xy 842.01 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7709cf3c-2698-4f30-b047-e3a4edb23958")
+	)
+	(wire
+		(pts
+			(xy 842.01 294.64) (xy 842.01 298.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6496f64c-68fc-43c8-a348-a82be2b2e328")
+	)
+	(junction
+		(at 842.01 294.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60323aeb-913a-4c37-b506-0e861853acee")
+	)
+	(wire
+		(pts
+			(xy 830.58 294.64) (xy 842.01 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "007d3aa4-af96-424b-a669-295fc380ae8f")
+	)
+	(label "U27_FB"
+		(at 830.58 294.64 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef6bd500-85a3-4f37-b2bd-89ec08219c11")
+	)
+	(symbol
+		(lib_id "RPU_Power:C")
+		(at 614.68 297.18 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "519b587a-8198-4672-b0aa-1ba1f853c9ab")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "C641")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "C641"
+			(at 621.03 295.91 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "10u 10V"
+			(at 621.03 298.45 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:C_0805_2012Metric"
+			(at 621.03 297.18 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0e8ab8a9-3ee0-4813-b6b4-866481ca232a")
+		)
+		(pin "2"
+			(uuid "615320de-6c2f-497a-ab2a-653b4ee75be8")
+		)
+	)
+	(wire
+		(pts
+			(xy 614.68 293.37) (xy 614.68 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "099fff9e-22f2-481c-af30-08da6221dc8c")
+	)
+	(label "SYS_5V"
+		(at 614.68 288.29 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd7ac0db-c0d1-47ca-812f-8be2ecf0dce3")
+	)
+	(wire
+		(pts
+			(xy 614.68 300.99) (xy 614.68 306.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9baf680-a75d-4f5a-a515-9464e26f54e0")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 614.68 306.07 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a406a93-8138-46b3-bf19-239579132c69")
+	)
+	(symbol
+		(lib_id "RPU_Power:C")
+		(at 655.32 297.18 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4a4ff7b4-7468-433b-9970-65b8fb5ae001")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "C642")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "C642"
+			(at 661.67 295.91 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 661.67 298.45 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:C_0603_1608Metric"
+			(at 661.67 297.18 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "83d9a62f-7c80-464e-b766-f6cb4ba02339")
+		)
+		(pin "2"
+			(uuid "fb24d505-5779-4ad5-baa9-bbc659d1b15b")
+		)
+	)
+	(wire
+		(pts
+			(xy 655.32 293.37) (xy 655.32 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cb42318-6386-467e-9d7f-7a861a2e957c")
+	)
+	(label "SYS_5V"
+		(at 655.32 288.29 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "dbd07aff-d47d-4fe5-b515-369b13c8a6af")
+	)
+	(wire
+		(pts
+			(xy 655.32 300.99) (xy 655.32 306.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8470fc5-cc64-4725-bde7-0ed4c5db2db0")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 655.32 306.07 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "47e17277-ee17-412b-8f63-99465eb4906f")
+	)
+	(symbol
+		(lib_id "RPU_Power:C")
+		(at 695.96 297.18 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0cb54b0e-fa55-49ab-9924-d4dc47a6b4ae")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "C643")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "C643"
+			(at 702.31 295.91 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "3.3n"
+			(at 702.31 298.45 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:C_0603_1608Metric"
+			(at 702.31 297.18 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0b17ea26-53cd-4961-b40c-217d9f0013aa")
+		)
+		(pin "2"
+			(uuid "164e041a-4b61-4279-b446-d61b4aa0c592")
+		)
+	)
+	(wire
+		(pts
+			(xy 695.96 293.37) (xy 695.96 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54ebd7bd-30d0-4cd1-aa32-8611b06e7828")
+	)
+	(label "U27_SS"
+		(at 695.96 288.29 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fbbcb8e2-a7dc-4723-bd84-2f8fd82619e3")
+	)
+	(wire
+		(pts
+			(xy 695.96 300.99) (xy 695.96 306.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f83d863a-dff5-44e4-89c7-71ff20356e1a")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 695.96 306.07 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "dc122ebc-5889-4c7d-8bcd-ef231c54ced9")
+	)
+	(symbol
+		(lib_id "RPU_Power:R")
+		(at 736.6 297.18 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "10eb5ac9-69b3-4c30-965e-cb17c4a4dae7")
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/7f7c5192-206d-4308-abff-8092ab6a0cd4"
+					(reference "R419")
+					(unit 1)
+				)
+			)
+		)
+		(property "Reference" "R419"
+			(at 742.95 295.91 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 742.95 298.45 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:R_0603_1608Metric"
+			(at 742.95 297.18 0)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f865c4de-7271-46f9-a773-8bd4bc775cb6")
+		)
+		(pin "2"
+			(uuid "9de4ef08-3e8d-4079-9992-ee47879a76af")
+		)
+	)
+	(wire
+		(pts
+			(xy 736.6 293.37) (xy 736.6 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96f5164b-ae15-4618-9fd6-a49bee0fd8fc")
+	)
+	(label "SYS_5V"
+		(at 736.6 288.29 90)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a0f52f76-f606-4229-8698-754b04b73df7")
+	)
+	(wire
+		(pts
+			(xy 736.6 300.99) (xy 736.6 306.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a6b753e-3931-419a-a72f-ae2f4ea610c0")
+	)
+	(label "PG_RAM"
+		(at 736.6 306.07 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "abd70b55-25d0-46f4-832c-6da2af9b2b61")
+	)
+)

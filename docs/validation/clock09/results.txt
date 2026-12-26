@@ -1,0 +1,39 @@
+KiCad CLI 9.0.7
+hardware/schematics/09_Clocking.kicad_sch: OK
+hardware/schematics/06_AD9364_Digital.kicad_sch: OK
+hardware/schematics/08_AD9364_Power.kicad_sch: OK
+hardware/libraries/symbols/RPU_AD9364.kicad_sym: OK
+hardware/libraries/symbols/RPU_Clock.kicad_sym: OK
+hardware/libraries/footprints/RPU_Clock.pretty/ECS_TXO_2016.kicad_mod: OK
+hardware/libraries/footprints/RPU_Clock.pretty/TI_RSE0010A.kicad_mod: OK
+hardware/sym-lib-table: OK
+hardware/fp-lib-table: OK
+hardware/bom/clock09.csv: OK
+ERC — 187 ошибок, 53 предупреждения.
+DRC — 0 геометрических нарушений на исходной PCB.
+DRC — 299 неподключённых соединений.
+PASS 09 — 23 компонента, U43E, Y14 обеих CLG400, PS_CLK, питание, выбор и обе ветви 40 МГц.
+PASS 09 — номера, координаты и размеры площадок ECS, TI DBV0005A и RSE0010A.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 32, 35: 22}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 06 — 39 общих назначений CLG400, 38 прямых цепей и сброс через U44.
+PASS 06 — все 57 выводов U43A/B, питание банков 34/35, H12, GND, NC и R570–R577.
+Сохранены цепи всех 2296 контактов исходного XML. Добавлено 62 контакта.
+Листы 06 и 08 изменены только в кэше U43. Сохранены 144 номера, функции и типы контактов.
+ERC 243 -> 240 новых замечаний 0.
+Устранено {'label_dangling': 2, 'global_label_dangling': 1}
+Обнаружена контрольная перестановка U43.M11 U43.M12
+Обнаружена контрольная перестановка U47.1 U47.3
+Обнаружена контрольная перестановка U47.7 U47.8
+Обнаружена контрольная перестановка Y6.1 Y6.4
+Обнаружена контрольная перестановка R580.2 R581.1
+Обнаружена контрольная перестановка U45.1 U45.3
+Обнаружена контрольная перестановка C897.1 C896.1
+PASS: AD9364 144 ball names and lands, 67 power-unit pins, VCO RC, bias, reset and sequencing.
+PASS: MIO0..53, 010/020 maps, PS clock, POR, SRST, boot straps and JP1.
+PASS: power BOM, pin/pad sets, sequencing nets, reset, DDR references and nominal dividers.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 32, 35: 22}
+PASS:14 child sheets, 60 matching ports, unique UUIDs;400 SoC balls;32 DQ/4 DQS lanes; reserved/config ties;3 PCB footprints/592pad net parity; local library paths. Electrical completeness NOT asserted.
+PASS: storage BOM, flash, boot nets, SD0, six ESD channels, supplies and pad geometry.
+PASS: 75 shared CLG400 PS_DDR balls, 2 x 96 DRAM balls, CA, CK, RESET, DCI, ZQ and bypass.
+PASS: USB2, ULPI, debug, SuperSpeed, FIFO, both orientations, PD power domains and pin/pad sets.

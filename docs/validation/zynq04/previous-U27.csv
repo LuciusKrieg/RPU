@@ -1,0 +1,11 @@
+reference,value,footprint,coil_series_value
+U27,TPS62130ARGTR,RPU_Power:VQFN-16-1EP_3x3mm_P0.5mm_EP1.68x1.68mm,
+L24,1uH,RPU_Power:L_Coilcraft_XAL5030-XXX,XAL5030-102
+C639,22u 10V,RPU_Passive:C_0805_2012Metric,
+C640,22u 10V,RPU_Passive:C_0805_2012Metric,
+R417,25k 0.1%,RPU_Passive:R_0603_1608Metric,
+R418,100k 0.1%,RPU_Passive:R_0603_1608Metric,
+C641,10u 10V,RPU_Passive:C_0805_2012Metric,
+C642,100n,RPU_Passive:C_0603_1608Metric,
+C643,3.3n,RPU_Passive:C_0603_1608Metric,
+R419,10k,RPU_Passive:R_0603_1608Metric,

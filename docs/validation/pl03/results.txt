@@ -1,0 +1,80 @@
+9.0.7
+Найдено 97 нарушений
+Отчёт ERC сохранен в /tmp/zpl03/a.json
+Найдено 0 нарушений
+Найдено 306 неподключенных элементов
+Отчет DRC сохранен в /tmp/zpl03/ad.json
+Начерчено в 'docs/validation/pl03/Zynq-PL-020.pdf'.
+Готово.
+Начерчено в 'docs/validation/pl03/FT601.pdf'.
+Готово.
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 03 — 100 общих HR I/O, 88 назначений, 12 свободных, 25 исключений банка 13.
+PASS 03 — U8, 42 линии FIFO, подтяжки, RC, питание, 87 портов XDC и MRCC P на U18 и K17.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS XC7Z020 — 57 конденсаторов и 2 феррита.
+PASS XC7Z010 — 54 конденсаторов и 2 феррита.
+PASS 04 — все 400 шаров, 124 общих вывода питания и земли, банки, XADC, PLL, VCCBATT и резервные выводы.
+PASS 04 — цепи от PD_VSNK через U23 и семь DC/DC до U1, фильтры, PG_CORE и варианты BOM.
+Найдено 97 нарушений
+Отчёт ERC сохранен в /tmp/rpu-010-lblbjt16/check.json
+Найдено 97 нарушений
+Отчёт ERC сохранен в /tmp/rpu-010-lblbjt16/check.json
+Начерчено в 'docs/validation/pl03/Zynq-PL-010.pdf'.
+Готово.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS XC7Z020 — 57 конденсаторов и 2 феррита.
+PASS XC7Z010 — 54 конденсаторов и 2 феррита.
+PASS 04 — все 400 шаров, 124 общих вывода питания и земли, банки, XADC, PLL, VCCBATT и резервные выводы.
+PASS 04 — цепи от PD_VSNK через U23 и семь DC/DC до U1, фильтры, PG_CORE и варианты BOM.
+PASS XC7Z010 — 375 совпадающих шаров, 25 одиночных NC. ERC 97 → 97, новых 0.
+KiCad XML. Сохранены 2346 назначений. Изменены 42 вывода U1 и 3 вывода U8. Добавлено 14 выводов пассивных компонентов.
+Сохранены 400 имён, номеров и типов выводов. На 02, 04 и 14 обновлена только графика секций E/F/G в кэше.
+PCB. Изменены только названия сетей 42 площадок U1. Геометрия и номера цепей сохранены.
+ERC 223 → 97 новых 0. Устранены {'global_label_dangling': 43, 'pin_not_connected': 79, 'pin_not_driven': 4}
+Остались {'pin_not_connected': 31, 'label_dangling': 39, 'global_label_dangling': 8, 'power_pin_not_driven': 18, 'pin_not_driven': 1} {'error': 89, 'warning': 8}
+DRC 0 → 0. Неразведённых 306 → 306.
+Обнаружена перестановка U1.N20 U1.P20 — FIFO_DATA_10 / U1–U8
+Обнаружена перестановка U1.U18 U1.U19 — FIFO_CLK / U1–U8
+Обнаружена перестановка U1.V13 U1.V16 — FIFO_WR_N / U1–U8
+Обнаружена перестановка U8.40 U8.60 — FIFO_DATA_0 / U1–U8
+Обнаружена перестановка U8.8 U8.9 — FIFO_TXE_N / U1–U8
+Обнаружена перестановка U8.17 U8.15 — FIFO_RESET_N
+Обнаружена перестановка R205.2 R207.1 — Подтяжки 1,8 В
+Обнаружена перестановка U1.T5 U1.W18 — FIFO_DATA_28 / U1–U8
+Обнаружена перестановка U1.K17 U1.H16 — U1.K17 / RF_DATA_CLK
+Обнаружена перестановка U8.58 U8.14 — U8.14 / +1V8_PL_IO
+Обнаружена перестановка U1.R14 U1.W14 — U1.R14 / PPS_IN
+Обнаружена перестановка U1.U13 U1.U14 — FIFO_TXE_N / U1–U8
+Обнаружена перестановка U1.T8 U1.K6 — VCCO T8
+Обнаружена перестановка C425.1 C425.2 — FIFO_RESET_N
+PASS: power BOM, pin/pad sets, sequencing nets, reset, DDR references and nominal dividers.
+PASS:14 child sheets, 60 matching ports, unique UUIDs;400 SoC balls;32 DQ/4 DQS lanes; reserved/config ties;3 PCB footprints/592pad net parity; local library paths. Electrical completeness NOT asserted.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS: MIO0..53, 010/020 maps, PS clock, POR, SRST, boot straps and JP1.
+PASS: 75 shared CLG400 PS_DDR balls, 2 x 96 DRAM balls, CA, CK, RESET, DCI, ZQ and bypass.
+PASS: storage BOM, flash, boot nets, SD0, six ESD channels, supplies and pad geometry.
+PASS: AD9364 144 ball names and lands, 67 power-unit pins, VCO RC, bias, reset and sequencing.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 2, 35: 10}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 06 — 39 общих назначений CLG400, 38 прямых цепей и сброс через U44.
+PASS 06 — все 57 выводов U43A/B, питание банков 34/35, H12, GND, NC и R570–R577.
+PASS 07 — один U43, 144 шара, 14 цепей RF, GND, питание TX, NC, 17 позиций и 5 посадочных мест.
+PASS 09 — 23 компонента, U43E, Y14 обеих CLG400, PS_CLK, питание, выбор и обе ветви 40 МГц.
+PASS 09 — номера, координаты и размеры площадок ECS, TI DBV0005A и RSE0010A.
+PASS: USB2, ULPI, debug, SuperSpeed, FIFO, both orientations, PD power domains and pin/pad sets.
+rf_data_clk 16.276041667 RF_DATA_CLK K17
+fifo_clk 15.000 FIFO_CLK U18
+87 assignments
+Номинальная ёмкость шин 04 не изменилась.
+docs/AMD/DS187_XC7Z010_XC7Z020.pdf: OK
+docs/AMD/UG865_Zynq_7000_Pkg_Pinout.pdf: OK
+docs/AMD/UG471_7Series_SelectIO.pdf: OK
+docs/references/xc7z010clg400pkg.web.txt: OK
+docs/references/xc7z020clg400pkg.web.txt: OK
+docs/Analog_Devices/ADRV9364_Z7020_Schematic.pdf: OK
+docs/FTDI/FT601/DS_FT600Q-FT601Q-IC-Datasheet.pdf: OK
+docs/FTDI/FT601/AN_430-FT60X-PCB-Layout-Guidelines.pdf: OK
+docs/FTDI/FT601/AN412_FT600_FT601_Integration.pdf: OK

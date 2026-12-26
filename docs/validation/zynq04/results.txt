@@ -1,0 +1,66 @@
+9.0.7
+hardware/schematics/02_Zynq_PS.kicad_sch: OK
+hardware/schematics/03_Zynq_PL.kicad_sch: OK
+hardware/schematics/04_Zynq_Power.kicad_sch: OK
+hardware/schematics/05_DDR3.kicad_sch: OK
+hardware/schematics/13_Power_Management.kicad_sch: OK
+hardware/schematics/14_Debug.kicad_sch: OK
+hardware/RPU-1.kicad_sch: OK
+hardware/RPU-1.kicad_pcb: OK
+hardware/bom/zynq04.csv: OK
+hardware/bom/power-sheet.csv: OK
+hardware/libraries/footprints/RPU_Passive.pretty/KEMET_T525D_7343.kicad_mod: OK
+hardware/libraries/symbols/RPU_Zynq.kicad_sym: OK
+Найдено 223 нарушений
+Отчёт ERC сохранен в /tmp/zp04/a.json
+Найдено 0 нарушений
+Найдено 306 неподключенных элементов
+Отчет DRC сохранен в /tmp/zp04/drc.json
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 32, 35: 22}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS XC7Z020 — 57 конденсаторов и 2 феррита.
+PASS XC7Z010 — 54 конденсаторов и 2 феррита.
+PASS 04 — все 400 шаров, 124 общих вывода питания и земли, банки, XADC, PLL, VCCBATT и резервные выводы.
+PASS 04 — цепи от PD_VSNK через U23 и семь DC/DC до U1, фильтры, PG_CORE и варианты BOM.
+Найдено 223 нарушений
+Отчёт ERC сохранен в /tmp/rpu-010-ui_zbwb7/check.json
+Найдено 198 нарушений
+Отчёт ERC сохранен в /tmp/rpu-010-ui_zbwb7/check.json
+Начерчено в '/tmp/zp04/alt.pdf'.
+Готово.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 32, 35: 22}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS XC7Z020 — 57 конденсаторов и 2 феррита.
+PASS XC7Z010 — 54 конденсаторов и 2 феррита.
+PASS 04 — все 400 шаров, 124 общих вывода питания и земли, банки, XADC, PLL, VCCBATT и резервные выводы.
+PASS 04 — цепи от PD_VSNK через U23 и семь DC/DC до U1, фильтры, PG_CORE и варианты BOM.
+PASS XC7Z010 — 375 совпадающих шаров, 25 одиночных NC. ERC 223 → 198, новых 0.
+Список соединений 2418 → 2391. Сохранено 2370 назначений. Поменялось 13, снято 35, добавлено 8.
+Геометрия PCB сохранена. Изменены цепи 9 площадок U1. На 02 и 03 изменена только геометрия секций I и J в кэше.
+ERC 234 → 223 новых 0. Устранено {'pin_not_connected': 7, 'power_pin_not_driven': 1, 'label_dangling': 3}
+ERC остаток {'global_label_dangling': 51, 'pin_not_connected': 110, 'power_pin_not_driven': 18, 'label_dangling': 39, 'pin_not_driven': 5}
+Обнаружена контрольная перестановка U1.J9 U1.G8
+Обнаружена контрольная перестановка U1.G11 U1.G7
+Обнаружена контрольная перестановка U1.K10 U1.F10
+Обнаружена контрольная перестановка U1.W7 U1.K6
+Обнаружена контрольная перестановка U1.M9 U1.M6
+Обнаружена контрольная перестановка FB1.2 FB2.2
+Обнаружена контрольная перестановка C100.1 C100.2
+Обнаружена контрольная перестановка L22.1 L23.1
+Обнаружена контрольная перестановка U28.13 U29.13
+Обнаружена контрольная перестановка U1.T5 U1.T8
+PASS: power BOM, pin/pad sets, sequencing nets, reset, DDR references and nominal dividers.
+PASS:14 child sheets, 60 matching ports, unique UUIDs;400 SoC balls;32 DQ/4 DQS lanes; reserved/config ties;3 PCB footprints/592pad net parity; local library paths. Electrical completeness NOT asserted.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 32, 35: 22}
+PASS: MIO0..53, 010/020 maps, PS clock, POR, SRST, boot straps and JP1.
+PASS: 75 shared CLG400 PS_DDR balls, 2 x 96 DRAM balls, CA, CK, RESET, DCI, ZQ and bypass.
+PASS: storage BOM, flash, boot nets, SD0, six ESD channels, supplies and pad geometry.
+PASS: AD9364 144 ball names and lands, 67 power-unit pins, VCO RC, bias, reset and sequencing.
+25 выводов NC не задействованы. Без цепей в банках 34/35: {34: 32, 35: 22}
+PASS 06 — 400 площадок CLG400 в библиотеке и на PCB, шаг 0,8 мм, медь 0,4 мм, маска 0,5 мм.
+PASS 06 — 39 общих назначений CLG400, 38 прямых цепей и сброс через U44.
+PASS 06 — все 57 выводов U43A/B, питание банков 34/35, H12, GND, NC и R570–R577.
+PASS 07 — один U43, 144 шара, 14 цепей RF, GND, питание TX, NC, 17 позиций и 5 посадочных мест.
+PASS 09 — 23 компонента, U43E, Y14 обеих CLG400, PS_CLK, питание, выбор и обе ветви 40 МГц.
+PASS 09 — номера, координаты и размеры площадок ECS, TI DBV0005A и RSE0010A.
+PASS: USB2, ULPI, debug, SuperSpeed, FIFO, both orientations, PD power domains and pin/pad sets.

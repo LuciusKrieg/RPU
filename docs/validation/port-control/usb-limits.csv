@@ -1,0 +1,12 @@
+ref,quantity,unit,min,typ,max
+U34,VOUT_PWM,V,1.170123,1.2,1.229923
+U34,VOUT_PSM_22uF_reference,V,1.164127,1.2,1.241931
+U34,PG_rise_nominal_setpoint,V,1.104,1.14,1.176
+U34,PG_fall_nominal_setpoint,V,1.044,1.08,1.128
+U34,SS_nominal_cap,ms,1.527778,1.65,1.793478
+U35,VOUT_PWM,V,3.274507,3.35,3.425707
+U35,VOUT_PSM_22uF_reference,V,3.257782,3.35,3.459258
+U35,PG_rise_nominal_setpoint,V,3.082,3.1825,3.283
+U35,PG_fall_nominal_setpoint,V,2.9145,3.015,3.149
+U35,SS_nominal_cap,ms,1.527778,1.65,1.793478
+U5.37,VBUS_DET_at_5V,V,2.660803,2.685684,2.710527
