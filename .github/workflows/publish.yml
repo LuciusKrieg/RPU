@@ -1,0 +1,63 @@
+name: Publish print documentation v1.0.0
+'on':
+  push:
+    tags: ['docs-v1.0.0']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'LuciusKrieg/RPU' && github.event.created
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch the tagged PDFs and verify the print archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q
+          git fetch --no-tags --depth=1 https://github.com/LuciusKrieg/RPU.git refs/tags/docs-v1.0.0
+          git checkout FETCH_HEAD -- docs
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile, hashlib
+          names=['01_МГТУ.464514.001Э3_A3.pdf','02_МГТУ.464514.001ПЭ3_A4.pdf','03_normcontrol_A4.pdf']
+          assert sorted(p.name for p in Path('docs').iterdir())==names
+          with zipfile.ZipFile('docs.zip','w') as archive:
+              for name in names:
+                  file=Path('docs',name)
+                  entry=zipfile.ZipInfo(file.as_posix(),(2026,12,26,0,0,0))
+                  entry.create_system=3
+                  entry.external_attr=0o100644<<16
+                  data=file.read_bytes()
+                  assert data.startswith(b'%PDF')
+                  archive.writestr(entry,data)
+          with zipfile.ZipFile('docs.zip') as archive:
+              assert archive.testzip() is None and len(archive.namelist())==3
+          print(hashlib.sha256(Path('docs.zip').read_bytes()).hexdigest())
+          PY
+          echo '37a2d3bed480250872e12732f77d71b7f564072d13f5e9e58cd0331226f2f2ee  docs.zip' | sha256sum --check
+      - name: Publish the verified PDF bundle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create docs-v1.0.0 --repo LuciusKrieg/RPU --verify-tag \
+            --title 'МГТУ.464514.001 · Э3 и ПЭ3 для печати · v1.0.0' \
+            --notes-file - docs.zip <<'NOTES'
+          ## Устройство приёмопередающее SDR
+          
+          Скачайте **docs.zip** и распакуйте папку `docs/`. В ней три PDF для раздельной печати.
+          
+          | Документ | Формат и ориентация | Листов |
+          | --- | --- | ---: |
+          | МГТУ.464514.001 Э3 · Схема электрическая принципиальная | А3, альбомная | 10 |
+          | МГТУ.464514.001 ПЭ3 · Перечень элементов | А4, книжная | 13 |
+          | Ведомость предварительного нормоконтроля | А4, книжная | 3 |
+          
+          Выберите **«Фактический размер» (100 %)** и отключите подгонку. Для основного комплекта потребуется 10 листов А3 и 13 листов А4. Ведомость печатается отдельно по необходимости.
+          
+          Схема учитывает объединённые цепи USB на листе 5. В комплекте 634 позиции. Рабочие таблицы и отчёты KiCad, упомянутые в ведомости, в архив для печати не входят.
+          
+          Учебная документация для проверки. Замечания по DGND/GND и подбору C207, C208 остаются открытыми. Выпуск в производство не согласован.
+          NOTES
