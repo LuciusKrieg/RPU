@@ -1,0 +1,123 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "f61752bd-d23d-45f3-b3a8-aff9e9773f2b")
+	(paper "A4")
+	(title_block
+		(title "RPU-D1 / 06_AD9364_Digital")
+		(rev "002-A")
+		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
+	)
+	(lib_symbols)
+	(text "See docs/architecture/INTERFACES.md and PIN-ALLOCATION.md before implementation."
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "84ea5806-d4d5-406b-89c6-68f59d0235b6")
+	)
+	(text "Task 002: verified Zynq endpoints only; incomplete circuits remain OPEN."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "9194945c-d6d0-4111-b716-de9b94d6bdef")
+	)
+	(text "CMOS DDR 1R1T, 1.8 V proposal"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "959958df-b0ec-408d-9171-ad61a3fa0b9b")
+	)
+	(text "06_AD9364_Digital"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "c41bd0dd-55df-4e31-8d4a-acb0b56411ba")
+	)
+	(hierarchical_label "RF_TX_DATA[0..11]"
+		(shape input)
+		(at 45.72 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2019369e-245b-4483-be7e-7ad834f556e5")
+	)
+	(hierarchical_label "RF_RX_DATA[0..11]"
+		(shape output)
+		(at 45.72 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "60851e7c-10fb-4107-a908-a284100ee5f1")
+	)
+	(hierarchical_label "RF_RX_FRAME"
+		(shape output)
+		(at 45.72 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6114cf7b-eca4-453d-aa03-b8062b4ad6fa")
+	)
+	(hierarchical_label "RF_FB_CLK"
+		(shape input)
+		(at 45.72 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a1ff7ae9-f767-4a7a-a600-dce7c2a7ac7f")
+	)
+	(hierarchical_label "RF_TX_FRAME"
+		(shape input)
+		(at 45.72 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d6d8e045-d965-4760-aac6-24b6ed1a37d6")
+	)
+	(hierarchical_label "RF_DATA_CLK"
+		(shape output)
+		(at 45.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff6b0666-0955-4d5f-8c09-0fc786ae0c8b")
+	)
+)

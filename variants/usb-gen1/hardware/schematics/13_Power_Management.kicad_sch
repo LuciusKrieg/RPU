@@ -1,0 +1,90 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "9ef74533-11c6-45d1-807a-911596a1d5ca")
+	(paper "A4")
+	(title_block
+		(title "RPU-D1 / 13_Power_Management")
+		(rev "002-A")
+		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
+	)
+	(lib_symbols)
+	(text "13_Power_Management"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "26cb1406-0211-4e2e-a93b-f135c3fb99ae")
+	)
+	(text "Task 002: verified Zynq endpoints only; incomplete circuits remain OPEN."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2e8c6f24-7a24-4610-b181-18c71a5bfb14")
+	)
+	(text "See docs/architecture/INTERFACES.md and PIN-ALLOCATION.md before implementation."
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5fb770f0-dd8b-4e34-adbc-7ded2097c854")
+	)
+	(text "USB-C protected input, current qualification and sequenced power"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d699c07b-0eb9-489a-b634-0807b4c6ea82")
+	)
+	(hierarchical_label "POWER_ENABLE"
+		(shape input)
+		(at 45.72 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3c1cb542-5240-43b0-9eee-e98685e31a20")
+	)
+	(hierarchical_label "USB_VBUS"
+		(shape input)
+		(at 45.72 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b931b39a-d967-4932-b1ab-69cf72f37e70")
+	)
+	(hierarchical_label "SYSTEM_PGOOD"
+		(shape output)
+		(at 45.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e15f6e84-0b00-436c-b748-fdb34f9dfc44")
+	)
+)

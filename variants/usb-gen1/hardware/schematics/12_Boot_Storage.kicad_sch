@@ -1,0 +1,123 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "ee06016a-56c1-42d3-8662-3fd6dc479088")
+	(paper "A4")
+	(title_block
+		(title "RPU-D1 / 12_Boot_Storage")
+		(rev "002-A")
+		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
+	)
+	(lib_symbols)
+	(text "256 Mbit QSPI and translated microSD"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0c240877-94a5-467d-b152-047c18696dcc")
+	)
+	(text "Task 002: verified Zynq endpoints only; incomplete circuits remain OPEN."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "1b8da581-4d08-4564-865e-e1326731a001")
+	)
+	(text "See docs/architecture/INTERFACES.md and PIN-ALLOCATION.md before implementation."
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2f4a4f33-c775-4cf0-890c-6216da1d232a")
+	)
+	(text "12_Boot_Storage"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "79080dc7-d947-49f6-b6e9-50d35623af01")
+	)
+	(hierarchical_label "QSPI_SCK"
+		(shape input)
+		(at 45.72 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "08a13a31-1136-4091-92ee-3217c61cf855")
+	)
+	(hierarchical_label "SD0_D[0..3]"
+		(shape bidirectional)
+		(at 45.72 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "090fe536-72d8-4a0b-9590-0e40e3257efd")
+	)
+	(hierarchical_label "SD0_CLK"
+		(shape input)
+		(at 45.72 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a9995cdf-07f7-42fa-b5a9-438ea111caa6")
+	)
+	(hierarchical_label "QSPI_DQ[0..3]"
+		(shape bidirectional)
+		(at 45.72 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c18caf16-4513-45f0-b5c7-f1e14ff60989")
+	)
+	(hierarchical_label "SD0_CMD"
+		(shape bidirectional)
+		(at 45.72 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d5d66d76-37d9-45ad-b4ee-9c3fed9eb7ca")
+	)
+	(hierarchical_label "QSPI_CS_B"
+		(shape input)
+		(at 45.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d74fd4bd-2309-430b-9c4b-0e249deaaaaa")
+	)
+)

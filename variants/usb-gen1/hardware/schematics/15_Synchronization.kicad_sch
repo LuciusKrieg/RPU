@@ -1,0 +1,101 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "75714970-f01c-45f2-99de-4751216f392f")
+	(paper "A4")
+	(title_block
+		(title "RPU-D1 / 15_Synchronization")
+		(rev "002-A")
+		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
+	)
+	(lib_symbols)
+	(text "Task 002: verified Zynq endpoints only; incomplete circuits remain OPEN."
+		(exclude_from_sim no)
+		(at 25.4 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "737922fb-fb15-4e85-b99c-cd2311982981")
+	)
+	(text "15_Synchronization"
+		(exclude_from_sim no)
+		(at 25.4 15.24 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "b584bea4-4955-41d2-b528-4e843813bf94")
+	)
+	(text "See docs/architecture/INTERFACES.md and PIN-ALLOCATION.md before implementation."
+		(exclude_from_sim no)
+		(at 25.4 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "cda07a41-b67b-4844-a60b-1c9060643551")
+	)
+	(text "PPS/trigger protection, translation and timestamps"
+		(exclude_from_sim no)
+		(at 25.4 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ea75f7bc-ea6a-4f59-8833-4e9de3cbc147")
+	)
+	(hierarchical_label "PPS_IN"
+		(shape input)
+		(at 45.72 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1fb73eec-abdd-4db6-bf29-9a6a3eb995aa")
+	)
+	(hierarchical_label "PPS_OUT"
+		(shape output)
+		(at 45.72 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e238814-4c21-4efb-87a0-d12fa175df1d")
+	)
+	(hierarchical_label "TRIGGER_IN"
+		(shape input)
+		(at 45.72 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "58a702ea-239e-4ad0-a3a9-4cd87fc79c97")
+	)
+	(hierarchical_label "TRIGGER_OUT"
+		(shape output)
+		(at 45.72 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8dc0e623-7cff-4af6-ac53-93d0cf1de673")
+	)
+)
