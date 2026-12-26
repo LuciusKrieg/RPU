@@ -1,0 +1,15 @@
+reference,value,footprint
+C820,100nF,RPU_Passive:C_0402_1005Metric
+JP1,QSPI / JTAG boot,RPU_Passive:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm_NumberLabels
+R5,20k,RPU_Passive:R_0603_1608Metric
+R6,20k,RPU_Passive:R_0603_1608Metric
+R7,20k,RPU_Passive:R_0603_1608Metric
+R8,20k,RPU_Passive:R_0603_1608Metric
+R9,20k,RPU_Passive:R_0603_1608Metric
+R10,20k,RPU_Passive:R_0603_1608Metric
+R11,20k,RPU_Passive:R_0603_1608Metric
+R530,10k,RPU_Passive:R_0603_1608Metric
+TP40,PS_POR_B,RPU_USB:TestPoint_Pad_D1.0mm
+TP41,PS_SRST_B,RPU_USB:TestPoint_Pad_D1.0mm
+TP42,GND,RPU_USB:TestPoint_Pad_D1.0mm
+Y5,SiT8008BI-12-33E-33.333333,RPU_USB:Oscillator_SMD_SiT_PQFN-4Pin_2.5x2.0mm

@@ -3,10 +3,10 @@ mio,ball,assigned_signal,bank,voltage_proposal,mux_status,source
 5,A6,QSPI_DQ[3],500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 1,A7,QSPI_CS_B,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 43,A9,SD0_D[1],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-37,A10,USB_ULPI_D[5],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-36,A11,USB_ULPI_CLK,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-34,A12,USB_ULPI_D[2],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-32,A14,USB_ULPI_D[0],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
+37,A10,USB_ULPI_D[5],501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
+36,A11,USB_ULPI_CLK,501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
+34,A12,USB_ULPI_D[2],501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
+32,A14,USB_ULPI_D[0],501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
 26,A15,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 24,A16,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 20,A17,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
@@ -15,7 +15,7 @@ mio,ball,assigned_signal,bank,voltage_proposal,mux_status,source
 4,B7,QSPI_DQ[2],500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 2,B8,QSPI_DQ[0],500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 51,B9,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-48,B12,UART_TX,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
+48,B12,UART_TX,501,3.3 V,UART1 mux allowed / PS programming pending,AMD package file and UG585 v1.15 MIO-EMIO Signals / DEBUG14.md
 50,B13,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 47,B14,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 45,B15,SD0_D[3],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
@@ -24,14 +24,14 @@ mio,ball,assigned_signal,bank,voltage_proposal,mux_status,source
 14,C5,,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 11,C6,,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 15,C8,,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-52,C10,USB_PHY_RESET_B,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
+52,C10,USB_PHY_RESET_B,501,3.3 V,GPIO MIO52. Проверить снятие RESETB после старта,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
 53,C11,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-49,C12,UART_RX,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-29,C13,USB_ULPI_DIR,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-30,C15,USB_ULPI_STP,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-28,C16,USB_ULPI_D[4],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
+49,C12,UART_RX,501,3.3 V,UART1 mux allowed / PS programming pending,AMD package file and UG585 v1.15 MIO-EMIO Signals / DEBUG14.md
+29,C13,USB_ULPI_DIR,501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
+30,C15,USB_ULPI_STP,501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
+28,C16,USB_ULPI_D[4],501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
 41,C17,SD0_CMD,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-39,C18,USB_ULPI_D[7],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
+39,C18,USB_ULPI_D[7],501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
 8,D5,BOOT_VMODE1,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 3,D6,QSPI_DQ[1],500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 7,D8,BOOT_VMODE0,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
@@ -40,16 +40,16 @@ mio,ball,assigned_signal,bank,voltage_proposal,mux_status,source
 23,D11,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 27,D13,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 40,D14,SD0_CLK,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-33,D15,USB_ULPI_D[1],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
+33,D15,USB_ULPI_D[1],501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
 46,D16,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 0,E6,,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 13,E8,,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 10,E9,,500,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 42,E12,SD0_D[0],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-38,E13,USB_ULPI_D[6],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
+38,E13,USB_ULPI_D[6],501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
 17,E14,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-31,E16,USB_ULPI_NXT,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
-35,F12,USB_ULPI_D[3],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
+31,E16,USB_ULPI_NXT,501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
+35,F12,USB_ULPI_D[3],501,3.3 V,USB0 ULPI по UG585. Настройка PS не проверена,AMD UG585 v1.15 Table 1 USB ULPI Signals on MIO + CLG400; ULPI.md
 44,F13,SD0_D[2],501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 21,F14,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md
 25,F15,,501,3.3 V,QSPI/strap source checked; other peripheral mux validation deferred,AMD official package file; UG585 v1.15 QSPI/boot sections; PIN-ALLOCATION.md

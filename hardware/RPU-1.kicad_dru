@@ -1,0 +1,100 @@
+(version 1)
+# RPU-D1, preliminary through-hole fanout. Distances in mm.
+# Restore original project limits outside the two BGA rule areas.
+(rule "General via"
+  (condition "A.Type == 'Via'")
+  (constraint via_diameter (min 0.50mm))
+  (constraint hole_size (min 0.30mm)))
+(rule "Component holes"
+  (condition "A.Type == 'Pad'")
+  (constraint hole_size (min 0.30mm)))
+(rule "General hole to copper"
+  (constraint hole_clearance (min 0.25mm)))
+(rule "BGA through via"
+  (condition "A.Type == 'Via' && A.enclosedByArea('Fanout-*')")
+  (constraint via_diameter (min 0.404mm))
+  (constraint hole_size (min 0.20mm))
+  (constraint annular_width (min 0.102mm)))
+(rule "BGA via spacing"
+  (condition "A.Type == 'Via' && B.Type == 'Via' && A.enclosedByArea('Fanout-*')")
+  (constraint hole_to_hole (min 0.28mm)))
+(rule "BGA local traces"
+  (condition "A.Type == 'Track' && A.enclosedByArea('Fanout-*')")
+  (constraint track_width (min 0.13mm)))
+(rule "RF CMOS data bus"
+  (condition "A.Type == 'Track' && A.NetName == 'RF_*' && A.enclosedByArea('CMOS-Data') && B.intersectsArea('CMOS-Data')")
+  (constraint clearance (min 0.12mm)))
+(rule "BGA local copper"
+  (condition "(A.Type == 'Track' || A.Type == 'Via') && A.enclosedByArea('Fanout-*') && B.intersectsArea('Fanout-*')")
+  (constraint clearance (min 0.102mm))
+  (constraint hole_clearance (min 0.20mm)))
+(rule "BGA inner plane antipads"
+  (condition "A.Type == 'Via' && B.Type == 'Zone' && A.enclosedByArea('Fanout-*')")
+  (constraint clearance (min 0.13mm))
+  (constraint hole_clearance (min 0.23mm)))
+# USB switches. Keep >= 10 mil between nominal via drill and unrelated plane copper.
+(rule "USB port switch antipads"
+  (condition "A.Type == 'Via' && B.Type == 'Zone' && (A.enclosedByArea('Port-switch-*') || A.NetName == '/10_USB/HUB_PORT?_CTL' || B.NetName == '+3V3_P1' || B.NetName == '+3V3_P3' || B.NetName == '+5V_P2')")
+  (constraint clearance (min 0.16mm))
+  (constraint hole_clearance (min 0.254mm)))
+# USB 2.0 L1/L10 microstrip and L8. Apply the 10 mil drill-to-plane target also to returns.
+(rule "USB 2.0 local antipads"
+  (condition "A.Type == 'Via' && B.Type == 'Zone' && A.enclosedByArea('USB2-*')")
+  (constraint clearance (min 0.16mm))
+  (constraint hole_clearance (min 0.254mm)))
+(rule "USB 2.0 outer tracks"
+  (condition "A.Type == 'Track' && (A.NetName == '/10_USB/USB_UP_D?' || A.NetName == '/10_USB/HUB_UP_D?' || A.NetName == '/10_USB/P1_D?' || A.NetName == '/10_USB/USB_ZYNQ_D?' || A.NetName == '/10_USB/USB_FTDI_D?') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+# P3 only. Width 0.115 mm below +1V0_PL on L7, 0.14 mm beyond x=151 mm. See validate_usb2.py.
+(rule "USB 2.0 P3 inner tracks"
+  (condition "A.Type == 'Track' && A.NetName == '/10_USB/USB_FTDI_D?' && A.Layer == 'In7.Cu'")
+  (constraint track_width (min 0.115mm) (opt 0.14mm) (max 0.14mm)))
+
+# USB Gen 1, keep 10 mil between drill and plane copper in launch areas
+(rule "SuperSpeed through holes to pours"
+ (condition "A.Type == 'Via' && B.Type == 'Zone' && A.enclosedByArea('SS-*')")
+ (constraint clearance (min 0.16mm))
+ (constraint hole_clearance (min 0.254mm)))
+(rule "USB SuperSpeed L3"
+ (condition "A.Type == 'Track' && A.Layer == 'In2.Cu' && (A.NetName == '/10_USB/TX1_?' || A.NetName == '/10_USB/RX1_?')")
+ (constraint track_width (min 0.115mm) (opt 0.115mm) (max 0.115mm)))
+(rule "USB SuperSpeed L1 L8 L10 and U5 to U9"
+ (condition "A.Type == 'Track' && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu' || A.Layer == 'In7.Cu' || (A.Layer == 'In2.Cu' && A.NetName == '/10_USB/UP_RX_?')) && (A.NetName == '/10_USB/UP_?X_?' || A.NetName == '/10_USB/MX_TX_?' || A.NetName == '/10_USB/?X1_?' || A.NetName == '/10_USB/?X2_?' || A.NetName == '/10_USB/10A_FIFO/FT_?X_?' || A.NetName == '/10_USB/H_?X_?')")
+ (constraint track_width (min 0.14mm) (opt 0.14mm) (max 0.14mm)))
+# FT601Q local supply, PHY reference and crystal. All distances in mm.
+(rule "FT601 local antipads"
+ (condition "A.Type == 'Via' && B.Type == 'Zone' && A.enclosedByArea('FT601-local')")
+ (constraint clearance (min 0.16mm))
+ (constraint hole_clearance (min 0.254mm)))
+(rule "FT601 crystal and RREF"
+ (condition "A.Type == 'Track' && (A.NetName == '/10_USB/10A_FIFO/FT_X?' || A.NetName == '/10_USB/10A_FIFO/FT_RREF')")
+ (constraint track_width (min 0.14mm) (max 0.18mm)))
+# FT601Q FIFO, LVCMOS18. Keep the same trace width on all signal layers.
+(rule "FT601 FIFO bus"
+ (condition "A.Type == 'Track' && A.NetName == 'FIFO_*'")
+ (constraint track_width (min 0.13mm) (opt 0.13mm) (max 0.13mm)))
+(rule "FT601 FIFO outside BGA"
+ (condition "A.Type == 'Via' && B.Type == 'Zone' && A.NetName == 'FIFO_*' && !A.enclosedByArea('Fanout-PS-PL-DDR')")
+ (constraint clearance (min 0.16mm))
+ (constraint hole_clearance (min 0.254mm)))
+(rule "ULPI width"
+ (condition "A.Type == 'Track' && (A.NetName == 'USB_ULPI_*' || A.NetName == 'USB_PHY_RESET_B')")
+ (constraint track_width (min 0.13mm) (opt 0.13mm) (max 0.13mm)))
+(rule "USB3320 antipads"
+ (condition "A.Type == 'Via' && B.Type == 'Zone' && (A.NetName == 'USB_ULPI_*' || A.NetName == 'USB_PHY_RESET_B' || A.enclosedByArea('ULPI-GND-*') || A.NetName == '/10_USB/PHY_3V3_LDO' || A.NetName == '+5V_P2')")
+ (constraint clearance (min 0.16mm))
+ (constraint hole_clearance (min 0.254mm)))
+# FT2232HL, JTAG и UART. Цель для новых антипадов — 10 mil от сверления.
+(rule "FT2232H antipads"
+ (condition "A.Type == 'Via' && B.Type == 'Zone' && !A.enclosedByArea('Fanout-PS-PL-DDR') && (A.NetName == 'JTAG_*' || A.NetName == 'UART_*' || A.NetName == 'DBG_*' || A.NetName == '/10_USB/FTDI_*' || A.NetName == 'Net-(U51-*' || A.NetName == 'Net-(U52-*' || A.enclosedByArea('FTDI-via-*'))")
+ (constraint clearance (min 0.16mm))
+ (constraint hole_clearance (min 0.254mm)))
+(rule "FT2232H VCORE plane"
+ (condition "A.Type == 'Via' && B.Type == 'Zone' && B.NetName == '/10_USB/FTDI_1V8_CORE'")
+ (constraint clearance (min 0.16mm))
+ (constraint hole_clearance (min 0.254mm)))
+# Память. Для малых переходов снаружи U1 и полигона карты сохраняем 10 mil.
+(rule "Boot antipads"
+ (condition "A.Type == 'Via' && B.Type == 'Zone' && ((B.NetName == '+3V3_MIO' && B.Layer == 'In5.Cu') || (B.NetName == '+1V8_AUX' && A.enclosedByArea('Boot-AUX')) || (B.NetName == '+1V8_PL_IO' && A.enclosedByArea('Boot-IO')) || (!A.enclosedByArea('Fanout-PS-PL-DDR') && (A.NetName == 'QSPI_*' || A.NetName == 'BOOT*' || A.NetName == 'SD0_*' || A.NetName == '/12_Boot_Storage/SD_CLK_CARD')))")
+ (constraint clearance (min 0.16mm))
+ (constraint hole_clearance (min 0.254mm)))
