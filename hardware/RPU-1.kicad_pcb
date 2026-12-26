@@ -109240,28 +109240,6 @@
 			)
 		)
 	)
-	(gr_text "RPU-D1     /     BGA FANOUT     /     108 x 76 mm     /     8 layers"
-		(at 148 76 0)
-		(layer "Dwgs.User")
-		(uuid "63642ad4-67e6-4970-ad3e-10b583f0c430")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(gr_text "NOT FOR FABRICATION     /     Partial routing only     /     Stack & enclosure open"
-		(at 148 160 0)
-		(layer "Dwgs.User")
-		(uuid "ce96ac41-02be-4b08-a6e2-5d0b533a3bb1")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(segment
 		(start 140.4 119.5)
 		(end 140.8 119.9)

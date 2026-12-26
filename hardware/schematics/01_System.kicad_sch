@@ -10,6 +10,39 @@
 		(comment 1 "ARCHITECTURE CONTRACT - NOT A VERIFIED CIRCUIT")
 	)
 	(lib_symbols)
+	(text "PD loss, protection, rail sequencing, hub port control,"
+		(exclude_from_sim no)
+		(at 25.4 158.75 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+			)
+			(justify left top)
+		)
+		(uuid "0c16697c-fd70-5b6e-a8d2-9c19acaa2bed")
+	)
+	(text "Open before power-up"
+		(exclude_from_sim no)
+		(at 25.4 151.13 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+			)
+			(justify left top)
+		)
+		(uuid "17e0dac8-6c50-5563-adc0-b01aff23a719")
+	)
+	(text "02 and 09    /    Y5 drives only PS_CLK on 02. Y6 and TP50 feed the RF clock path on 09."
+		(exclude_from_sim no)
+		(at 25.4 132.08 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+			)
+			(justify left top)
+		)
+		(uuid "1a57b037-fdb3-5a2d-a1b8-20de1ee8250f")
+	)
 	(text "System integration and operating modes"
 		(exclude_from_sim no)
 		(at 25.4 22.86 0)
@@ -21,6 +54,17 @@
 		)
 		(uuid "29a98133-5ca2-4dec-b5b0-a318a5a65803")
 	)
+	(text "Architecture targets     /     FPGA implementation and timing open"
+		(exclude_from_sim no)
+		(at 25.4 48.26 0)
+		(effects
+			(font
+				(size 1.76 1.76)
+			)
+			(justify left top)
+		)
+		(uuid "33512763-ce83-5162-8faf-1e0c9c008167")
+	)
 	(text "Engineering review only. Pin compatibility does not establish timing or electrical margins."
 		(exclude_from_sim no)
 		(at 25.4 30.48 0)
@@ -31,6 +75,39 @@
 			(justify left top)
 		)
 		(uuid "638725d4-3c50-4f17-9bc1-259c3f00cad8")
+	)
+	(text "03 and 06    /    CMOS DDR, 1R1T. RF reset passes through U44 on 08. REF_SELECT goes to 09."
+		(exclude_from_sim no)
+		(at 25.4 119.38 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+			)
+			(justify left top)
+		)
+		(uuid "6a34d0d5-cb7a-59a8-bc75-98cf94f17523")
+	)
+	(text "10A and 10B    /    Nested under 10. U8 carries the stream and U10 controls the PD sink."
+		(exclude_from_sim no)
+		(at 25.4 125.73 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+			)
+			(justify left top)
+		)
+		(uuid "6e7f6e34-40da-5c64-8589-4e9a709716d9")
+	)
+	(text "02 and 05    /    U1 DDR controller to two x16 memories. Keep VTT separate from VREF."
+		(exclude_from_sim no)
+		(at 25.4 113.03 0)
+		(effects
+			(font
+				(size 1.24 1.24)
+			)
+			(justify left top)
+		)
+		(uuid "73236981-16ed-59ae-ab60-f823200b9fdc")
 	)
 	(text "RX: AD9364 -> capture / timestamp -> stream router -> DSP -> DMA -> PS DDR"
 		(exclude_from_sim no)
@@ -98,17 +175,6 @@
 		)
 		(uuid "ddca7680-88fb-436e-9825-3ca55653e70b")
 	)
-	(text "Architecture targets     /     FPGA implementation and timing open"
-		(exclude_from_sim no)
-		(at 25.4 48.26 0)
-		(effects
-			(font
-				(size 1.76 1.76)
-			)
-			(justify left top)
-		)
-		(uuid "33512763-ce83-5162-8faf-1e0c9c008167")
-	)
 	(text "Interconnect guide"
 		(exclude_from_sim no)
 		(at 25.4 104.14 0)
@@ -120,50 +186,6 @@
 		)
 		(uuid "decfdf3b-14f7-5657-8506-9decc235cafa")
 	)
-	(text "02 and 05    /    U1 DDR controller to two x16 memories. Keep VTT separate from VREF."
-		(exclude_from_sim no)
-		(at 25.4 113.03 0)
-		(effects
-			(font
-				(size 1.24 1.24)
-			)
-			(justify left top)
-		)
-		(uuid "73236981-16ed-59ae-ab60-f823200b9fdc")
-	)
-	(text "03 and 06    /    CMOS DDR, 1R1T. RF reset passes through U44 on 08. REF_SELECT goes to 09."
-		(exclude_from_sim no)
-		(at 25.4 119.38 0)
-		(effects
-			(font
-				(size 1.24 1.24)
-			)
-			(justify left top)
-		)
-		(uuid "6a34d0d5-cb7a-59a8-bc75-98cf94f17523")
-	)
-	(text "10A and 10B    /    Nested under 10. U8 carries the stream and U10 controls the PD sink."
-		(exclude_from_sim no)
-		(at 25.4 125.73 0)
-		(effects
-			(font
-				(size 1.24 1.24)
-			)
-			(justify left top)
-		)
-		(uuid "6e7f6e34-40da-5c64-8589-4e9a709716d9")
-	)
-	(text "02 and 09    /    Y5 drives only PS_CLK on 02. Y6 and TP50 feed the RF clock path on 09."
-		(exclude_from_sim no)
-		(at 25.4 132.08 0)
-		(effects
-			(font
-				(size 1.24 1.24)
-			)
-			(justify left top)
-		)
-		(uuid "1a57b037-fdb3-5a2d-a1b8-20de1ee8250f")
-	)
 	(text "07    /    Local RX and TX matching. Do not route the RF pair names as off-sheet branches."
 		(exclude_from_sim no)
 		(at 25.4 138.43 0)
@@ -174,28 +196,6 @@
 			(justify left top)
 		)
 		(uuid "eca3595f-a9d9-56f2-8490-83873b8e0cea")
-	)
-	(text "Open before power-up"
-		(exclude_from_sim no)
-		(at 25.4 151.13 0)
-		(effects
-			(font
-				(size 1.65 1.65)
-			)
-			(justify left top)
-		)
-		(uuid "17e0dac8-6c50-5563-adc0-b01aff23a719")
-	)
-	(text "PD loss, protection, rail sequencing, hub port control,"
-		(exclude_from_sim no)
-		(at 25.4 158.75 0)
-		(effects
-			(font
-				(size 1.18 1.18)
-			)
-			(justify left top)
-		)
-		(uuid "0c16697c-fd70-5b6e-a8d2-9c19acaa2bed")
 	)
 	(text "I/O margins, RF matching, DDR timing and PCB layout."
 		(exclude_from_sim no)

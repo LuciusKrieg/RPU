@@ -10,602 +10,384 @@
 		(comment 1 "3.3 V CMOS / INTERNAL HARNESS / VERIFY TIMING AND ESD")
 	)
 	(lib_symbols
-		(symbol "RPU_Sync:SN74LVC2G17DBVR"
+		(symbol "GOST_symbols:GND"
+			(power)
 			(pin_names
-				(offset 0.635)
+				(offset 0)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U"
-				(at 0 16.7 0)
+			(property "Reference" "#PWR"
+				(at -0.254 -5.842 0)
 				(effects
 					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Value" "SN74LVC2G17DBVR"
-				(at 0 14.299999999999999 0)
-				(effects
-					(font
-						(size 1 1)
-					)
-				)
-			)
-			(property "Footprint" "RPU_Sync:TI_DBV0006A"
-				(at 0 14.299999999999999 0)
-				(effects
-					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf"
-				(at 0 14.299999999999999 0)
+			(property "Value" "DGND"
+				(at 0 -5.08 0)
 				(effects
 					(font
-						(size 1 1)
+						(face "GOST type A")
+						(size 2.5 2.5)
+						(italic yes)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 					(hide yes)
 				)
 			)
-			(symbol "SN74LVC2G17DBVR_1_1"
-				(rectangle
-					(start -11.43 12.7)
-					(end 11.43 -12.7)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy -3.048 -2.54)
+					)
 					(stroke
-						(width 0.254)
-						(type default)
+						(width 0.762)
+						(type solid)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
-				(pin input line
-					(at -13.97 8.89 0)
-					(length 2.54)
-					(name "1A"
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 3.048 -2.54)
+					)
+					(stroke
+						(width 0.762)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at 0 1.27 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0.0 -15.24 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -13.97 -8.89 0)
-					(length 2.54)
-					(name "2A"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 13.97 -8.89 180)
-					(length 2.54)
-					(name "2Y"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0.0 15.24 270)
-					(length 2.54)
-					(name "VCC"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 13.97 8.89 180)
-					(length 2.54)
-					(name "1Y"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 0.95 0.95)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
-		(symbol "RPU_Sync:SN74AXC2T45DCTR"
+		(symbol "RPU_Passive:C"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0.635)
+				(offset 0.254)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U"
-				(at 0 20.51 0)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
 				(effects
 					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "SN74AXC2T45DCTR"
-				(at 0 18.110000000000003 0)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
 				(effects
 					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" "RPU_Sync:TI_DCT0008A"
-				(at 0 18.110000000000003 0)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
 				(effects
 					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf"
-				(at 0 18.110000000000003 0)
-				(effects
-					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
 					(hide yes)
 				)
 			)
-			(symbol "SN74AXC2T45DCTR_1_1"
-				(rectangle
-					(start -12.7 16.51)
-					(end 12.7 -16.51)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
 					(stroke
-						(width 0.254)
+						(width 0.508)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
-				(pin power_in line
-					(at -7.62 19.05 270)
-					(length 2.54)
-					(name "VCCA"
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 0.95 0.95)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
-				(pin bidirectional line
-					(at -15.24 7.62 0)
-					(length 2.54)
-					(name "A1"
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -15.24 -10.16 0)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0.0 -19.05 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 -1.27 0)
-					(length 2.54)
-					(name "DIR"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -10.16 180)
-					(length 2.54)
-					(name "B2"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 7.62 180)
-					(length 2.54)
-					(name "B1"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 7.62 19.05 270)
-					(length 2.54)
-					(name "VCCB"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 0.95 0.95)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
-		(symbol "RPU_Sync:TPD4E05U06DQAR"
+		(symbol "RPU_Passive:R"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0.635)
+				(offset 0)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U"
-				(at 0 19.240000000000002 0)
+			(property "Reference" "R"
+				(at 2.032 0 90)
 				(effects
 					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "TPD4E05U06DQAR"
-				(at 0 16.84 0)
+			(property "Value" "R"
+				(at 0 0 90)
 				(effects
 					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" "RPU_Sync:TI_DQA0010A"
-				(at 0 16.84 0)
+			(property "Footprint" ""
+				(at -1.778 0 90)
 				(effects
 					(font
-						(size 1 1)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
-				(at 0 16.84 0)
-				(effects
-					(font
-						(size 1 1)
+						(size 1.27 1.27)
 					)
 					(hide yes)
 				)
 			)
-			(symbol "TPD4E05U06DQAR_1_1"
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
 				(rectangle
-					(start -11.43 15.24)
-					(end 11.43 -15.24)
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
 					)
 				)
+			)
+			(symbol "R_1_1"
 				(pin passive line
-					(at -13.97 11.43 0)
-					(length 2.54)
-					(name "D1+"
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 0.95 0.95)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 				(pin passive line
-					(at -13.97 6.35 0)
-					(length 2.54)
-					(name "D1-"
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
 						(effects
 							(font
-								(size 1 1)
+								(size 1.27 1.27)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 -17.78 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 -6.35 0)
-					(length 2.54)
-					(name "D2+"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -13.97 -11.43 0)
-					(length 2.54)
-					(name "D2-"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 13.97 -11.43 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 13.97 -6.35 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 5.08 -17.78 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 13.97 6.35 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 13.97 11.43 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1 1)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 0.95 0.95)
+								(size 1.27 1.27)
 							)
 						)
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
 		(symbol "RPU_Sync:BM08B-SRSS-TB"
 			(pin_names
@@ -644,6 +426,15 @@
 				(effects
 					(font
 						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
 					(hide yes)
 				)
@@ -823,43 +614,50 @@
 					)
 				)
 			)
+			(embedded_fonts no)
 		)
-		(symbol "RPU_Passive:R"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "RPU_Sync:SN74AXC2T45DCTR"
 			(pin_names
-				(offset 0)
+				(offset 0.635)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "R"
-				(at 2.032 0 90)
+			(property "Reference" "U"
+				(at 0 20.51 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1 1)
 					)
 				)
 			)
-			(property "Value" "R"
-				(at 0 0 90)
+			(property "Value" "SN74AXC2T45DCTR"
+				(at 0 18.11 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1 1)
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
+			(property "Footprint" "RPU_Sync:TI_DCT0008A"
+				(at 0 18.11 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1 1)
 					)
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74axc2t45.pdf"
+				(at 0 18.11 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -868,79 +666,158 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_0_1"
+			(symbol "SN74AXC2T45DCTR_1_1"
 				(rectangle
-					(start -1.016 -2.54)
-					(end 1.016 2.54)
+					(start -12.7 16.51)
+					(end 12.7 -16.51)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-			)
-			(symbol "R_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "~"
+				(pin bidirectional line
+					(at -15.24 7.62 0)
+					(length 2.54)
+					(name "A1"
 						(effects
 							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -1.27 0)
+					(length 2.54)
+					(name "DIR"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -10.16 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 19.05 270)
+					(length 2.54)
+					(name "VCCA"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -19.05 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 7.62 19.05 270)
+					(length 2.54)
+					(name "VCCB"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 7.62 180)
+					(length 2.54)
+					(name "B1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -10.16 180)
+					(length 2.54)
+					(name "B2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.95 0.95)
 							)
 						)
 					)
@@ -948,44 +825,48 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RPU_Passive:C"
-			(pin_numbers
-				(hide yes)
-			)
+		(symbol "RPU_Sync:SN74LVC2G17DBVR"
 			(pin_names
-				(offset 0.254)
+				(offset 0.635)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
+			(property "Reference" "U"
+				(at 0 16.7 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1 1)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
+			(property "Value" "SN74LVC2G17DBVR"
+				(at 0 14.3 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1 1)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
+			(property "Footprint" "RPU_Sync:TI_DBV0006A"
+				(at 0 14.3 0)
 				(effects
 					(font
-						(size 1.27 1.27)
+						(size 1 1)
 					)
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf"
+				(at 0 14.3 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -994,94 +875,367 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762)
-						(xy 2.032 0.762)
-					)
+			(symbol "SN74LVC2G17DBVR_1_1"
+				(rectangle
+					(start -11.43 12.7)
+					(end 11.43 -12.7)
 					(stroke
-						(width 0.508)
+						(width 0.254)
 						(type default)
 					)
 					(fill
-						(type none)
+						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762)
-						(xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name "~"
+				(pin input line
+					(at -13.97 8.89 0)
+					(length 2.54)
+					(name "1A"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.95 0.95)
 							)
 						)
 					)
 				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name "~"
+				(pin input line
+					(at -13.97 -8.89 0)
+					(length 2.54)
+					(name "2A"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 15.24 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -15.24 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 13.97 8.89 180)
+					(length 2.54)
+					(name "1Y"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 13.97 -8.89 180)
+					(length 2.54)
+					(name "2Y"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "RPU_Sync:TPD4E05U06DQAR"
+			(pin_names
+				(offset 0.635)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 19.24 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "TPD4E05U06DQAR"
+				(at 0 16.84 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "RPU_Sync:TI_DQA0010A"
+				(at 0 16.84 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
+				(at 0 16.84 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TPD4E05U06DQAR_1_1"
+				(rectangle
+					(start -11.43 15.24)
+					(end 11.43 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -13.97 11.43 0)
+					(length 2.54)
+					(name "D1+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 6.35 0)
+					(length 2.54)
+					(name "D1-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -6.35 0)
+					(length 2.54)
+					(name "D2+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -13.97 -11.43 0)
+					(length 2.54)
+					(name "D2-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -17.78 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 -17.78 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 13.97 11.43 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 13.97 6.35 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 13.97 -6.35 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 13.97 -11.43 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.95 0.95)
 							)
 						)
 					)
@@ -1090,9 +1244,1575 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "05    /    Local bypass"
+		(exclude_from_sim no)
+		(at 15.24 148.59 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left top)
+		)
+		(uuid "014246b8-a353-49a7-a9ef-fc300a82ef2c")
+	)
+	(text "Target high and low times >= 1 us. Synchronize before edge capture."
+		(exclude_from_sim no)
+		(at 140.97 162.56 0)
+		(effects
+			(font
+				(size 1.07 1.07)
+			)
+			(justify left top)
+		)
+		(uuid "123f2c6d-cc8b-495b-ba68-13ae49b4953e")
+	)
+	(text "Receiver load >= 1 Mohm. Do not drive output lines."
+		(exclude_from_sim no)
+		(at 140.97 158.115 0)
+		(effects
+			(font
+				(size 1.07 1.07)
+			)
+			(justify left top)
+		)
+		(uuid "35a25d07-52c7-4d0f-8869-4b2f163b03bf")
+	)
+	(text "03    /    Internal JST SH     /     1 mm"
+		(exclude_from_sim no)
+		(at 196.85 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "5a06bc83-3141-46b4-a2bc-ba320c7c32c9")
+	)
+	(text "U49.8"
+		(exclude_from_sim no)
+		(at 110.49 177.8 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left top)
+		)
+		(uuid "5f996c41-f68e-4f42-87bc-baed641afb9d")
+	)
+	(text "Verify idle levels during power-up and FPGA configuration."
+		(exclude_from_sim no)
+		(at 15.24 185.42 0)
+		(effects
+			(font
+				(size 1.07 1.07)
+			)
+			(justify left top)
+		)
+		(uuid "67a06dc1-c208-4d11-859c-c31d01529db8")
+	)
+	(text "CLG400     /     XC7Z010 + XC7Z020"
+		(exclude_from_sim no)
+		(at 194.31 15.24 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+			)
+			(justify left top)
+		)
+		(uuid "7fc325a2-ffec-475f-aafd-221271f4872e")
+	)
+	(text "J7    3.3 V CMOS only. Short harness. No 50 ohm termination."
+		(exclude_from_sim no)
+		(at 140.97 153.67 0)
+		(effects
+			(font
+				(size 1.07 1.07)
+			)
+			(justify left top)
+		)
+		(uuid "8046656a-e29a-4481-a544-eceab6dc942f")
+	)
+	(text "01    /    3.3 V inputs     /     Schmitt receiver"
+		(exclude_from_sim no)
+		(at 15.24 25.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "962e234c-c81f-48aa-99b3-b11f07dd9407")
+	)
+	(text "06    /    Harness and capture"
+		(exclude_from_sim no)
+		(at 140.97 148.59 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left top)
+		)
+		(uuid "a390a43d-2bf7-4c31-9397-78b2bdb05122")
+	)
+	(text "Y17"
+		(exclude_from_sim no)
+		(at 17.78 116.84 0)
+		(effects
+			(font
+				(size 1.08 1.08)
+			)
+			(justify left top)
+		)
+		(uuid "b2c32d83-a0ed-4776-9ea2-5f257f593da5")
+	)
+	(text "02    /    3.3 V outputs     /     DIR = A to B"
+		(exclude_from_sim no)
+		(at 15.24 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b300ad7c-266a-43c5-8a59-21f59bac49a5")
+	)
+	(text "U48.5"
+		(exclude_from_sim no)
+		(at 34.29 177.8 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left top)
+		)
+		(uuid "ba47e8bd-48b4-4d23-9852-00e566863f95")
+	)
+	(text "U49.1"
+		(exclude_from_sim no)
+		(at 72.39 177.8 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left top)
+		)
+		(uuid "bced091a-134c-47f1-be5b-28b639a60588")
+	)
+	(text "RF_SYNC_IN stays on U1.P14 and U43.H5. See sheets 03 and 06."
+		(exclude_from_sim no)
+		(at 15.24 191.77 0)
+		(effects
+			(font
+				(size 1.06 1.06)
+			)
+			(justify left top)
+		)
+		(uuid "d0472199-e497-4ade-aac3-109e427d141d")
+	)
+	(text "W14"
+		(exclude_from_sim no)
+		(at 17.78 99.06 0)
+		(effects
+			(font
+				(size 1.08 1.08)
+			)
+			(justify left top)
+		)
+		(uuid "ea4598cd-800c-4304-9e1f-17c46be23f5a")
+	)
+	(text "04    /    ESD     /     place at J7"
+		(exclude_from_sim no)
+		(at 196.85 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ec123664-b158-4676-b83d-334ba8f2b459")
+	)
+	(text "15    /    PPS and trigger      /      Zynq PL bank 34"
+		(exclude_from_sim no)
+		(at 15.24 13.97 0)
+		(effects
+			(font
+				(size 1.91 1.91)
+			)
+			(justify left top)
+		)
+		(uuid "f44c33f2-ed2c-4403-9e77-8c479e3d2f43")
+	)
+	(junction
+		(at 44.45 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ac65397-8853-41b3-af8f-bdf3279f7e3b")
+	)
+	(junction
+		(at 143.51 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3369ecc1-a9a7-42ba-a274-b7ab37f31142")
+	)
+	(junction
+		(at 44.45 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "58671424-e0a2-4376-85da-e37332cef732")
+	)
+	(junction
+		(at 143.51 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b07c164-12d7-4019-b0d2-ee076d526404")
+	)
+	(junction
+		(at 36.83 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b632b4e-708d-4db3-bd6a-9885a1be53c4")
+	)
+	(junction
+		(at 38.1 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ae57fec-80a7-41aa-830a-4607257affb5")
+	)
+	(junction
+		(at 60.96 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8074f3cd-3dda-42f0-bfab-f7675b20b0f8")
+	)
+	(junction
+		(at 251.46 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4f62b77-cdbe-4221-ac27-8c4e92507e72")
+	)
+	(no_connect
+		(at 266.7 76.2)
+		(uuid "58279349-0e6b-4a9f-ae72-18890e42ab70")
+	)
+	(no_connect
+		(at 265.43 109.22)
+		(uuid "83a1bf46-70d1-4226-a6aa-3571d11aae91")
+	)
+	(no_connect
+		(at 265.43 127)
+		(uuid "873e6145-c79c-405a-a529-90f275ec4b6e")
+	)
+	(no_connect
+		(at 265.43 104.14)
+		(uuid "a7c1d9d7-98fc-4068-b954-543911273f6b")
+	)
+	(no_connect
+		(at 265.43 121.92)
+		(uuid "f5d705d8-a787-476d-a59c-eedf373da15b")
+	)
+	(wire
+		(pts
+			(xy 236.22 55.88) (xy 229.87 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01a4866f-3cba-4f0c-a703-2e8fd8d622e5")
+	)
+	(wire
+		(pts
+			(xy 105.41 88.9) (xy 109.22 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "066d582d-1db0-4f10-9af6-5a5063796902")
+	)
+	(wire
+		(pts
+			(xy 76.2 170.18) (xy 76.2 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bb0a103-8012-44cf-8ecc-0b4fa17519f5")
+	)
+	(wire
+		(pts
+			(xy 237.49 121.92) (xy 223.52 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f967226-599d-4238-b64d-3a6668f4a7b4")
+	)
+	(wire
+		(pts
+			(xy 237.49 127) (xy 223.52 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a6b662a-7254-409d-877a-da33f3f371ca")
+	)
+	(wire
+		(pts
+			(xy 143.51 118.11) (xy 139.7 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d6cbcfa-4045-4028-a466-bc59754ba238")
+	)
+	(wire
+		(pts
+			(xy 38.1 170.18) (xy 38.1 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "220ed335-3fd7-4664-81e1-70d191cea8be")
+	)
+	(wire
+		(pts
+			(xy 143.51 104.14) (xy 152.4 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22b415ea-75b1-420b-897c-fe70a536742b")
+	)
+	(wire
+		(pts
+			(xy 60.96 31.75) (xy 66.04 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22d2017b-4461-41f7-8d68-a5ee968373b9")
+	)
+	(wire
+		(pts
+			(xy 44.45 104.14) (xy 44.45 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26a7db67-5396-45df-a0da-3ec23e9fc269")
+	)
+	(wire
+		(pts
+			(xy 143.51 115.57) (xy 143.51 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "275686b2-6fda-4960-bb25-ab336d57a63f")
+	)
+	(wire
+		(pts
+			(xy 60.96 67.31) (xy 60.96 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8a6b11-8b95-46a3-ab01-6e72894033c2")
+	)
+	(wire
+		(pts
+			(xy 113.03 104.14) (xy 125.73 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "317522a5-da4b-446f-9946-2748820da8de")
+	)
+	(wire
+		(pts
+			(xy 133.35 104.14) (xy 143.51 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34874a01-b5dc-43f4-825a-fdd10d941641")
+	)
+	(wire
+		(pts
+			(xy 113.03 121.92) (xy 125.73 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36c93734-37dc-4db0-87f6-1c9e2a5fb899")
+	)
+	(wire
+		(pts
+			(xy 143.51 121.92) (xy 152.4 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37d2930b-a8fb-4093-b597-f34e41977d9d")
+	)
+	(wire
+		(pts
+			(xy 251.46 137.16) (xy 251.46 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c649690-6963-42ce-969e-04aa6ecc0822")
+	)
+	(wire
+		(pts
+			(xy 45.72 60.96) (xy 46.99 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f59d034-51ce-4575-b3b3-b5febe425b26")
+	)
+	(wire
+		(pts
+			(xy 105.41 92.71) (xy 105.41 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42dce06e-1a7f-4ee0-9222-757fd46d4cca")
+	)
+	(wire
+		(pts
+			(xy 60.96 69.85) (xy 60.96 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "473109a7-7f17-4f60-a268-26fc5af7f12e")
+	)
+	(wire
+		(pts
+			(xy 236.22 60.96) (xy 223.52 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4779089e-3efd-4160-8f94-802b924eb022")
+	)
+	(wire
+		(pts
+			(xy 90.17 88.9) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47bb744e-5ace-4df3-8ba0-042e8bbf030d")
+	)
+	(wire
+		(pts
+			(xy 44.45 121.92) (xy 44.45 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4db9d23c-f4ec-4396-b376-53254170a6b7")
+	)
+	(wire
+		(pts
+			(xy 90.17 92.71) (xy 90.17 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5164884a-2fd7-4243-a68c-26952f298589")
+	)
+	(wire
+		(pts
+			(xy 143.51 133.35) (xy 143.51 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51dc90ed-329d-44e8-88f0-78c03244382f")
+	)
+	(wire
+		(pts
+			(xy 76.2 173.99) (xy 72.39 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54cd9d22-f286-480c-946a-06ac492060f4")
+	)
+	(wire
+		(pts
+			(xy 143.51 135.89) (xy 139.7 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b495903-afcd-4db8-9ae6-666d1714647c")
+	)
+	(wire
+		(pts
+			(xy 60.96 36.83) (xy 60.96 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bf1e26d-9420-4dfa-ab2b-5b6dc52fb860")
+	)
+	(wire
+		(pts
+			(xy 246.38 137.16) (xy 251.46 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c34ffe0-8c01-4ef7-ad79-2156d9a97234")
+	)
+	(wire
+		(pts
+			(xy 114.3 162.56) (xy 114.3 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d521527-f1af-43b6-8247-c9da55cf1810")
+	)
+	(polyline
+		(pts
+			(xy 15.24 77.47) (xy 184.15 77.47)
+		)
+		(stroke
+			(width 0.26)
+			(type default)
+		)
+		(uuid "61eb4b9d-596e-447c-81e9-24a057837f76")
+	)
+	(wire
+		(pts
+			(xy 44.45 133.35) (xy 44.45 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6305d315-05cd-4313-bbe5-62a968bd9849")
+	)
+	(wire
+		(pts
+			(xy 97.79 134.62) (xy 102.87 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70425dbd-e58f-45dc-bec9-a4dcc84d3171")
+	)
+	(wire
+		(pts
+			(xy 44.45 118.11) (xy 40.64 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "728ba609-b4ff-4ea8-bab1-ce5ea2689d77")
+	)
+	(wire
+		(pts
+			(xy 237.49 104.14) (xy 223.52 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d8420a6-f1d1-46b8-9237-d664cf336dd9")
+	)
+	(wire
+		(pts
+			(xy 22.86 43.18) (xy 36.83 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82710309-d76d-411c-b8c4-ead0ad1ab40e")
+	)
+	(wire
+		(pts
+			(xy 44.45 121.92) (xy 36.83 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82cb2854-9a6f-4ee7-9704-c8f2ce23dd57")
+	)
+	(wire
+		(pts
+			(xy 44.45 104.14) (xy 36.83 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84dfdded-ec72-4bc1-922b-bdd4b4c337c3")
+	)
+	(wire
+		(pts
+			(xy 76.2 162.56) (xy 76.2 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86f1c742-a212-4d15-be23-35cdc9818633")
+	)
+	(wire
+		(pts
+			(xy 44.45 115.57) (xy 44.45 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "951485c4-46c5-4ce4-8ca9-3df3d217f862")
+	)
+	(wire
+		(pts
+			(xy 143.51 121.92) (xy 143.51 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9760b78c-cf62-47c4-b38b-6973760b8928")
+	)
+	(polyline
+		(pts
+			(xy 15.24 21.59) (xy 280.67 21.59)
+		)
+		(stroke
+			(width 0.26)
+			(type default)
+		)
+		(uuid "a2f00a4c-3043-4f93-9af8-89f5c1ae789f")
+	)
+	(wire
+		(pts
+			(xy 236.22 71.12) (xy 223.52 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5e3dcdc-2d1d-471a-9db8-e75c36d466f1")
+	)
+	(wire
+		(pts
+			(xy 44.45 43.18) (xy 46.99 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5ea228b-830b-414a-9d43-f1061dc1619e")
+	)
+	(wire
+		(pts
+			(xy 38.1 162.56) (xy 38.1 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7fee9f0-7100-41b4-b3e0-2e8a4a7b99b7")
+	)
+	(polyline
+		(pts
+			(xy 15.24 144.78) (xy 280.67 144.78)
+		)
+		(stroke
+			(width 0.26)
+			(type default)
+		)
+		(uuid "a8ae2c32-eb47-46af-b802-aa407b234d6c")
+	)
+	(wire
+		(pts
+			(xy 76.2 157.48) (xy 72.39 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abb2f4b1-1102-48ef-aabf-78e752d9a73f")
+	)
+	(wire
+		(pts
+			(xy 44.45 121.92) (xy 82.55 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac82e887-88c7-40fe-8330-8e4c6b33e489")
+	)
+	(wire
+		(pts
+			(xy 85.09 43.18) (xy 88.9 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae3572cc-0fc7-4d9d-bec3-847fb439c9f2")
+	)
+	(wire
+		(pts
+			(xy 236.22 45.72) (xy 229.87 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1b73428-d3ec-42a0-bb33-5c3e41aaba71")
+	)
+	(wire
+		(pts
+			(xy 38.1 60.96) (xy 38.1 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3476c5c-995f-4b78-aeae-6c941a026e41")
+	)
+	(wire
+		(pts
+			(xy 44.45 104.14) (xy 82.55 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b770ea30-7a37-490e-95f7-a0847900ccb1")
+	)
+	(wire
+		(pts
+			(xy 38.1 157.48) (xy 34.29 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beaa29ff-8113-4fd5-8204-dba4658857a5")
+	)
+	(wire
+		(pts
+			(xy 74.93 43.18) (xy 77.47 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d39654-ddff-4613-9305-3b6b3a66bd5e")
+	)
+	(wire
+		(pts
+			(xy 97.79 130.81) (xy 97.79 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5526f5b-fa1f-42e0-8633-7fdbb45df62e")
+	)
+	(wire
+		(pts
+			(xy 256.54 137.16) (xy 251.46 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c64e2c68-9bb3-49f3-b213-7a5203b1ec71")
+	)
+	(wire
+		(pts
+			(xy 82.55 113.03) (xy 74.93 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c752f1d6-cff6-407f-9dfd-b1964eef924e")
+	)
+	(wire
+		(pts
+			(xy 236.22 66.04) (xy 229.87 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caf11b8f-4308-4c51-9d2f-c87c1e479672")
+	)
+	(wire
+		(pts
+			(xy 114.3 157.48) (xy 110.49 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caf211c5-c192-4cd5-978e-b9843a18e90c")
+	)
+	(wire
+		(pts
+			(xy 36.83 43.18) (xy 36.83 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc46b542-5137-4382-baf1-9a3db643a506")
+	)
+	(wire
+		(pts
+			(xy 114.3 173.99) (xy 110.49 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd585139-2a33-495d-ae4f-d49b00a32d64")
+	)
+	(wire
+		(pts
+			(xy 114.3 170.18) (xy 114.3 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cda11e8b-79e3-4049-80d8-8fc44c3b2f10")
+	)
+	(wire
+		(pts
+			(xy 251.46 139.7) (xy 246.38 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce203891-3887-416b-9adc-4a2131478389")
+	)
+	(wire
+		(pts
+			(xy 237.49 109.22) (xy 223.52 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d57e5cc8-77a9-48fa-8f82-b0b9f17b4d8d")
+	)
+	(wire
+		(pts
+			(xy 24.13 60.96) (xy 38.1 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d59808f1-cb7e-4b43-a93a-1920ee55b9d0")
+	)
+	(wire
+		(pts
+			(xy 256.54 133.35) (xy 256.54 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7689692-bdf1-4d35-8fd3-f55c2a693fa0")
+	)
+	(wire
+		(pts
+			(xy 44.45 135.89) (xy 40.64 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c08c83-d72b-4548-bcbd-d1f8cf9b45a9")
+	)
+	(wire
+		(pts
+			(xy 236.22 50.8) (xy 223.52 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e295fd0c-54d6-4ae7-a9d5-a213dc68ca84")
+	)
+	(wire
+		(pts
+			(xy 133.35 121.92) (xy 143.51 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7b1f5a7-3b23-4e2a-8106-acc8fde66ce3")
+	)
+	(wire
+		(pts
+			(xy 85.09 60.96) (xy 87.63 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7bb1132-b0d9-470c-b508-f538ff97f6a4")
+	)
+	(wire
+		(pts
+			(xy 38.1 69.85) (xy 60.96 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9b59fcf-41b4-4977-a3f5-bbc1a6dd8418")
+	)
+	(wire
+		(pts
+			(xy 236.22 76.2) (xy 229.87 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb227cca-0077-44ba-ba19-7c8f46830314")
+	)
+	(wire
+		(pts
+			(xy 143.51 104.14) (xy 143.51 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec22a914-1c2e-4029-bd26-3e2777273b6e")
+	)
+	(wire
+		(pts
+			(xy 74.93 60.96) (xy 77.47 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3b4c305-9c78-4ca9-8ac3-48a10844026b")
+	)
+	(polyline
+		(pts
+			(xy 196.85 86.36) (xy 280.67 86.36)
+		)
+		(stroke
+			(width 0.26)
+			(type default)
+		)
+		(uuid "f6388d40-0dd2-425d-98a2-d880b4c3aceb")
+	)
+	(wire
+		(pts
+			(xy 246.38 133.35) (xy 246.38 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7189871-68ba-4e31-a304-250666d8bd22")
+	)
+	(wire
+		(pts
+			(xy 236.22 40.64) (xy 223.52 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f99385c6-7612-4847-82f1-3347a80f9b0d")
+	)
+	(wire
+		(pts
+			(xy 38.1 173.99) (xy 34.29 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fded2c07-2189-4554-bcf2-2f283c973198")
+	)
+	(label "TRIG_OUT_3V3"
+		(at 152.4 121.92 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "003552e7-b748-405a-8e18-16584e24c70a")
+	)
+	(label "PPS_OUT_3V3"
+		(at 152.4 104.14 0)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify left)
+		)
+		(uuid "00ab2d88-fc92-4ed1-a018-758d25f60272")
+	)
+	(label "TRIG_IN_3V3"
+		(at 24.13 60.96 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "100b8dac-93a1-40cb-9e48-3394fb8c51b0")
+	)
+	(label "PPS_IN_3V3"
+		(at 223.52 104.14 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "29fdcfde-04ca-4233-9698-27386e6d18c1")
+	)
+	(label "PPS_IN_3V3"
+		(at 22.86 43.18 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "2e8b8073-a32e-4e39-b15c-1c8e4c1103a9")
+	)
+	(label "TRIG_OUT_3V3"
+		(at 223.52 127 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "2ffdeeca-8505-4a07-86b2-3568ec6c04ef")
+	)
+	(label "TRIG_OUT_3V3"
+		(at 223.52 71.12 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "49e3c939-d79a-4381-a123-743b8b367ab6")
+	)
+	(label "PPS_IN_3V3"
+		(at 223.52 40.64 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "5dd7b56c-1784-4328-a5be-2ed380d3f0b0")
+	)
+	(label "PPS_OUT_3V3"
+		(at 223.52 50.8 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "71336710-9d66-4cbc-b132-ceb49840d201")
+	)
+	(label "TRIG_IN_3V3"
+		(at 223.52 121.92 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "a74223c5-95db-4d9f-ab04-eee395277372")
+	)
+	(label "PPS_OUT_3V3"
+		(at 223.52 109.22 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "b916f32f-71dc-4261-ad01-78e589156112")
+	)
+	(label "TRIG_IN_3V3"
+		(at 223.52 60.96 180)
+		(effects
+			(font
+				(size 1.02 1.02)
+			)
+			(justify right)
+		)
+		(uuid "c91adf5c-251a-436a-8477-79641cec1224")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 34.29 173.99 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "054ee387-af19-4c6a-8054-be4f898aa6a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.29 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+1V8_PL_IO"
+		(shape bidirectional)
+		(at 72.39 157.48 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "2112a694-61ec-420a-9492-a984b09147f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.39 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+1V8_PL_IO"
+		(shape bidirectional)
+		(at 34.29 157.48 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "320240db-4dc6-4643-a22c-20658ff2e385")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.29 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 110.49 173.99 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "4d383133-347a-4d56-af29-cfb1325d5328")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 40.64 118.11 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "4d569ed3-3eb6-4320-bfed-b10c76f80b46")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.64 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+1V8_PL_IO"
+		(shape bidirectional)
+		(at 74.93 113.03 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "53aef529-edf8-4e6a-8e89-e75da668877d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.93 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 229.87 66.04 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "5d509240-8369-4b15-9ebe-ed4385247439")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 139.7 135.89 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "706d6df0-0ba1-488d-9add-c667567af257")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 40.64 135.89 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "7ac2a3bb-bbcc-4647-a7b9-455e40bf47b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.64 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 72.39 173.99 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "833be6d3-531c-4df1-bbc3-03d24f5f5275")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.39 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 102.87 134.62 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "87dc249d-353b-4bd4-81b8-65268093f0d6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.87 134.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 139.7 118.11 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "8d661285-05e5-4896-bad9-326bbd3973e8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 118.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+3V3_CONFIG"
+		(shape bidirectional)
+		(at 109.22 88.9 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "a505229c-b865-4750-ad84-4b5d47f38e3b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 109.22 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 229.87 76.2 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "c0f21c86-b81d-419e-a80e-a03e86510cce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+1V8_PL_IO"
+		(shape bidirectional)
+		(at 66.04 31.75 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "c8b9fe23-c746-49e4-bd3e-b85995e70526")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 229.87 45.72 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "cf1e600b-7d87-44f1-9693-f8cdf23e967c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 246.38 139.7 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "d91d3961-7843-4f93-b3b7-4a3f4ad7f034")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+3V3_CONFIG"
+		(shape bidirectional)
+		(at 110.49 157.48 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "de356e6e-5aae-4d87-aa2d-24a74c0cd3f6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 229.87 55.88 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "df3b37b9-5921-49c3-9235-8c11373fba34")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.87 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "+1V8_PL_IO"
+		(shape bidirectional)
+		(at 86.36 88.9 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "dfc07213-97c8-4fad-9299-126d7b1608c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.36 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(hierarchical_label "PPS_IN"
 		(shape output)
-		(at 147.32 43.18 0)
+		(at 88.9 43.18 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1114,7 +2834,7 @@
 	)
 	(hierarchical_label "TRIGGER_IN"
 		(shape output)
-		(at 147.32 60.96 0)
+		(at 87.63 60.96 0)
 		(effects
 			(font
 				(size 1.1 1.1)
@@ -1134,107 +2854,317 @@
 		)
 		(uuid "8dc0e623-7cff-4af6-ac53-93d0cf1de673")
 	)
-	(text "15    /    PPS and trigger      /      Zynq PL bank 34"
-		(exclude_from_sim no)
-		(at 15.24 13.97 0)
-		(effects
-			(font
-				(size 1.91 1.91)
-			)
-			(justify left top)
-		)
-		(uuid "f44c33f2-ed2c-4403-9e77-8c479e3d2f43")
-	)
-	(text "CLG400     /     XC7Z010 + XC7Z020"
-		(exclude_from_sim no)
-		(at 194.31 15.24 0)
-		(effects
-			(font
-				(size 1.35 1.35)
-			)
-			(justify left top)
-		)
-		(uuid "7fc325a2-ffec-475f-aafd-221271f4872e")
-	)
-	(polyline
-		(pts
-			(xy 15.24 21.59)
-			(xy 280.67 21.59)
-		)
-		(stroke
-			(width 0.26)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "a2f00a4c-3043-4f93-9af8-89f5c1ae789f")
-	)
-	(text "01    /    3.3 V inputs     /     Schmitt receiver"
-		(exclude_from_sim no)
-		(at 15.24 25.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "962e234c-c81f-48aa-99b3-b11f07dd9407")
-	)
-	(text "03    /    Internal JST SH     /     1 mm"
-		(exclude_from_sim no)
-		(at 196.85 25.4 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "5a06bc83-3141-46b4-a2bc-ba320c7c32c9")
-	)
-	(text "02    /    3.3 V outputs     /     DIR = A to B"
-		(exclude_from_sim no)
-		(at 15.24 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "b300ad7c-266a-43c5-8a59-21f59bac49a5")
-	)
-	(polyline
-		(pts
-			(xy 15.24 77.47)
-			(xy 184.15 77.47)
-		)
-		(stroke
-			(width 0.26)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "61eb4b9d-596e-447c-81e9-24a057837f76")
-	)
 	(symbol
-		(lib_id "RPU_Sync:SN74LVC2G17DBVR")
-		(at 97.79 52.07 0)
+		(lib_id "RPU_Passive:R")
+		(at 40.64 43.18 90)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1e3b60b6-2dde-46c9-93a8-e6144e886420")
+		(uuid "0488394f-f7e3-426e-8165-563e5afb6b1b")
+		(property "Reference" "R602"
+			(at 40.64 37.338 90)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "1k 1%"
+			(at 40.64 39.814 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
+			(at 40.64 43.18 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1001X"
+			(at 40.64 43.18 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF1001X"
+			(at 40.64 43.18 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9b83559f-1cbf-4de6-b536-a325151248b9")
+		)
+		(pin "2"
+			(uuid "28275e96-af47-4217-90aa-976245078388")
+		)
 		(instances
 			(project "RPU-1"
 				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "U48")
+					(reference "R602")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "RPU_Passive:R")
+		(at 38.1 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14c11441-ca01-4f77-9d21-0bf37635d539")
+		(property "Reference" "R601"
+			(at 44.704 64.77 0)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 44.704 67.247 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
+			(at 38.1 66.04 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1002X"
+			(at 38.1 66.04 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF1002X"
+			(at 38.1 66.04 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "045bc455-2606-434b-bef5-134eb1372fdb")
+		)
+		(pin "2"
+			(uuid "f942528c-72e7-45a7-a18e-568542a6dae3")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RPU_Passive:R")
+		(at 143.51 111.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1776594b-3335-492c-ba5c-6e2eb4fa0294")
+		(property "Reference" "R610"
+			(at 150.114 110.49 0)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "47k 1%"
+			(at 150.114 112.967 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
+			(at 143.51 111.76 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4702X"
+			(at 143.51 111.76 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 143.51 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF4702X"
+			(at 143.51 111.76 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ae8ac998-4530-4f1d-af6b-63723810555b")
+		)
+		(pin "2"
+			(uuid "506f3bfb-854f-4e13-bb84-f554ee62ce95")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R610")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RPU_Passive:R")
+		(at 81.28 60.96 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1b907e81-293a-4b92-866a-1559ad8660a7")
+		(property "Reference" "R605"
+			(at 81.28 55.118 90)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "33R 1%"
+			(at 81.28 57.595 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
+			(at 81.28 60.96 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF33R0X"
+			(at 81.28 60.96 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF33R0X"
+			(at 81.28 60.96 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "efb59c33-5d4b-48bd-8e0e-0802da64f95e")
+		)
+		(pin "2"
+			(uuid "b7016100-7e75-4d7f-8a15-29ec00d09529")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R605")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "RPU_Sync:SN74LVC2G17DBVR")
+		(at 60.96 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1e3b60b6-2dde-46c9-93a8-e6144e886420")
 		(property "Reference" "U48"
-			(at 85.09 33.02 0)
+			(at 55.626 35.052 0)
 			(effects
 				(font
 					(size 1.03 1.03)
@@ -1242,7 +3172,7 @@
 			)
 		)
 		(property "Value" "SN74LVC2G17DBVR"
-			(at 85.09 35.496 0)
+			(at 55.626 37.528 0)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -1250,7 +3180,7 @@
 			)
 		)
 		(property "Footprint" "RPU_Sync:TI_DBV0006A"
-			(at 97.79 52.07 0)
+			(at 60.96 52.07 0)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -1259,7 +3189,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf"
-			(at 97.79 52.07 0)
+			(at 60.96 52.07 0)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -1267,8 +3197,16 @@
 				(hide yes)
 			)
 		)
+		(property "Description" ""
+			(at 60.96 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN_candidate" "SN74LVC2G17DBVR"
-			(at 97.79 52.07 0)
+			(at 60.96 52.07 0)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -1294,737 +3232,24 @@
 		(pin "6"
 			(uuid "d273ad6f-47fe-48cd-b87a-b57a3db37161")
 		)
-	)
-	(wire
-		(pts
-			(xy 97.79 36.83)
-			(xy 97.79 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bf1e26d-9420-4dfa-ab2b-5b6dc52fb860")
-	)
-	(wire
-		(pts
-			(xy 97.79 31.75)
-			(xy 102.87 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22d2017b-4461-41f7-8d68-a5ee968373b9")
-	)
-	(global_label "+1V8_PL_IO"
-		(shape bidirectional)
-		(at 102.87 31.75 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "c8b9fe23-c746-49e4-bd3e-b85995e70526")
-	)
-	(wire
-		(pts
-			(xy 97.79 67.31)
-			(xy 97.79 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e8a6b11-8b95-46a3-ab01-6e72894033c2")
-	)
-	(wire
-		(pts
-			(xy 97.79 71.12)
-			(xy 102.87 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f221eed3-7b14-41be-ab46-856fdadfad18")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 102.87 71.12 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "86380add-37d3-4383-9874-601adff38f2e")
-	)
-	(wire
-		(pts
-			(xy 43.18 43.18)
-			(xy 38.1 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82710309-d76d-411c-b8c4-ead0ad1ab40e")
-	)
-	(label "PPS_IN_3V3"
-		(at 38.1 43.18 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "2e8b8073-a32e-4e39-b15c-1c8e4c1103a9")
-	)
-	(wire
-		(pts
-			(xy 43.18 43.18)
-			(xy 54.61 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "703a3417-5293-4cac-8e54-ee91d1b33404")
-	)
-	(wire
-		(pts
-			(xy 43.18 43.18)
-			(xy 43.18 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc46b542-5137-4382-baf1-9a3db643a506")
-	)
-	(junction
-		(at 43.18 43.18)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6a229613-3ec4-439f-b057-8c1caaa8917f")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 43.18 50.8 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5d9392ac-65fe-4259-a476-1f4a75701d4c")
 		(instances
 			(project "RPU-1"
 				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R600")
+					(reference "U48")
 					(unit 1)
 				)
 			)
 		)
-		(property "Reference" "R600"
-			(at 49.784 49.53 0)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "10k 1%"
-			(at 49.784 52.007 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 43.18 50.8 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1002X"
-			(at 43.18 50.8 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "ERJ2RKF1002X"
-			(at 43.18 50.8 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6fc756f3-1722-4e89-b18d-f4c5c10a1c4a")
-		)
-		(pin "2"
-			(uuid "3d7d433a-7cea-41c0-b9f3-8a47d7e4e81a")
-		)
-	)
-	(wire
-		(pts
-			(xy 43.18 54.61)
-			(xy 43.18 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cb61030-3d56-4613-b414-ad81e460957d")
-	)
-	(wire
-		(pts
-			(xy 43.18 57.15)
-			(xy 39.37 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ee51e47-8292-4426-8fad-7450496efe08")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 39.37 57.15 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "2c48df36-0e2c-4341-bc6c-d77121621d8e")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 58.42 43.18 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0488394f-f7e3-426e-8165-563e5afb6b1b")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R602")
-					(unit 1)
-				)
-			)
-		)
-		(property "Reference" "R602"
-			(at 58.42 37.338 90)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "1k 1%"
-			(at 58.42 39.814 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 58.42 43.18 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1001X"
-			(at 58.42 43.18 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "ERJ2RKF1001X"
-			(at 58.42 43.18 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9b83559f-1cbf-4de6-b536-a325151248b9")
-		)
-		(pin "2"
-			(uuid "28275e96-af47-4217-90aa-976245078388")
-		)
-	)
-	(wire
-		(pts
-			(xy 62.23 43.18)
-			(xy 83.82 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5ea228b-830b-414a-9d43-f1061dc1619e")
-	)
-	(wire
-		(pts
-			(xy 111.76 43.18)
-			(xy 128.27 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c4d39654-ddff-4613-9305-3b6b3a66bd5e")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 132.08 43.18 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "612ea7aa-bbbc-4b2c-82d8-986898cd8dd9")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R604")
-					(unit 1)
-				)
-			)
-		)
-		(property "Reference" "R604"
-			(at 132.08 37.338 90)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "33R 1%"
-			(at 132.08 39.814 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 132.08 43.18 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF33R0X"
-			(at 132.08 43.18 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "ERJ2RKF33R0X"
-			(at 132.08 43.18 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cc078d36-c103-4fb9-8196-78f9c956c47b")
-		)
-		(pin "2"
-			(uuid "12b5cbd9-684c-4987-82b7-00d1b6fae6cd")
-		)
-	)
-	(wire
-		(pts
-			(xy 135.89 43.18)
-			(xy 147.32 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae3572cc-0fc7-4d9d-bec3-847fb439c9f2")
-	)
-	(text "R14"
-		(exclude_from_sim no)
-		(at 166.37 41.91 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left top)
-		)
-		(uuid "b240f98f-9645-4a85-a29f-0881f3f2f5e4")
-	)
-	(wire
-		(pts
-			(xy 43.18 60.96)
-			(xy 38.1 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3a97924-dc71-4a97-ab36-dd8028ecd667")
-	)
-	(label "TRIG_IN_3V3"
-		(at 38.1 60.96 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "100b8dac-93a1-40cb-9e48-3394fb8c51b0")
-	)
-	(wire
-		(pts
-			(xy 43.18 60.96)
-			(xy 54.61 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1404256b-d376-48ab-b7ee-4cb63a2c0070")
-	)
-	(wire
-		(pts
-			(xy 43.18 60.96)
-			(xy 43.18 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3476c5c-995f-4b78-aeae-6c941a026e41")
-	)
-	(junction
-		(at 43.18 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ae749a7c-c0f8-46e1-8825-c22a98f67379")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 43.18 68.58 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "14c11441-ca01-4f77-9d21-0bf37635d539")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R601")
-					(unit 1)
-				)
-			)
-		)
-		(property "Reference" "R601"
-			(at 49.784 67.31 0)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "10k 1%"
-			(at 49.784 69.787 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 43.18 68.58 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1002X"
-			(at 43.18 68.58 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "ERJ2RKF1002X"
-			(at 43.18 68.58 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "045bc455-2606-434b-bef5-134eb1372fdb")
-		)
-		(pin "2"
-			(uuid "f942528c-72e7-45a7-a18e-568542a6dae3")
-		)
-	)
-	(wire
-		(pts
-			(xy 43.18 72.39)
-			(xy 43.18 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75d407a6-40d4-4eb8-b811-fcb3f4386eb4")
-	)
-	(wire
-		(pts
-			(xy 43.18 74.93)
-			(xy 39.37 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bae1652-6f36-4438-8b86-f79d25071f08")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 39.37 74.93 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "8dd12d82-a958-4aa8-bee5-f5266670c9b3")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 58.42 60.96 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3e768801-c9c4-4f89-8733-1b59d729d6bc")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R603")
-					(unit 1)
-				)
-			)
-		)
-		(property "Reference" "R603"
-			(at 58.42 55.118 90)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "1k 1%"
-			(at 58.42 57.595 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 58.42 60.96 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1001X"
-			(at 58.42 60.96 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "ERJ2RKF1001X"
-			(at 58.42 60.96 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "34fbb04c-edf6-4c07-bc59-1d5089e8efd9")
-		)
-		(pin "2"
-			(uuid "92c71994-1970-4548-81f8-88e46cbf9a13")
-		)
-	)
-	(wire
-		(pts
-			(xy 62.23 60.96)
-			(xy 83.82 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36d8666c-6242-48f9-ac65-81cfb14e76e7")
-	)
-	(wire
-		(pts
-			(xy 111.76 60.96)
-			(xy 128.27 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3b4c305-9c78-4ca9-8ac3-48a10844026b")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 132.08 60.96 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1b907e81-293a-4b92-866a-1559ad8660a7")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R605")
-					(unit 1)
-				)
-			)
-		)
-		(property "Reference" "R605"
-			(at 132.08 55.118 90)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "33R 1%"
-			(at 132.08 57.595 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 132.08 60.96 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF33R0X"
-			(at 132.08 60.96 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "ERJ2RKF33R0X"
-			(at 132.08 60.96 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "efb59c33-5d4b-48bd-8e0e-0802da64f95e")
-		)
-		(pin "2"
-			(uuid "b7016100-7e75-4d7f-8a15-29ec00d09529")
-		)
-	)
-	(wire
-		(pts
-			(xy 135.89 60.96)
-			(xy 147.32 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7bb1132-b0d9-470c-b508-f538ff97f6a4")
-	)
-	(text "Y16"
-		(exclude_from_sim no)
-		(at 166.37 59.69 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left top)
-		)
-		(uuid "ea5d806e-a89d-4fbd-99d3-91d1214c7687")
 	)
 	(symbol
 		(lib_id "RPU_Sync:SN74AXC2T45DCTR")
 		(at 97.79 111.76 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "363b9c02-0545-479c-8351-e2222af7d44b")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "U49")
-					(unit 1)
-				)
-			)
-		)
 		(property "Reference" "U49"
 			(at 97.79 83.82 0)
 			(effects
@@ -2057,6 +3282,14 @@
 					(size 0.94 0.94)
 				)
 				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "MPN_candidate" "SN74AXC2T45DCTR"
@@ -2092,183 +3325,24 @@
 		(pin "8"
 			(uuid "a413b923-5455-405b-83b6-0aca2548cfcc")
 		)
-	)
-	(wire
-		(pts
-			(xy 90.17 92.71)
-			(xy 90.17 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5164884a-2fd7-4243-a68c-26952f298589")
-	)
-	(wire
-		(pts
-			(xy 90.17 88.9)
-			(xy 86.36 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47bb744e-5ace-4df3-8ba0-042e8bbf030d")
-	)
-	(global_label "+1V8_PL_IO"
-		(shape bidirectional)
-		(at 86.36 88.9 180)
-		(effects
-			(font
-				(size 1.0 1.0)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "U49")
+					(unit 1)
+				)
 			)
-			(justify right)
 		)
-		(uuid "dfc07213-97c8-4fad-9299-126d7b1608c0")
-	)
-	(wire
-		(pts
-			(xy 105.41 92.71)
-			(xy 105.41 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "42dce06e-1a7f-4ee0-9222-757fd46d4cca")
-	)
-	(wire
-		(pts
-			(xy 105.41 88.9)
-			(xy 109.22 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "066d582d-1db0-4f10-9af6-5a5063796902")
-	)
-	(global_label "+3V3_CONFIG"
-		(shape bidirectional)
-		(at 109.22 88.9 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "a505229c-b865-4750-ad84-4b5d47f38e3b")
-	)
-	(wire
-		(pts
-			(xy 82.55 113.03)
-			(xy 74.93 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c752f1d6-cff6-407f-9dfd-b1964eef924e")
-	)
-	(global_label "+1V8_PL_IO"
-		(shape bidirectional)
-		(at 74.93 113.03 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "53aef529-edf8-4e6a-8e89-e75da668877d")
-	)
-	(wire
-		(pts
-			(xy 97.79 130.81)
-			(xy 97.79 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5526f5b-fa1f-42e0-8633-7fdbb45df62e")
-	)
-	(wire
-		(pts
-			(xy 97.79 134.62)
-			(xy 102.87 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70425dbd-e58f-45dc-bec9-a4dcc84d3171")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 102.87 134.62 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "87dc249d-353b-4bd4-81b8-65268093f0d6")
-	)
-	(wire
-		(pts
-			(xy 44.45 104.14)
-			(xy 36.83 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84dfdded-ec72-4bc1-922b-bdd4b4c337c3")
-	)
-	(wire
-		(pts
-			(xy 44.45 104.14)
-			(xy 82.55 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b770ea30-7a37-490e-95f7-a0847900ccb1")
-	)
-	(wire
-		(pts
-			(xy 44.45 104.14)
-			(xy 44.45 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26a7db67-5396-45df-a0da-3ec23e9fc269")
-	)
-	(junction
-		(at 44.45 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0ac65397-8853-41b3-af8f-bdf3279f7e3b")
 	)
 	(symbol
 		(lib_id "RPU_Passive:R")
 		(at 44.45 111.76 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "3d96642e-dfa9-4b9b-bdb0-bbfefe4f02d3")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R606")
-					(unit 1)
-				)
-			)
-		)
 		(property "Reference" "R606"
 			(at 51.054 110.49 0)
 			(effects
@@ -2303,6 +3377,14 @@
 				(hide yes)
 			)
 		)
+		(property "Description" ""
+			(at 44.45 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN_candidate" "ERJ2RKF1001X"
 			(at 44.45 111.76 0)
 			(effects
@@ -2318,333 +3400,26 @@
 		(pin "2"
 			(uuid "99cbcb99-145d-4393-8cf2-a777f674dd26")
 		)
-	)
-	(wire
-		(pts
-			(xy 44.45 115.57)
-			(xy 44.45 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "951485c4-46c5-4ce4-8ca9-3df3d217f862")
-	)
-	(wire
-		(pts
-			(xy 44.45 118.11)
-			(xy 40.64 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "728ba609-b4ff-4ea8-bab1-ce5ea2689d77")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 40.64 118.11 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "4d569ed3-3eb6-4320-bfed-b10c76f80b46")
-	)
-	(wire
-		(pts
-			(xy 113.03 104.14)
-			(xy 125.73 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "317522a5-da4b-446f-9946-2748820da8de")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 129.54 104.14 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "84d8905f-8919-4b1e-a8cc-52eae090a082")
 		(instances
 			(project "RPU-1"
 				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R608")
+					(reference "R606")
 					(unit 1)
 				)
 			)
 		)
-		(property "Reference" "R608"
-			(at 129.54 98.298 90)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "330R 1%"
-			(at 129.54 100.775 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 129.54 104.14 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF3300X"
-			(at 129.54 104.14 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "ERJ2RKF3300X"
-			(at 129.54 104.14 90)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b263b779-1b42-4a3f-8229-33ae54d3530d")
-		)
-		(pin "2"
-			(uuid "23d39bb7-c67f-4919-9847-4d208b99c9c4")
-		)
-	)
-	(wire
-		(pts
-			(xy 133.35 104.14)
-			(xy 143.51 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34874a01-b5dc-43f4-825a-fdd10d941641")
-	)
-	(wire
-		(pts
-			(xy 143.51 104.14)
-			(xy 143.51 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec22a914-1c2e-4029-bd26-3e2777273b6e")
-	)
-	(junction
-		(at 143.51 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b07c164-12d7-4019-b0d2-ee076d526404")
 	)
 	(symbol
 		(lib_id "RPU_Passive:R")
-		(at 143.51 111.76 0)
+		(at 41.91 60.96 90)
 		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1776594b-3335-492c-ba5c-6e2eb4fa0294")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R610")
-					(unit 1)
-				)
-			)
-		)
-		(property "Reference" "R610"
-			(at 150.114 110.49 0)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "47k 1%"
-			(at 150.114 112.967 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 143.51 111.76 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4702X"
-			(at 143.51 111.76 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "ERJ2RKF4702X"
-			(at 143.51 111.76 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ae8ac998-4530-4f1d-af6b-63723810555b")
-		)
-		(pin "2"
-			(uuid "506f3bfb-854f-4e13-bb84-f554ee62ce95")
-		)
-	)
-	(wire
-		(pts
-			(xy 143.51 115.57)
-			(xy 143.51 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "275686b2-6fda-4960-bb25-ab336d57a63f")
-	)
-	(wire
-		(pts
-			(xy 143.51 118.11)
-			(xy 139.7 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d6cbcfa-4045-4028-a466-bc59754ba238")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 139.7 118.11 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "8d661285-05e5-4896-bad9-326bbd3973e8")
-	)
-	(wire
-		(pts
-			(xy 143.51 104.14)
-			(xy 152.4 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22b415ea-75b1-420b-897c-fe70a536742b")
-	)
-	(label "PPS_OUT_3V3"
-		(at 152.4 104.14 0)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify left)
-		)
-		(uuid "00ab2d88-fc92-4ed1-a018-758d25f60272")
-	)
-	(text "W14"
 		(exclude_from_sim no)
-		(at 17.78 99.06 0)
-		(effects
-			(font
-				(size 1.08 1.08)
-			)
-			(justify left top)
-		)
-		(uuid "ea4598cd-800c-4304-9e1f-17c46be23f5a")
-	)
-	(wire
-		(pts
-			(xy 44.45 121.92)
-			(xy 36.83 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82cb2854-9a6f-4ee7-9704-c8f2ce23dd57")
-	)
-	(wire
-		(pts
-			(xy 44.45 121.92)
-			(xy 82.55 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac82e887-88c7-40fe-8330-8e4c6b33e489")
-	)
-	(wire
-		(pts
-			(xy 44.45 121.92)
-			(xy 44.45 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4db9d23c-f4ec-4396-b376-53254170a6b7")
-	)
-	(junction
-		(at 44.45 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "58671424-e0a2-4376-85da-e37332cef732")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 44.45 129.54 0)
-		(unit 1)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a164b7ba-5f94-4bc9-8df3-1be1823448df")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R607")
-					(unit 1)
-				)
-			)
-		)
-		(property "Reference" "R607"
-			(at 51.054 128.27 0)
+		(uuid "3e768801-c9c4-4f89-8733-1b59d729d6bc")
+		(property "Reference" "R603"
+			(at 42.164 56.896 90)
 			(effects
 				(font
 					(size 1.03 1.03)
@@ -2652,7 +3427,7 @@
 			)
 		)
 		(property "Value" "1k 1%"
-			(at 51.054 130.746 0)
+			(at 42.164 58.611 90)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -2660,7 +3435,7 @@
 			)
 		)
 		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 44.45 129.54 0)
+			(at 41.91 60.96 90)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -2669,7 +3444,7 @@
 			)
 		)
 		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1001X"
-			(at 44.45 129.54 0)
+			(at 41.91 60.96 90)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -2677,8 +3452,16 @@
 				(hide yes)
 			)
 		)
+		(property "Description" ""
+			(at 41.91 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN_candidate" "ERJ2RKF1001X"
-			(at 44.45 129.54 0)
+			(at 41.91 60.96 90)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -2687,72 +3470,96 @@
 			)
 		)
 		(pin "1"
-			(uuid "8289b235-58d3-45fc-9de3-e5169f2c004d")
+			(uuid "34fbb04c-edf6-4c07-bc59-1d5089e8efd9")
 		)
 		(pin "2"
-			(uuid "c043b912-5ca6-4856-8abb-92b415c023f5")
+			(uuid "92c71994-1970-4548-81f8-88e46cbf9a13")
 		)
-	)
-	(wire
-		(pts
-			(xy 44.45 133.35)
-			(xy 44.45 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6305d315-05cd-4313-bbe5-62a968bd9849")
-	)
-	(wire
-		(pts
-			(xy 44.45 135.89)
-			(xy 40.64 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9c08c83-d72b-4548-bcbd-d1f8cf9b45a9")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 40.64 135.89 180)
-		(effects
-			(font
-				(size 1.0 1.0)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R603")
+					(unit 1)
+				)
 			)
-			(justify right)
 		)
-		(uuid "7ac2a3bb-bbcc-4647-a7b9-455e40bf47b3")
 	)
-	(wire
-		(pts
-			(xy 113.03 121.92)
-			(xy 125.73 121.92)
+	(symbol
+		(lib_id "GOST_symbols:GND")
+		(at 60.96 72.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3f178e9d-67b7-4359-b06c-27b0ad405a76")
+		(property "Reference" "#PWR01"
+			(at 60.706 78.232 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(property "Value" "DGND"
+			(at 64.77 72.136 0)
+			(effects
+				(font
+					(face "GOST type A")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
 		)
-		(uuid "36c93734-37dc-4db0-87f6-1c9e2a5fb899")
+		(property "Footprint" ""
+			(at 60.96 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60.96 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6624ec0d-c7ab-441e-a4c8-9bf301ec9cbc")
+		)
+		(instances
+			(project ""
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "RPU_Passive:R")
 		(at 129.54 121.92 90)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "412dc872-e441-4983-b2ff-6a239784345d")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R609")
-					(unit 1)
-				)
-			)
-		)
 		(property "Reference" "R609"
 			(at 129.54 116.078 90)
 			(effects
@@ -2787,6 +3594,14 @@
 				(hide yes)
 			)
 		)
+		(property "Description" ""
+			(at 129.54 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN_candidate" "ERJ2RKF3300X"
 			(at 129.54 121.92 90)
 			(effects
@@ -2802,61 +3617,34 @@
 		(pin "2"
 			(uuid "bfb93b3d-3f14-4bd5-baf3-7c22e068514f")
 		)
-	)
-	(wire
-		(pts
-			(xy 133.35 121.92)
-			(xy 143.51 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7b1f5a7-3b23-4e2a-8106-acc8fde66ce3")
-	)
-	(wire
-		(pts
-			(xy 143.51 121.92)
-			(xy 143.51 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9760b78c-cf62-47c4-b38b-6973760b8928")
-	)
-	(junction
-		(at 143.51 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3369ecc1-a9a7-42ba-a274-b7ab37f31142")
-	)
-	(symbol
-		(lib_id "RPU_Passive:R")
-		(at 143.51 129.54 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8e1df25e-9c16-4b0f-bc19-45b0cf307c81")
 		(instances
 			(project "RPU-1"
 				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "R611")
+					(reference "R609")
 					(unit 1)
 				)
 			)
 		)
-		(property "Reference" "R611"
-			(at 150.114 128.27 0)
+	)
+	(symbol
+		(lib_id "RPU_Passive:R")
+		(at 36.83 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5d9392ac-65fe-4259-a476-1f4a75701d4c")
+		(property "Reference" "R600"
+			(at 40.132 48.26 0)
 			(effects
 				(font
 					(size 1.03 1.03)
 				)
 			)
 		)
-		(property "Value" "47k 1%"
-			(at 150.114 130.746 0)
+		(property "Value" "10k 1%"
+			(at 40.132 50.737 0)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -2864,7 +3652,7 @@
 			)
 		)
 		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
-			(at 143.51 129.54 0)
+			(at 36.83 49.53 0)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -2872,8 +3660,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4702X"
-			(at 143.51 129.54 0)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1002X"
+			(at 36.83 49.53 0)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -2881,8 +3669,16 @@
 				(hide yes)
 			)
 		)
-		(property "MPN_candidate" "ERJ2RKF4702X"
-			(at 143.51 129.54 0)
+		(property "Description" ""
+			(at 36.83 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF1002X"
+			(at 36.83 49.53 0)
 			(effects
 				(font
 					(size 0.94 0.94)
@@ -2891,97 +3687,179 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3163e6c-02d0-4512-a30a-5af3f4c1e9d2")
+			(uuid "6fc756f3-1722-4e89-b18d-f4c5c10a1c4a")
 		)
 		(pin "2"
-			(uuid "b222a8f4-cdf7-494f-bcee-d0ae134233ea")
+			(uuid "3d7d433a-7cea-41c0-b9f3-8a47d7e4e81a")
 		)
-	)
-	(wire
-		(pts
-			(xy 143.51 133.35)
-			(xy 143.51 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51dc90ed-329d-44e8-88f0-78c03244382f")
-	)
-	(wire
-		(pts
-			(xy 143.51 135.89)
-			(xy 139.7 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b495903-afcd-4db8-9ae6-666d1714647c")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 139.7 135.89 180)
-		(effects
-			(font
-				(size 1.0 1.0)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R600")
+					(unit 1)
+				)
 			)
-			(justify right)
 		)
-		(uuid "706d6df0-0ba1-488d-9add-c667567af257")
 	)
-	(wire
-		(pts
-			(xy 143.51 121.92)
-			(xy 152.4 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37d2930b-a8fb-4093-b597-f34e41977d9d")
-	)
-	(label "TRIG_OUT_3V3"
-		(at 152.4 121.92 0)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify left)
-		)
-		(uuid "003552e7-b748-405a-8e18-16584e24c70a")
-	)
-	(text "Y17"
+	(symbol
+		(lib_id "RPU_Passive:R")
+		(at 81.28 43.18 90)
+		(unit 1)
 		(exclude_from_sim no)
-		(at 17.78 116.84 0)
-		(effects
-			(font
-				(size 1.08 1.08)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "612ea7aa-bbbc-4b2c-82d8-986898cd8dd9")
+		(property "Reference" "R604"
+			(at 81.28 37.338 90)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
 			)
-			(justify left top)
 		)
-		(uuid "b2c32d83-a0ed-4776-9ea2-5f257f593da5")
+		(property "Value" "33R 1%"
+			(at 81.28 39.814 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
+			(at 81.28 43.18 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF33R0X"
+			(at 81.28 43.18 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 81.28 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF33R0X"
+			(at 81.28 43.18 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cc078d36-c103-4fb9-8196-78f9c956c47b")
+		)
+		(pin "2"
+			(uuid "12b5cbd9-684c-4987-82b7-00d1b6fae6cd")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R604")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(no_connect
-		(at 266.7 76.2)
-		(uuid "58279349-0e6b-4a9f-ae72-18890e42ab70")
+	(symbol
+		(lib_id "RPU_Passive:C")
+		(at 38.1 166.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "61b3d833-9112-4fbf-9a69-ecb9e6e4dbbe")
+		(property "Reference" "C910"
+			(at 45.593 165.1 0)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 45.593 167.576 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:TDK_C1005_Reflow"
+			(at 38.1 166.37 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c1005x7r1c104m050bc.pdf"
+			(at 38.1 166.37 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "C1005X7R1C104M050BC"
+			(at 38.1 166.37 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8cd771c3-c41c-47e6-bdd0-37b2a14547c3")
+		)
+		(pin "2"
+			(uuid "cf06db7c-02af-4f30-8c93-251dba16ba5a")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "C910")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "RPU_Sync:BM08B-SRSS-TB")
 		(at 251.46 58.42 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "62d5370c-e781-4ffd-a343-aface3a96358")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
 		(property "Reference" "J7"
 			(at 251.46 30.48 0)
 			(effects
@@ -3014,6 +3892,14 @@
 					(size 0.94 0.94)
 				)
 				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "MPN_candidate" "BM08B-SRSS-TB"
@@ -3052,236 +3938,391 @@
 		(pin "MP"
 			(uuid "d9334acf-b720-4639-82a0-24ed42f2afc3")
 		)
-	)
-	(wire
-		(pts
-			(xy 236.22 40.64)
-			(xy 223.52 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f99385c6-7612-4847-82f1-3347a80f9b0d")
-	)
-	(label "PPS_IN_3V3"
-		(at 223.52 40.64 180)
-		(effects
-			(font
-				(size 1.02 1.02)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "J7")
+					(unit 1)
+				)
 			)
-			(justify right)
 		)
-		(uuid "5dd7b56c-1784-4328-a5be-2ed380d3f0b0")
 	)
-	(wire
-		(pts
-			(xy 236.22 45.72)
-			(xy 229.87 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1b73428-d3ec-42a0-bb33-5c3e41aaba71")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 229.87 45.72 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "cf1e600b-7d87-44f1-9693-f8cdf23e967c")
-	)
-	(wire
-		(pts
-			(xy 236.22 50.8)
-			(xy 223.52 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e295fd0c-54d6-4ae7-a9d5-a213dc68ca84")
-	)
-	(label "PPS_OUT_3V3"
-		(at 223.52 50.8 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "71336710-9d66-4cbc-b132-ceb49840d201")
-	)
-	(wire
-		(pts
-			(xy 236.22 55.88)
-			(xy 229.87 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01a4866f-3cba-4f0c-a703-2e8fd8d622e5")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 229.87 55.88 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "df3b37b9-5921-49c3-9235-8c11373fba34")
-	)
-	(wire
-		(pts
-			(xy 236.22 60.96)
-			(xy 223.52 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4779089e-3efd-4160-8f94-802b924eb022")
-	)
-	(label "TRIG_IN_3V3"
-		(at 223.52 60.96 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "c91adf5c-251a-436a-8477-79641cec1224")
-	)
-	(wire
-		(pts
-			(xy 236.22 66.04)
-			(xy 229.87 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caf11b8f-4308-4c51-9d2f-c87c1e479672")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 229.87 66.04 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "5d509240-8369-4b15-9ebe-ed4385247439")
-	)
-	(wire
-		(pts
-			(xy 236.22 71.12)
-			(xy 223.52 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5e3dcdc-2d1d-471a-9db8-e75c36d466f1")
-	)
-	(label "TRIG_OUT_3V3"
-		(at 223.52 71.12 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "49e3c939-d79a-4381-a123-743b8b367ab6")
-	)
-	(wire
-		(pts
-			(xy 236.22 76.2)
-			(xy 229.87 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb227cca-0077-44ba-ba19-7c8f46830314")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 229.87 76.2 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "c0f21c86-b81d-419e-a80e-a03e86510cce")
-	)
-	(polyline
-		(pts
-			(xy 196.85 86.36)
-			(xy 280.67 86.36)
-		)
-		(stroke
-			(width 0.26)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "f6388d40-0dd2-425d-98a2-d880b4c3aceb")
-	)
-	(text "04    /    ESD     /     place at J7"
+	(symbol
+		(lib_id "GOST_symbols:GND")
+		(at 36.83 54.61 0)
+		(unit 1)
 		(exclude_from_sim no)
-		(at 196.85 90.17 0)
-		(effects
-			(font
-				(size 1.27 1.27)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "76511c60-c4de-4eb2-bc6f-59e48426ec95")
+		(property "Reference" "#PWR02"
+			(at 36.576 60.452 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
-			(justify left top)
 		)
-		(uuid "ec123664-b158-4676-b83d-334ba8f2b459")
+		(property "Value" "DGND"
+			(at 31.242 54.102 0)
+			(effects
+				(font
+					(face "GOST type A")
+					(size 2.5 2.5)
+					(italic yes)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 36.83 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 36.83 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "893e2dc4-3676-4e13-971a-62a3355344f0")
+		)
+		(instances
+			(project ""
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(no_connect
-		(at 265.43 127.0)
-		(uuid "873e6145-c79c-405a-a529-90f275ec4b6e")
+	(symbol
+		(lib_id "RPU_Passive:R")
+		(at 129.54 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "84d8905f-8919-4b1e-a8cc-52eae090a082")
+		(property "Reference" "R608"
+			(at 129.54 98.298 90)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "330R 1%"
+			(at 129.54 100.775 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
+			(at 129.54 104.14 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF3300X"
+			(at 129.54 104.14 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF3300X"
+			(at 129.54 104.14 90)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b263b779-1b42-4a3f-8229-33ae54d3530d")
+		)
+		(pin "2"
+			(uuid "23d39bb7-c67f-4919-9847-4d208b99c9c4")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R608")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(no_connect
-		(at 265.43 121.92)
-		(uuid "f5d705d8-a787-476d-a59c-eedf373da15b")
+	(symbol
+		(lib_id "RPU_Passive:R")
+		(at 143.51 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8e1df25e-9c16-4b0f-bc19-45b0cf307c81")
+		(property "Reference" "R611"
+			(at 150.114 128.27 0)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "47k 1%"
+			(at 150.114 130.746 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
+			(at 143.51 129.54 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF4702X"
+			(at 143.51 129.54 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 143.51 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF4702X"
+			(at 143.51 129.54 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d3163e6c-02d0-4512-a30a-5af3f4c1e9d2")
+		)
+		(pin "2"
+			(uuid "b222a8f4-cdf7-494f-bcee-d0ae134233ea")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R611")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(no_connect
-		(at 265.43 109.22)
-		(uuid "83a1bf46-70d1-4226-a6aa-3571d11aae91")
+	(symbol
+		(lib_id "RPU_Passive:R")
+		(at 44.45 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a164b7ba-5f94-4bc9-8df3-1be1823448df")
+		(property "Reference" "R607"
+			(at 51.054 128.27 0)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "1k 1%"
+			(at 51.054 130.746 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:Panasonic_ERJ2R_1005"
+			(at 44.45 129.54 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://industrial.panasonic.com/ww/products/pt/general-purpose-chip-resistors/models/ERJ2RKF1001X"
+			(at 44.45 129.54 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "ERJ2RKF1001X"
+			(at 44.45 129.54 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8289b235-58d3-45fc-9de3-e5169f2c004d")
+		)
+		(pin "2"
+			(uuid "c043b912-5ca6-4856-8abb-92b415c023f5")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "R607")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(no_connect
-		(at 265.43 104.14)
-		(uuid "a7c1d9d7-98fc-4068-b954-543911273f6b")
+	(symbol
+		(lib_id "RPU_Passive:C")
+		(at 76.2 166.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cbfc44df-a866-4629-a4ce-09fe4042dcdc")
+		(property "Reference" "C911"
+			(at 83.693 165.1 0)
+			(effects
+				(font
+					(size 1.03 1.03)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 83.693 167.576 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+			)
+		)
+		(property "Footprint" "RPU_Passive:TDK_C1005_Reflow"
+			(at 76.2 166.37 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c1005x7r1c104m050bc.pdf"
+			(at 76.2 166.37 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 76.2 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN_candidate" "C1005X7R1C104M050BC"
+			(at 76.2 166.37 0)
+			(effects
+				(font
+					(size 0.94 0.94)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "25ff6f87-73cc-4213-a5c1-9b6d46f1461a")
+		)
+		(pin "2"
+			(uuid "09c35641-a3b2-4bc1-82a0-9f7fb27b2c25")
+		)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "C911")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "RPU_Sync:TPD4E05U06DQAR")
 		(at 251.46 115.57 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "d9cc374c-1545-40d4-a539-78e1af099f68")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "U50")
-					(unit 1)
-				)
-			)
-		)
 		(property "Reference" "U50"
 			(at 251.46 93.98 0)
 			(effects
@@ -3314,6 +4355,14 @@
 					(size 0.94 0.94)
 				)
 				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(property "MPN_candidate" "TPD4E05U06DQAR"
@@ -3355,501 +4404,24 @@
 		(pin "10"
 			(uuid "0e6e1d39-c82c-46a2-b349-ab3dbc0d43bb")
 		)
-	)
-	(wire
-		(pts
-			(xy 237.49 104.14)
-			(xy 223.52 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7d8420a6-f1d1-46b8-9237-d664cf336dd9")
-	)
-	(label "PPS_IN_3V3"
-		(at 223.52 104.14 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "29fdcfde-04ca-4233-9698-27386e6d18c1")
-	)
-	(wire
-		(pts
-			(xy 237.49 109.22)
-			(xy 223.52 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d57e5cc8-77a9-48fa-8f82-b0b9f17b4d8d")
-	)
-	(label "PPS_OUT_3V3"
-		(at 223.52 109.22 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "b916f32f-71dc-4261-ad01-78e589156112")
-	)
-	(wire
-		(pts
-			(xy 237.49 121.92)
-			(xy 223.52 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f967226-599d-4238-b64d-3a6668f4a7b4")
-	)
-	(label "TRIG_IN_3V3"
-		(at 223.52 121.92 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "a74223c5-95db-4d9f-ab04-eee395277372")
-	)
-	(wire
-		(pts
-			(xy 237.49 127.0)
-			(xy 223.52 127.0)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a6b662a-7254-409d-877a-da33f3f371ca")
-	)
-	(label "TRIG_OUT_3V3"
-		(at 223.52 127.0 180)
-		(effects
-			(font
-				(size 1.02 1.02)
-			)
-			(justify right)
-		)
-		(uuid "2ffdeeca-8505-4a07-86b2-3568ec6c04ef")
-	)
-	(wire
-		(pts
-			(xy 246.38 133.35)
-			(xy 246.38 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7189871-68ba-4e31-a304-250666d8bd22")
-	)
-	(wire
-		(pts
-			(xy 256.54 133.35)
-			(xy 256.54 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7689692-bdf1-4d35-8fd3-f55c2a693fa0")
-	)
-	(wire
-		(pts
-			(xy 246.38 137.16)
-			(xy 251.46 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c34ffe0-8c01-4ef7-ad79-2156d9a97234")
-	)
-	(wire
-		(pts
-			(xy 256.54 137.16)
-			(xy 251.46 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c64e2c68-9bb3-49f3-b213-7a5203b1ec71")
-	)
-	(junction
-		(at 251.46 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d4f62b77-cdbe-4221-ac27-8c4e92507e72")
-	)
-	(wire
-		(pts
-			(xy 251.46 137.16)
-			(xy 251.46 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c649690-6963-42ce-969e-04aa6ecc0822")
-	)
-	(wire
-		(pts
-			(xy 251.46 139.7)
-			(xy 246.38 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce203891-3887-416b-9adc-4a2131478389")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 246.38 139.7 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "d91d3961-7843-4f93-b3b7-4a3f4ad7f034")
-	)
-	(polyline
-		(pts
-			(xy 15.24 144.78)
-			(xy 280.67 144.78)
-		)
-		(stroke
-			(width 0.26)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "a8ae2c32-eb47-46af-b802-aa407b234d6c")
-	)
-	(text "05    /    Local bypass"
-		(exclude_from_sim no)
-		(at 15.24 148.59 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left top)
-		)
-		(uuid "014246b8-a353-49a7-a9ef-fc300a82ef2c")
-	)
-	(symbol
-		(lib_id "RPU_Passive:C")
-		(at 38.1 166.37 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "61b3d833-9112-4fbf-9a69-ecb9e6e4dbbe")
 		(instances
 			(project "RPU-1"
 				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "C910")
+					(reference "U50")
 					(unit 1)
 				)
 			)
 		)
-		(property "Reference" "C910"
-			(at 45.593 165.1 0)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 45.593 167.576 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:TDK_C1005_Reflow"
-			(at 38.1 166.37 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c1005x7r1c104m050bc.pdf"
-			(at 38.1 166.37 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "C1005X7R1C104M050BC"
-			(at 38.1 166.37 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8cd771c3-c41c-47e6-bdd0-37b2a14547c3")
-		)
-		(pin "2"
-			(uuid "cf06db7c-02af-4f30-8c93-251dba16ba5a")
-		)
-	)
-	(wire
-		(pts
-			(xy 38.1 162.56)
-			(xy 38.1 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7fee9f0-7100-41b4-b3e0-2e8a4a7b99b7")
-	)
-	(wire
-		(pts
-			(xy 38.1 157.48)
-			(xy 34.29 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "beaa29ff-8113-4fd5-8204-dba4658857a5")
-	)
-	(global_label "+1V8_PL_IO"
-		(shape bidirectional)
-		(at 34.29 157.48 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "320240db-4dc6-4643-a22c-20658ff2e385")
-	)
-	(wire
-		(pts
-			(xy 38.1 170.18)
-			(xy 38.1 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "220ed335-3fd7-4664-81e1-70d191cea8be")
-	)
-	(wire
-		(pts
-			(xy 38.1 173.99)
-			(xy 34.29 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fded2c07-2189-4554-bcf2-2f283c973198")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 34.29 173.99 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "054ee387-af19-4c6a-8054-be4f898aa6a7")
-	)
-	(text "U48.5"
-		(exclude_from_sim no)
-		(at 34.29 177.8 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left top)
-		)
-		(uuid "ba47e8bd-48b4-4d23-9852-00e566863f95")
-	)
-	(symbol
-		(lib_id "RPU_Passive:C")
-		(at 76.2 166.37 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cbfc44df-a866-4629-a4ce-09fe4042dcdc")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "C911")
-					(unit 1)
-				)
-			)
-		)
-		(property "Reference" "C911"
-			(at 83.693 165.1 0)
-			(effects
-				(font
-					(size 1.03 1.03)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 83.693 167.576 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-			)
-		)
-		(property "Footprint" "RPU_Passive:TDK_C1005_Reflow"
-			(at 76.2 166.37 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://product.tdk.com/en/system/files/dam/doc/product/capacitor/ceramic/mlcc/charasheet/c1005x7r1c104m050bc.pdf"
-			(at 76.2 166.37 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN_candidate" "C1005X7R1C104M050BC"
-			(at 76.2 166.37 0)
-			(effects
-				(font
-					(size 0.94 0.94)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "25ff6f87-73cc-4213-a5c1-9b6d46f1461a")
-		)
-		(pin "2"
-			(uuid "09c35641-a3b2-4bc1-82a0-9f7fb27b2c25")
-		)
-	)
-	(wire
-		(pts
-			(xy 76.2 162.56)
-			(xy 76.2 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86f1c742-a212-4d15-be23-35cdc9818633")
-	)
-	(wire
-		(pts
-			(xy 76.2 157.48)
-			(xy 72.39 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "abb2f4b1-1102-48ef-aabf-78e752d9a73f")
-	)
-	(global_label "+1V8_PL_IO"
-		(shape bidirectional)
-		(at 72.39 157.48 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "2112a694-61ec-420a-9492-a984b09147f2")
-	)
-	(wire
-		(pts
-			(xy 76.2 170.18)
-			(xy 76.2 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bb0a103-8012-44cf-8ecc-0b4fa17519f5")
-	)
-	(wire
-		(pts
-			(xy 76.2 173.99)
-			(xy 72.39 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54cd9d22-f286-480c-946a-06ac492060f4")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 72.39 173.99 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "833be6d3-531c-4df1-bbc3-03d24f5f5275")
-	)
-	(text "U49.1"
-		(exclude_from_sim no)
-		(at 72.39 177.8 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left top)
-		)
-		(uuid "bced091a-134c-47f1-be5b-28b639a60588")
 	)
 	(symbol
 		(lib_id "RPU_Passive:C")
 		(at 114.3 166.37 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "f368f060-411d-4854-908c-5f8304e09fa0")
-		(instances
-			(project "RPU-1"
-				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
-					(reference "C912")
-					(unit 1)
-				)
-			)
-		)
 		(property "Reference" "C912"
 			(at 121.793 165.1 0)
 			(effects
@@ -3884,6 +4456,14 @@
 				(hide yes)
 			)
 		)
+		(property "Description" ""
+			(at 114.3 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "MPN_candidate" "C1005X7R1C104M050BC"
 			(at 114.3 166.37 0)
 			(effects
@@ -3899,148 +4479,13 @@
 		(pin "2"
 			(uuid "fad86e00-ea3f-4450-a662-37b1a605e2f3")
 		)
-	)
-	(wire
-		(pts
-			(xy 114.3 162.56)
-			(xy 114.3 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d521527-f1af-43b6-8247-c9da55cf1810")
-	)
-	(wire
-		(pts
-			(xy 114.3 157.48)
-			(xy 110.49 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caf211c5-c192-4cd5-978e-b9843a18e90c")
-	)
-	(global_label "+3V3_CONFIG"
-		(shape bidirectional)
-		(at 110.49 157.48 180)
-		(effects
-			(font
-				(size 1.0 1.0)
+		(instances
+			(project "RPU-1"
+				(path "/e6b620cb-c97b-4c13-89d1-a3c28506bbb9/a69c5e3e-eb93-429b-b2e4-c6edad49f7f6"
+					(reference "C912")
+					(unit 1)
+				)
 			)
-			(justify right)
 		)
-		(uuid "de356e6e-5aae-4d87-aa2d-24a74c0cd3f6")
-	)
-	(wire
-		(pts
-			(xy 114.3 170.18)
-			(xy 114.3 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cda11e8b-79e3-4049-80d8-8fc44c3b2f10")
-	)
-	(wire
-		(pts
-			(xy 114.3 173.99)
-			(xy 110.49 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd585139-2a33-495d-ae4f-d49b00a32d64")
-	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 110.49 173.99 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "4d383133-347a-4d56-af29-cfb1325d5328")
-	)
-	(text "U49.8"
-		(exclude_from_sim no)
-		(at 110.49 177.8 0)
-		(effects
-			(font
-				(size 0.95 0.95)
-			)
-			(justify left top)
-		)
-		(uuid "5f996c41-f68e-4f42-87bc-baed641afb9d")
-	)
-	(text "06    /    Harness and capture"
-		(exclude_from_sim no)
-		(at 140.97 148.59 0)
-		(effects
-			(font
-				(size 1.25 1.25)
-			)
-			(justify left top)
-		)
-		(uuid "a390a43d-2bf7-4c31-9397-78b2bdb05122")
-	)
-	(text "J7    3.3 V CMOS only. Short harness. No 50 ohm termination."
-		(exclude_from_sim no)
-		(at 140.97 153.67 0)
-		(effects
-			(font
-				(size 1.07 1.07)
-			)
-			(justify left top)
-		)
-		(uuid "8046656a-e29a-4481-a544-eceab6dc942f")
-	)
-	(text "Receiver load >= 1 Mohm. Do not drive output lines."
-		(exclude_from_sim no)
-		(at 140.97 158.115 0)
-		(effects
-			(font
-				(size 1.07 1.07)
-			)
-			(justify left top)
-		)
-		(uuid "35a25d07-52c7-4d0f-8869-4b2f163b03bf")
-	)
-	(text "Target high and low times >= 1 us. Synchronize before edge capture."
-		(exclude_from_sim no)
-		(at 140.97 162.56 0)
-		(effects
-			(font
-				(size 1.07 1.07)
-			)
-			(justify left top)
-		)
-		(uuid "123f2c6d-cc8b-495b-ba68-13ae49b4953e")
-	)
-	(text "Verify idle levels during power-up and FPGA configuration."
-		(exclude_from_sim no)
-		(at 15.24 185.42 0)
-		(effects
-			(font
-				(size 1.07 1.07)
-			)
-			(justify left top)
-		)
-		(uuid "67a06dc1-c208-4d11-859c-c31d01529db8")
-	)
-	(text "RF_SYNC_IN stays on U1.P14 and U43.H5. See sheets 03 and 06."
-		(exclude_from_sim no)
-		(at 15.24 191.77 0)
-		(effects
-			(font
-				(size 1.06 1.06)
-			)
-			(justify left top)
-		)
-		(uuid "d0472199-e497-4ade-aac3-109e427d141d")
 	)
 )

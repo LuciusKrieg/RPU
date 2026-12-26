@@ -655,6 +655,10 @@
       "10_USB"
     ],
     [
+      "11c81548-e2d2-4bc0-96c6-974a89c9eb45",
+      "10A_FIFO"
+    ],
+    [
       "ad61b8f3-1212-46ce-a9ef-059ca0dc6094",
       "12_Boot_Storage"
     ],
@@ -669,6 +673,10 @@
     [
       "a69c5e3e-eb93-429b-b2e4-c6edad49f7f6",
       "15_Synchronization"
+    ],
+    [
+      "2b080a3f-18a7-4e15-b964-92b8c239e5fa",
+      "10B_PD"
     ]
   ],
   "text_variables": {}
