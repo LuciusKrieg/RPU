@@ -2,16 +2,412 @@
   {
     "name": "01_System",
     "file": "schematics/01_System.kicad_sch",
-    "purpose": "System integration and operating modes",
+    "purpose": "System guide and operating assumptions",
     "ports": []
   },
   {
     "name": "02_Zynq_PS",
     "file": "schematics/02_Zynq_PS.kicad_sch",
-    "purpose": "Processing system, MIO and reset",
+    "purpose": "PS clock, MIO, DDR controller and reset",
     "ports": [
       [
-        "PS_CLK",
+        "DDR_DQ[0]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[1]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[2]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[3]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[4]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[5]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[6]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[7]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_P[0]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[0]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DM[0]",
+        "output"
+      ],
+      [
+        "DDR_DQ[8]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[9]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[10]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[11]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[12]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[13]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[14]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[15]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_P[1]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[1]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DM[1]",
+        "output"
+      ],
+      [
+        "DDR_DQ[16]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[17]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[18]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[19]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[20]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[21]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[22]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[23]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_P[2]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[2]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DM[2]",
+        "output"
+      ],
+      [
+        "DDR_DQ[24]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[25]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[26]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[27]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[28]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[29]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[30]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[31]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_P[3]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[3]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DM[3]",
+        "output"
+      ],
+      [
+        "DDR_A[0]",
+        "output"
+      ],
+      [
+        "DDR_A[1]",
+        "output"
+      ],
+      [
+        "DDR_A[2]",
+        "output"
+      ],
+      [
+        "DDR_A[3]",
+        "output"
+      ],
+      [
+        "DDR_A[4]",
+        "output"
+      ],
+      [
+        "DDR_A[5]",
+        "output"
+      ],
+      [
+        "DDR_A[6]",
+        "output"
+      ],
+      [
+        "DDR_A[7]",
+        "output"
+      ],
+      [
+        "DDR_A[8]",
+        "output"
+      ],
+      [
+        "DDR_A[9]",
+        "output"
+      ],
+      [
+        "DDR_A[10]",
+        "output"
+      ],
+      [
+        "DDR_A[11]",
+        "output"
+      ],
+      [
+        "DDR_A[12]",
+        "output"
+      ],
+      [
+        "DDR_A[13]",
+        "output"
+      ],
+      [
+        "DDR_A[14]",
+        "output"
+      ],
+      [
+        "DDR_BA[0]",
+        "output"
+      ],
+      [
+        "DDR_BA[1]",
+        "output"
+      ],
+      [
+        "DDR_BA[2]",
+        "output"
+      ],
+      [
+        "DDR_CK_P",
+        "output"
+      ],
+      [
+        "DDR_CK_N",
+        "output"
+      ],
+      [
+        "DDR_CS_B",
+        "output"
+      ],
+      [
+        "DDR_RAS_B",
+        "output"
+      ],
+      [
+        "DDR_CAS_B",
+        "output"
+      ],
+      [
+        "DDR_WE_B",
+        "output"
+      ],
+      [
+        "DDR_CKE",
+        "output"
+      ],
+      [
+        "DDR_ODT",
+        "output"
+      ],
+      [
+        "DDR_RESET_B",
+        "output"
+      ],
+      [
+        "DDR_VRP",
+        "passive"
+      ],
+      [
+        "DDR_VRN",
+        "passive"
+      ],
+      [
+        "USB_ULPI_D[0]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[1]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[2]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[3]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[4]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[5]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[6]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[7]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_CLK",
+        "input"
+      ],
+      [
+        "USB_ULPI_DIR",
+        "input"
+      ],
+      [
+        "USB_ULPI_NXT",
+        "input"
+      ],
+      [
+        "USB_ULPI_STP",
+        "output"
+      ],
+      [
+        "USB_PHY_RESET_B",
+        "output"
+      ],
+      [
+        "QSPI_CS_B",
+        "output"
+      ],
+      [
+        "QSPI_SCK",
+        "output"
+      ],
+      [
+        "QSPI_DQ[0]",
+        "bidirectional"
+      ],
+      [
+        "QSPI_DQ[1]",
+        "bidirectional"
+      ],
+      [
+        "QSPI_DQ[2]",
+        "bidirectional"
+      ],
+      [
+        "QSPI_DQ[3]",
+        "bidirectional"
+      ],
+      [
+        "SD0_CLK",
+        "output"
+      ],
+      [
+        "SD0_CMD",
+        "bidirectional"
+      ],
+      [
+        "SD0_D[0]",
+        "bidirectional"
+      ],
+      [
+        "SD0_D[1]",
+        "bidirectional"
+      ],
+      [
+        "SD0_D[2]",
+        "bidirectional"
+      ],
+      [
+        "SD0_D[3]",
+        "bidirectional"
+      ],
+      [
+        "UART_TX",
+        "output"
+      ],
+      [
+        "UART_RX",
         "input"
       ],
       [
@@ -21,36 +417,368 @@
       [
         "PS_SRST_B",
         "input"
+      ],
+      [
+        "DDR_VREF",
+        "input"
+      ],
+      [
+        "+3V3_MIO",
+        "input"
       ]
     ]
   },
   {
     "name": "03_Zynq_PL",
     "file": "schematics/03_Zynq_PL.kicad_sch",
-    "purpose": "Radio capture, DSP fabric and DMA boundary",
+    "purpose": "PL banks 13, 34 and 35 / RF, FIFO and board control",
     "ports": [
       [
-        "RF_RX_DATA[0..11]",
+        "FIFO_DATA_0",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_1",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_2",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_3",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_4",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_5",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_6",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_7",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_8",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_9",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_10",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_11",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_12",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_13",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_14",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_15",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_16",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_17",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_18",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_19",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_20",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_21",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_22",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_23",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_24",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_25",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_26",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_27",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_28",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_29",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_30",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_31",
+        "bidirectional"
+      ],
+      [
+        "FIFO_BE_0",
+        "bidirectional"
+      ],
+      [
+        "FIFO_BE_1",
+        "bidirectional"
+      ],
+      [
+        "FIFO_BE_2",
+        "bidirectional"
+      ],
+      [
+        "FIFO_BE_3",
+        "bidirectional"
+      ],
+      [
+        "FIFO_CLK",
         "input"
       ],
       [
-        "RF_TX_DATA[0..11]",
+        "FIFO_TXE_N",
+        "input"
+      ],
+      [
+        "FIFO_RXF_N",
+        "input"
+      ],
+      [
+        "FIFO_WR_N",
         "output"
+      ],
+      [
+        "FIFO_RD_N",
+        "output"
+      ],
+      [
+        "FIFO_OE_N",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[0]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[1]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[2]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[3]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[4]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[5]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[6]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[7]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[8]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[9]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[10]",
+        "input"
+      ],
+      [
+        "RF_RX_DATA[11]",
+        "input"
       ],
       [
         "RF_DATA_CLK",
         "input"
       ],
       [
-        "RF_FB_CLK",
-        "output"
-      ],
-      [
         "RF_RX_FRAME",
         "input"
       ],
       [
+        "RF_TX_DATA[0]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[1]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[2]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[3]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[4]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[5]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[6]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[7]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[8]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[9]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[10]",
+        "output"
+      ],
+      [
+        "RF_TX_DATA[11]",
+        "output"
+      ],
+      [
+        "RF_FB_CLK",
+        "output"
+      ],
+      [
         "RF_TX_FRAME",
+        "output"
+      ],
+      [
+        "RF_SPI_CS_B",
+        "output"
+      ],
+      [
+        "RF_SPI_SCK",
+        "output"
+      ],
+      [
+        "RF_SPI_MOSI",
+        "output"
+      ],
+      [
+        "RF_SPI_MISO",
+        "input"
+      ],
+      [
+        "RF_ENABLE",
+        "output"
+      ],
+      [
+        "RF_TXNRX",
+        "output"
+      ],
+      [
+        "RF_EN_AGC",
+        "output"
+      ],
+      [
+        "RF_SYNC_IN",
+        "output"
+      ],
+      [
+        "RF_STATUS0",
+        "input"
+      ],
+      [
+        "RF_STATUS1",
+        "input"
+      ],
+      [
+        "LED_STATUS",
+        "output"
+      ],
+      [
+        "PPS_IN",
+        "input"
+      ],
+      [
+        "PPS_OUT",
+        "output"
+      ],
+      [
+        "TRIGGER_IN",
+        "input"
+      ],
+      [
+        "TRIGGER_OUT",
+        "output"
+      ],
+      [
+        "REF_SELECT",
+        "output"
+      ],
+      [
+        "RF_RESET_B",
         "output"
       ]
     ]
@@ -73,8 +801,20 @@
         "input"
       ],
       [
-        "PS_POR_B",
-        "output"
+        "+3V3_CONFIG",
+        "input"
+      ],
+      [
+        "+3V3_MIO",
+        "input"
+      ],
+      [
+        "+1V8_PL_IO",
+        "input"
+      ],
+      [
+        "+1V35_DDR",
+        "input"
       ]
     ]
   },
@@ -84,20 +824,252 @@
     "purpose": "Two x16 DDR3L devices, 1 GiB, PS x32",
     "ports": [
       [
-        "DDR_DQ[0..31]",
+        "DDR_DQ[0]",
         "bidirectional"
       ],
       [
-        "DDR_A[0..14]",
+        "DDR_DQ[1]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[2]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[3]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[4]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[5]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[6]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[7]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_P[0]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[0]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DM[0]",
         "input"
       ],
       [
-        "DDR_DQS_P[0..3]",
+        "DDR_DQ[8]",
         "bidirectional"
       ],
       [
-        "DDR_DQS_N[0..3]",
+        "DDR_DQ[9]",
         "bidirectional"
+      ],
+      [
+        "DDR_DQ[10]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[11]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[12]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[13]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[14]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[15]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_P[1]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[1]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DM[1]",
+        "input"
+      ],
+      [
+        "DDR_DQ[16]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[17]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[18]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[19]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[20]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[21]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[22]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[23]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_P[2]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[2]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DM[2]",
+        "input"
+      ],
+      [
+        "DDR_DQ[24]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[25]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[26]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[27]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[28]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[29]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[30]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQ[31]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_P[3]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DQS_N[3]",
+        "bidirectional"
+      ],
+      [
+        "DDR_DM[3]",
+        "input"
+      ],
+      [
+        "DDR_A[0]",
+        "input"
+      ],
+      [
+        "DDR_A[1]",
+        "input"
+      ],
+      [
+        "DDR_A[2]",
+        "input"
+      ],
+      [
+        "DDR_A[3]",
+        "input"
+      ],
+      [
+        "DDR_A[4]",
+        "input"
+      ],
+      [
+        "DDR_A[5]",
+        "input"
+      ],
+      [
+        "DDR_A[6]",
+        "input"
+      ],
+      [
+        "DDR_A[7]",
+        "input"
+      ],
+      [
+        "DDR_A[8]",
+        "input"
+      ],
+      [
+        "DDR_A[9]",
+        "input"
+      ],
+      [
+        "DDR_A[10]",
+        "input"
+      ],
+      [
+        "DDR_A[11]",
+        "input"
+      ],
+      [
+        "DDR_A[12]",
+        "input"
+      ],
+      [
+        "DDR_A[13]",
+        "input"
+      ],
+      [
+        "DDR_A[14]",
+        "input"
+      ],
+      [
+        "DDR_BA[0]",
+        "input"
+      ],
+      [
+        "DDR_BA[1]",
+        "input"
+      ],
+      [
+        "DDR_BA[2]",
+        "input"
       ],
       [
         "DDR_CK_P",
@@ -106,59 +1078,223 @@
       [
         "DDR_CK_N",
         "input"
+      ],
+      [
+        "DDR_CS_B",
+        "input"
+      ],
+      [
+        "DDR_RAS_B",
+        "input"
+      ],
+      [
+        "DDR_CAS_B",
+        "input"
+      ],
+      [
+        "DDR_WE_B",
+        "input"
+      ],
+      [
+        "DDR_CKE",
+        "input"
+      ],
+      [
+        "DDR_ODT",
+        "input"
+      ],
+      [
+        "DDR_RESET_B",
+        "input"
+      ],
+      [
+        "DDR_VRP",
+        "passive"
+      ],
+      [
+        "DDR_VRN",
+        "passive"
+      ],
+      [
+        "+1V35_DDR",
+        "input"
+      ],
+      [
+        "DDR_VTT",
+        "input"
+      ],
+      [
+        "DDR_VREF",
+        "input"
       ]
     ]
   },
   {
     "name": "06_AD9364_Digital",
     "file": "schematics/06_AD9364_Digital.kicad_sch",
-    "purpose": "CMOS DDR 1R1T, 1.8 V proposal",
+    "purpose": "AD9364 CMOS data and control / proposed 1R1T",
     "ports": [
       [
-        "RF_RX_DATA[0..11]",
+        "RF_RX_DATA[0]",
         "output"
       ],
       [
-        "RF_TX_DATA[0..11]",
-        "input"
+        "RF_RX_DATA[1]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[2]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[3]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[4]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[5]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[6]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[7]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[8]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[9]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[10]",
+        "output"
+      ],
+      [
+        "RF_RX_DATA[11]",
+        "output"
       ],
       [
         "RF_DATA_CLK",
         "output"
       ],
       [
-        "RF_FB_CLK",
-        "input"
-      ],
-      [
         "RF_RX_FRAME",
         "output"
       ],
       [
+        "RF_TX_DATA[0]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[1]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[2]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[3]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[4]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[5]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[6]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[7]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[8]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[9]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[10]",
+        "input"
+      ],
+      [
+        "RF_TX_DATA[11]",
+        "input"
+      ],
+      [
+        "RF_FB_CLK",
+        "input"
+      ],
+      [
         "RF_TX_FRAME",
         "input"
+      ],
+      [
+        "RF_SPI_CS_B",
+        "input"
+      ],
+      [
+        "RF_SPI_SCK",
+        "input"
+      ],
+      [
+        "RF_SPI_MOSI",
+        "input"
+      ],
+      [
+        "RF_SPI_MISO",
+        "output"
+      ],
+      [
+        "RF_ENABLE",
+        "input"
+      ],
+      [
+        "RF_TXNRX",
+        "input"
+      ],
+      [
+        "RF_EN_AGC",
+        "input"
+      ],
+      [
+        "RF_SYNC_IN",
+        "input"
+      ],
+      [
+        "RF_STATUS0",
+        "output"
+      ],
+      [
+        "RF_STATUS1",
+        "output"
       ]
     ]
   },
   {
     "name": "07_AD9364_RF",
     "file": "schematics/07_AD9364_RF.kicad_sch",
-    "purpose": "Reference-derived matching, no circuits yet",
+    "purpose": "Local RXA and TXA matching / 70 MHz to 2 GHz target",
     "ports": [
       [
-        "RF_RX_P",
-        "output"
-      ],
-      [
-        "RF_RX_N",
-        "output"
-      ],
-      [
-        "RF_TX_P",
-        "input"
-      ],
-      [
-        "RF_TX_N",
+        "+1V3_RF_D",
         "input"
       ]
     ]
@@ -166,7 +1302,7 @@
   {
     "name": "08_AD9364_Power",
     "file": "schematics/08_AD9364_Power.kicad_sch",
-    "purpose": "Filtered RF analog and digital power domains",
+    "purpose": "RF supplies and gated reset",
     "ports": [
       [
         "+1V3_RF_A",
@@ -177,7 +1313,15 @@
         "input"
       ],
       [
-        "+1V8_RF_IO",
+        "PG_RF",
+        "input"
+      ],
+      [
+        "RF_RESET_B",
+        "input"
+      ],
+      [
+        "+1V8_PL_IO",
         "input"
       ]
     ]
@@ -185,22 +1329,22 @@
   {
     "name": "09_Clocking",
     "file": "schematics/09_Clocking.kicad_sch",
-    "purpose": "PS, RF, PHY reference clock generation",
+    "purpose": "AD9364 clock source and 40 MHz reference selection",
     "ports": [
       [
-        "RF_REF_CLK",
-        "output"
-      ],
-      [
-        "PS_CLK",
-        "output"
-      ],
-      [
-        "EXT_REF_IN",
+        "REF_SELECT",
         "input"
       ],
       [
-        "REF_SELECT",
+        "+3V3_CONFIG",
+        "input"
+      ],
+      [
+        "+1V8_PL_IO",
+        "input"
+      ],
+      [
+        "+1V3_RF_A",
         "input"
       ]
     ]
@@ -208,10 +1352,38 @@
   {
     "name": "10_USB",
     "file": "schematics/10_USB.kicad_sch",
-    "purpose": "USB 2.0 ULPI PHY and Type-C UFP",
+    "purpose": "USB-C PD, hub, ULPI, FIFO and debug bridge",
     "ports": [
       [
-        "USB_ULPI_D[0..7]",
+        "USB_ULPI_D[0]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[1]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[2]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[3]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[4]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[5]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[6]",
+        "bidirectional"
+      ],
+      [
+        "USB_ULPI_D[7]",
         "bidirectional"
       ],
       [
@@ -229,6 +1401,238 @@
       [
         "USB_ULPI_STP",
         "input"
+      ],
+      [
+        "USB_PHY_RESET_B",
+        "input"
+      ],
+      [
+        "FIFO_DATA_0",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_1",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_2",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_3",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_4",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_5",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_6",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_7",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_8",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_9",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_10",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_11",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_12",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_13",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_14",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_15",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_16",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_17",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_18",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_19",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_20",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_21",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_22",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_23",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_24",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_25",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_26",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_27",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_28",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_29",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_30",
+        "bidirectional"
+      ],
+      [
+        "FIFO_DATA_31",
+        "bidirectional"
+      ],
+      [
+        "FIFO_BE_0",
+        "bidirectional"
+      ],
+      [
+        "FIFO_BE_1",
+        "bidirectional"
+      ],
+      [
+        "FIFO_BE_2",
+        "bidirectional"
+      ],
+      [
+        "FIFO_BE_3",
+        "bidirectional"
+      ],
+      [
+        "FIFO_CLK",
+        "output"
+      ],
+      [
+        "FIFO_TXE_N",
+        "output"
+      ],
+      [
+        "FIFO_RXF_N",
+        "output"
+      ],
+      [
+        "FIFO_WR_N",
+        "input"
+      ],
+      [
+        "FIFO_RD_N",
+        "input"
+      ],
+      [
+        "FIFO_OE_N",
+        "input"
+      ],
+      [
+        "DBG_TCK",
+        "output"
+      ],
+      [
+        "DBG_TMS",
+        "output"
+      ],
+      [
+        "DBG_TDI",
+        "output"
+      ],
+      [
+        "DBG_TDO",
+        "input"
+      ],
+      [
+        "DBG_EN_N",
+        "output"
+      ],
+      [
+        "DBG_TXD",
+        "output"
+      ],
+      [
+        "DBG_RXD",
+        "input"
+      ],
+      [
+        "PD_VSNK",
+        "output"
+      ],
+      [
+        "PDO2_N",
+        "output"
+      ],
+      [
+        "+5V_USB_PROTECTED",
+        "input"
+      ],
+      [
+        "+3V3_USB",
+        "input"
+      ],
+      [
+        "+1V2_USB_HUB",
+        "input"
+      ],
+      [
+        "+1V8_AUX",
+        "input"
+      ],
+      [
+        "+3V3_MIO",
+        "input"
+      ],
+      [
+        "+3V3_AON",
+        "input"
       ]
     ]
   },
@@ -238,27 +1642,59 @@
     "purpose": "256 Mbit QSPI and optional internal microSD",
     "ports": [
       [
-        "QSPI_DQ[0..3]",
-        "bidirectional"
+        "QSPI_CS_B",
+        "input"
       ],
       [
         "QSPI_SCK",
         "input"
       ],
       [
-        "QSPI_CS_B",
-        "input"
+        "QSPI_DQ[0]",
+        "bidirectional"
       ],
       [
-        "SD0_D[0..3]",
+        "QSPI_DQ[1]",
         "bidirectional"
+      ],
+      [
+        "QSPI_DQ[2]",
+        "bidirectional"
+      ],
+      [
+        "QSPI_DQ[3]",
+        "bidirectional"
+      ],
+      [
+        "SD0_CLK",
+        "input"
       ],
       [
         "SD0_CMD",
         "bidirectional"
       ],
       [
-        "SD0_CLK",
+        "SD0_D[0]",
+        "bidirectional"
+      ],
+      [
+        "SD0_D[1]",
+        "bidirectional"
+      ],
+      [
+        "SD0_D[2]",
+        "bidirectional"
+      ],
+      [
+        "SD0_D[3]",
+        "bidirectional"
+      ],
+      [
+        "PS_POR_B",
+        "input"
+      ],
+      [
+        "+3V3_MIO",
         "input"
       ]
     ]
@@ -266,19 +1702,87 @@
   {
     "name": "13_Power_Management",
     "file": "schematics/13_Power_Management.kicad_sch",
-    "purpose": "USB-C protected input, current qualification and sequenced power",
+    "purpose": "PD qualification, power conversion, monitoring and reset",
     "ports": [
       [
-        "USB_VBUS",
+        "PD_VSNK",
         "input"
       ],
       [
-        "SYSTEM_PGOOD",
+        "PDO2_N",
+        "input"
+      ],
+      [
+        "+5V_USB_PROTECTED",
         "output"
       ],
       [
-        "POWER_ENABLE",
-        "input"
+        "+3V3_USB",
+        "output"
+      ],
+      [
+        "+1V2_USB_HUB",
+        "output"
+      ],
+      [
+        "+3V3_AON",
+        "output"
+      ],
+      [
+        "DDR_VTT",
+        "output"
+      ],
+      [
+        "DDR_VREF",
+        "output"
+      ],
+      [
+        "PS_POR_B",
+        "output"
+      ],
+      [
+        "PS_SRST_B",
+        "passive"
+      ],
+      [
+        "+1V0_PS",
+        "output"
+      ],
+      [
+        "+1V0_PL",
+        "output"
+      ],
+      [
+        "+1V8_AUX",
+        "output"
+      ],
+      [
+        "+3V3_CONFIG",
+        "output"
+      ],
+      [
+        "+3V3_MIO",
+        "output"
+      ],
+      [
+        "+1V8_PL_IO",
+        "output"
+      ],
+      [
+        "+1V35_DDR",
+        "output"
+      ],
+      [
+        "+1V3_RF_A",
+        "output"
+      ],
+      [
+        "+1V3_RF_D",
+        "output"
+      ],
+      [
+        "PG_RF",
+        "output"
       ]
     ]
   },
@@ -287,6 +1791,14 @@
     "file": "schematics/14_Debug.kicad_sch",
     "purpose": "JTAG, UART and test access",
     "ports": [
+      [
+        "UART_TX",
+        "input"
+      ],
+      [
+        "UART_RX",
+        "output"
+      ],
       [
         "JTAG_TCK",
         "output"
@@ -304,35 +1816,59 @@
         "input"
       ],
       [
-        "UART_TX",
+        "DBG_TCK",
         "input"
       ],
       [
-        "UART_RX",
+        "DBG_TMS",
+        "input"
+      ],
+      [
+        "DBG_TDI",
+        "input"
+      ],
+      [
+        "DBG_TDO",
         "output"
+      ],
+      [
+        "DBG_EN_N",
+        "input"
+      ],
+      [
+        "DBG_TXD",
+        "input"
+      ],
+      [
+        "DBG_RXD",
+        "output"
+      ],
+      [
+        "LED_STATUS",
+        "input"
       ]
     ]
   },
   {
     "name": "15_Synchronization",
     "file": "schematics/15_Synchronization.kicad_sch",
-    "purpose": "PPS/trigger protection, translation and timestamps",
+    "purpose": "Internal 3.3 V PPS and trigger / PL bank 34",
     "ports": [
       [
         "PPS_IN",
-        "input"
+        "output"
       ],
       [
         "PPS_OUT",
-        "output"
-      ],
-      [
-        "TRIGGER_IN",
         "input"
       ],
       [
-        "TRIGGER_OUT",
+        "TRIGGER_IN",
         "output"
+      ],
+      [
+        "TRIGGER_OUT",
+        "input"
       ]
     ]
   }

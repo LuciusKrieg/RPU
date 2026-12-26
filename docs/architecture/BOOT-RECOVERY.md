@@ -1,10 +1,12 @@
 # Boot and recovery
 
-Status: source-backed straps and internal debug implemented; QSPI device/reset/power completion OPEN.
+[Лист 12](BOOT12.md) подключён и [разведён](BOOT-ROUTING.md). JP1 не выбирает загрузку с microSD. Проверки холодной загрузки, восстановления и тёплого сброса остаются открытыми.
 
 Default MIO8..2 = `0001000` in index order: MIO8=0/MIO7=0 select3.3V banks; MIO6=0 enables PLL; MIO5=1/MIO4=0/MIO3=0 select QSPI; MIO2=0 cascades JTAG. Each uses20k as required by UG585 v1.15, Boot Mode Pin Settings Table1 (2026-02-06), and UG933 v1.13.1 p58. These seven pins are shared with runtime functions; no conflicting resistor tree is added. Keep strap stubs short, particularly MIO8 (<10mm per UG933 p58). JP1's open footprint requires an assembly solder bridge1–2 for default QSPI, or2–3 for JTAG; never bridge all three. Change with power off. The schematic symbol shows the default assembly state.
 
-Internal J1/J2 provide JTAG and logic UART. Recovery: power off, select JTAG boot, attach an adapter that senses target VTREF, power through a qualified USB source, load a known-good DDR-init/FSBL/U-Boot image through JTAG, reprogram/verify QSPI, restore QSPI strap and cold-boot. Confirm QSPI DQ3/HOLD behavior and drive state during recovery for the selected flash. This is a documented recovery path requiring hardware/software bring-up, not a recovery test result. USB DFU depends on valid recovery software and is not assumed available after a corrupt flash.
+Восстановление по [JTAG на листе 14](DEBUG14.md) требует проверки на прототипе. На обесточенной плате выбрать JP1 2–3. Для встроенного FT2232HL оставить R620 и включить буфер только после настройки MPSSE. Для внешнего адаптера снять R620 и использовать J1.1 только для измерения VTREF. Если внешний UART передаёт на J2.3, снять также R622.
+
+После квалификации питания загрузить заведомо исправный образ инициализации DDR, FSBL и U-Boot через JTAG, записать и проверить QSPI. Снять питание, вернуть JP1 1–2 и проверить холодную загрузку. Отдельно проверить DQ3/HOLD и уровни загрузочных выводов. Восстановление по USB DFU требует работающего ПО и при испорченной флеш-памяти не гарантируется.
 
 ## Preliminary 32 MiB partition proposal
 

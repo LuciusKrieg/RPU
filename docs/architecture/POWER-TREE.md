@@ -1,5 +1,7 @@
 # RPU-D1 preliminary power architecture
 
+Актуальная схема и расчёт приведены в [POWER-PD.md](POWER-PD.md) и [ZYNQ04.md](ZYNQ04.md). Ниже сохранены исходные оценки до интеграции STUSB4500 и листа 13. Упоминания 9 В и внешних Rd относятся к прежним вариантам.
+
 Status: voltages/source requirements VERIFIED where cited; currents ASSUMED; regulator choice and hardware sequencing OPEN. No XPE or load measurements. Owner deferred Vivado. Source CSV: `power-budget.csv`; reproducible calculation: `python3 scripts/power_budget.py`.
 
 ## Power path and enable policy
@@ -16,15 +18,15 @@ Currents below are initial sizing **allocations**, not datasheet maxima or guara
 |---|---:|---:|---|---|
 | VCCPINT |1.0|0.90 /1.50|0.95–1.05V; transient sensitive [DS187 Table2]| Buck; PS first stage |
 | VCCINT |1.0|0.65 /4.00|0.95–1.05V [DS187 Table2]| High-current buck; PL first stage |
-| VCCBRAM |1.0|0.12 /0.50|0.95–1.05V [DS187 Table2]| May share PL core with verified load/PDN |
+| VCCBRAM |1.0|0.12 /0.50|0.95–1.05V [DS187 Table2]| Shared U26 supply with PL core, pending load validation |
 | VCCPAUX, VCCAUX |1.8|0.15 /0.30 combined|1.71–1.89V [DS187 Table2]| Buck; PS/PL staging respected |
-| VCCPLL |1.8|part of clock/PLL group|1.71–1.89V; jitter sensitive [DS187/UG865]| Filtered auxiliary; UG865 Table1-5:120Ω@100MHz bead +10µF and local0.47–4.7µF; not yet implemented |
+| VCCPLL |1.8|part of clock/PLL group|1.71–1.89V; jitter sensitive [DS187/UG865]| Filtered auxiliary; UG865 Table1-5:120Ω@100MHz bead +10µF and local0.47–4.7µF; see [sheet 04](ZYNQ04.md) |
 | VCCO_DDR + two memories |1.35|0.55 /1.50 combined| Micron1.283–1.45V; chosen DC/transient target tighter after SI [Micron RevR]| Buck shared with DDR VDD/VDDQ; trained controller |
 | DDR_VTT |0.675 tracking|0.15 /0.35 allowance| Must track half VDDQ and source/sink; tolerance from selected regulator/memory spec OPEN| Dedicated DDR termination regulator; not quiet VREF pin |
 | DDR_VREF |0.675 tracking| mA-class, exact load OPEN| Low noise; derive tracking tolerance from Micron input-reference requirements| Buffered/reference output, separate from loaded VTT |
 | VCCO_MIO0/1, VCCO0, flash/SD |3.3|0.08 /0.20 grouped| Supply/logic standard-specific; PS max3.465V [DS187 Table2]| Buck; VMODE straps low; no overvoltage before AUX |
 | PL VCCO34/35/13 |1.8|0.07 /0.18| I/O standard limits; bank-consistent LVCMOS18| Buck or shared1.8 rail; RF reset held safe |
-| VCCADC |1.8| up to25mA separate pin allowance [DS187 Table3]|1.71–1.89V, analog sensitive| Filter/reference/unused-XADC policy OPEN |
+| VCCADC |1.8| up to25mA separate pin allowance [DS187 Table3]|1.71–1.89V, analog sensitive| FB2 from AUX, internal reference, see [04](ZYNQ04.md) |
 | AD9364 VDDA/VDDD |1.3|0.40 /1.20|1.267–1.33V [AD9364 RevC supply table]| Separate analog/digital filters or low-noise LDOs after efficient preregulator |
 | AD9364 VDD_INTERFACE |1.8|0.06 /0.12| Nominal setting±5% [AD9364 RevC]| Match FPGA1.8V logic; no back-powering |
 | AD9364 VDD_GPO |1.3 if unused| included in RF allowance| Unused GPO supply must still be1.3V [RevC Table13/supply table]| Not omitted; tie policy verified with mode |
@@ -58,7 +60,7 @@ DS187 v1.21 pp8–9: recommended PS sequence VCCPINT → VCCPAUX/VCCPLL → PS V
 
 Hold PS_POR_B low until required PS rails and PS_CLK are valid. During shutdown, satisfy DS187/UG865 eFUSE protection conditions until VCCPINT falls below0.40V. Implement supervisor/discharge/enable behavior before declaring the core bootable. Hold RF RESETB and enables safe despite PL configuration pullups. Internal RF VCO LDO outputs connect only to their documented local loads, never the main1.3V rail.
 
-UG933 conservative SoC PDN has been populated as53 baseline caps plus2PLL caps, with HRIO bulk consolidation permitted by Table3-1 note3. Values are source-backed; effective capacitance, ESR, DC bias, exact MPNs,330µF footprint and placement need qualification. Memory local decoupling, XADC treatment is still incomplete; the source-backed PLL filter is populated but its bead MPN/current/impedance qualification remains open.
+Обновление развязки U1 и фильтров PLL и XADC приведено на [листе 04](ZYNQ04.md). Развязка микросхем DDR3L описана на [листе 05](DDR05.md).
 
 No thermal simulation or enclosure test was performed. Require measured rail currents for startup/idle/RX/TX/duplex/max DSP; verify transient droop/inrush and cable losses, enclosure skin temperature, die junction and RF drift. Passive cooling on80×35mm cannot be promised from layer count alone. Final regulator implementation remains a separate decision until these assumptions are narrowed.
 # USB hub/debug integration update

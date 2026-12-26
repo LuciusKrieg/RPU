@@ -1,3 +1,11 @@
+> [FT2232HL, пассивный кварц Y3 и EEPROM U59](FT2232.md) · [Текущий лист 10](../validation/ft2232/USB.pdf) · [JTAG и UART1](../validation/ft2232/ft2232.html).
+
+> [USB3320 и ULPI](ULPI.md) · [Лист 10 до изменения Y3](../validation/ulpi/USB.pdf) · [Цепи U6](../validation/ulpi/ulpi-local.csv)
+
+> [Трассировка USB 3.0](USB3-ROUTING.md) · [Карта двух ориентаций USB-C](../validation/usb3/usb3.html) · [Актуальное размещение](../validation/usb3/placement.html).
+
+> Историческая схема USB2. Текущая ревизия описана в [USB-PD.md](USB-PD.md) и [PORT-CONTROL.md](PORT-CONTROL.md). См. [текущую трассировку USB 2.0](USB2-ROUTING.md). Старые команды ниже записывают файлы в каталог исторических проверок.
+
 # USB sheet implementation
 
 Status: **PROPOSED electrical implementation**, checked with KiCad 9.0.7 native netlist/ERC. This is not a powered, enumerated or manufacturing-approved design. The owner approved USB-C → USB5744 → USB3320 + FT2232HL. This supersedes the earlier direct USB-C-to-PHY topology for this sheet.
